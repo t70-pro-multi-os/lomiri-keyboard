@@ -30,7 +30,6 @@ include(config.pri)
     !build_pass:system(echo -e \"$$config_string\")
 }
 
-CONFIG += ordered
 TEMPLATE = subdirs
 
 DIST_NAME = $$LOMIRI_KEYBOARD_PACKAGENAME-$$LOMIRI_KEYBOARD_VERSION
@@ -99,6 +98,7 @@ SUBDIRS = \
 
 !notests {
     SUBDIRS += tests
+    tests.depends = src plugins
 }
 
 

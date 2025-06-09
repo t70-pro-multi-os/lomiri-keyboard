@@ -1,4 +1,3 @@
-CONFIG += ordered 
 TEMPLATE = subdirs
 SUBDIRS = \
     lib \
@@ -11,6 +10,9 @@ SUBDIRS = \
 #!notests {
 #    SUBDIRS += tests
 #}
+
+view.depends = lib
+plugin.depends = lib view
 
 QMAKE_EXTRA_TARGETS += check
 check.target = check
