@@ -17,6 +17,7 @@ SUBDIRS = \
     el \
     en \
     endv \
+    en-colemak \
     eo \
     es \
     fa \
@@ -63,6 +64,7 @@ de.depends = westernsupport
 el.depends = westernsupport
 endv.file = en@dv/en@dv.pro
 endv.depends = westernsupport
+en-colemak.depends = westernsupport
 en.depends = westernsupport
 eo.depends = westernsupport
 es.depends = westernsupport
