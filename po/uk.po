@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2019-06-18 19:28+0000\n"
+"POT-Creation-Date: 2025-08-06 19:52+0000\n"
 "PO-Revision-Date: 2023-01-22 18:09+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -49,15 +49,21 @@ msgstr "Вирізати"
 msgid "Done"
 msgstr "Готово"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:350
 msgid "Swipe to move selection"
 msgstr "Проведіть пальцем, щоб перемістити виділене"
 
-#: ../qml/Keyboard.qml:352
+#: ../qml/Keyboard.qml:350
+#, fuzzy
+#| msgid "Double-tap to enter selection mode"
+msgid "Double-tap to exit selection mode"
+msgstr "Двічі торкніться, щоб увійти в режим вибору"
+
+#: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
 msgstr "Проведіть пальцем, щоб перемістити курсор"
 
-#: ../qml/Keyboard.qml:352
+#: ../qml/Keyboard.qml:351
 msgid "Double-tap to enter selection mode"
 msgstr "Двічі торкніться, щоб увійти в режим вибору"
 
@@ -74,62 +80,98 @@ msgid "Azerbaijani"
 msgstr "Азербайджанська"
 
 #: ../qml/keys/languages.js:21
+#, fuzzy
+#| msgid "Persian"
+msgid "Belarusian"
+msgstr "Перська"
+
+#: ../qml/keys/languages.js:22
 msgid "Bulgarian"
 msgstr "Болгарська"
 
-#: ../qml/keys/languages.js:22
+#: ../qml/keys/languages.js:23
+msgid "Bengali"
+msgstr ""
+
+#: ../qml/keys/languages.js:24
+msgid ""
+"Bengali\n"
+"(Avro)"
+msgstr ""
+
+#: ../qml/keys/languages.js:25
+msgid ""
+"Bengali\n"
+"(Probhat)"
+msgstr ""
+
+#: ../qml/keys/languages.js:26
 msgid "Bosnian"
 msgstr "Боснійська"
 
-#: ../qml/keys/languages.js:23
+#: ../qml/keys/languages.js:27
 msgid "Catalan"
 msgstr "Каталонська"
 
-#: ../qml/keys/languages.js:24
+#: ../qml/keys/languages.js:28
 msgid "Czech"
 msgstr "Чеська"
 
-#: ../qml/keys/languages.js:25
+#: ../qml/keys/languages.js:29
 msgid "Danish"
 msgstr "Данська"
 
-#: ../qml/keys/languages.js:26
+#: ../qml/keys/languages.js:30
 msgid "German"
 msgstr "Німецька"
 
-#: ../qml/keys/languages.js:27
+#: ../qml/keys/languages.js:31
 msgid "Emoji"
 msgstr "Емодзі"
 
-#: ../qml/keys/languages.js:28
+#: ../qml/keys/languages.js:32
 msgid "Greek"
 msgstr "Грецька"
 
-#: ../qml/keys/languages.js:29
+#: ../qml/keys/languages.js:33
 msgid "English"
 msgstr "Англійська"
 
-#: ../qml/keys/languages.js:30
+#: ../qml/keys/languages.js:34
+#, fuzzy
+#| msgid "English"
+msgid ""
+"English\n"
+"(Dvorak)"
+msgstr "Англійська"
+
+#: ../qml/keys/languages.js:35
+msgid ""
+"English\n"
+"(Colemak)"
+msgstr ""
+
+#: ../qml/keys/languages.js:36
 msgid "Esperanto"
 msgstr "Есперанто"
 
-#: ../qml/keys/languages.js:31
+#: ../qml/keys/languages.js:37
 msgid "Spanish"
 msgstr "Іспанська"
 
-#: ../qml/keys/languages.js:32
+#: ../qml/keys/languages.js:38
 msgid "Persian"
 msgstr "Перська"
 
-#: ../qml/keys/languages.js:33
+#: ../qml/keys/languages.js:39
 msgid "Finnish"
 msgstr "Фінська"
 
-#: ../qml/keys/languages.js:34
+#: ../qml/keys/languages.js:40
 msgid "French"
 msgstr "Французька"
 
-#: ../qml/keys/languages.js:35
+#: ../qml/keys/languages.js:41
 msgid ""
 "French\n"
 "(Swiss)"
@@ -137,91 +179,99 @@ msgstr ""
 "Французька\n"
 "(Швейцарія)"
 
-#: ../qml/keys/languages.js:36
+#: ../qml/keys/languages.js:42
 msgid "Scottish Gaelic"
 msgstr "Шотландська гаельська"
 
-#: ../qml/keys/languages.js:37
+#: ../qml/keys/languages.js:43
 msgid "Hebrew"
 msgstr "Іврит"
 
-#: ../qml/keys/languages.js:38
+#: ../qml/keys/languages.js:44
 msgid "Croatian"
 msgstr "Хорватська"
 
-#: ../qml/keys/languages.js:39
+#: ../qml/keys/languages.js:45
 msgid "Hungarian"
 msgstr "Угорська"
 
-#: ../qml/keys/languages.js:40
+#: ../qml/keys/languages.js:46
 msgid "Icelandic"
 msgstr "Ісландська"
 
-#: ../qml/keys/languages.js:41
+#: ../qml/keys/languages.js:47
 msgid "Italian"
 msgstr "Італійська"
 
-#: ../qml/keys/languages.js:42
+#: ../qml/keys/languages.js:48
 msgid "Japanese"
 msgstr "японська"
 
-#: ../qml/keys/languages.js:43
+#: ../qml/keys/languages.js:49
 msgid "Lithuanian"
 msgstr "Литовська"
 
-#: ../qml/keys/languages.js:44
+#: ../qml/keys/languages.js:50
 msgid "Latvian"
 msgstr "Латиська"
 
-#: ../qml/keys/languages.js:45
+#: ../qml/keys/languages.js:51
+msgid "Macedonian"
+msgstr ""
+
+#: ../qml/keys/languages.js:52
 msgid "Korean"
 msgstr "Корейська"
 
-#: ../qml/keys/languages.js:46
+#: ../qml/keys/languages.js:53
 msgid "Dutch"
 msgstr "Голландська"
 
-#: ../qml/keys/languages.js:47
+#: ../qml/keys/languages.js:54
 msgid "Norwegian"
 msgstr "Норвезька"
 
-#: ../qml/keys/languages.js:48
+#: ../qml/keys/languages.js:55
 msgid "Polish"
 msgstr "Польська"
 
-#: ../qml/keys/languages.js:49
+#: ../qml/keys/languages.js:56
 msgid "Portuguese"
 msgstr "Португальська"
 
-#: ../qml/keys/languages.js:50
+#: ../qml/keys/languages.js:57
 msgid "Romanian"
 msgstr "Румунська"
 
-#: ../qml/keys/languages.js:51
+#: ../qml/keys/languages.js:58
 msgid "Russian"
 msgstr "Російська"
 
-#: ../qml/keys/languages.js:52
+#: ../qml/keys/languages.js:59
 msgid "Slovenian"
 msgstr "Словенська"
 
-#: ../qml/keys/languages.js:53
+#: ../qml/keys/languages.js:60
 msgid "Serbian"
 msgstr "Сербська"
 
-#: ../qml/keys/languages.js:54
+#: ../qml/keys/languages.js:61
 msgid "Swedish"
 msgstr "Шведська"
 
-#: ../qml/keys/languages.js:55
+#: ../qml/keys/languages.js:62
+msgid "Thai"
+msgstr ""
+
+#: ../qml/keys/languages.js:63
 msgid "Turkish"
 msgstr "Турецька"
 
-#: ../qml/keys/languages.js:56
+#: ../qml/keys/languages.js:64
 msgid "Ukrainian"
 msgstr "Українська"
 
-#: ../qml/keys/languages.js:57
+#: ../qml/keys/languages.js:65
 msgid ""
 "Chinese\n"
 "(Pinyin)"
@@ -229,7 +279,7 @@ msgstr ""
 "китайська\n"
 "(піньїнь)"
 
-#: ../qml/keys/languages.js:58
+#: ../qml/keys/languages.js:66
 msgid ""
 "Chinese\n"
 "(Chewing)"
