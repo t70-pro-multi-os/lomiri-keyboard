@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2025-05-19 11:58+0000\n"
-"Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
-"Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"keyboard/et/>\n"
+"PO-Revision-Date: 2025-08-13 20:02+0000\n"
+"Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-keyboard/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
@@ -53,10 +53,8 @@ msgid "Swipe to move selection"
 msgstr "Valiku liigutamiseks viipa"
 
 #: ../qml/Keyboard.qml:350
-#, fuzzy
-#| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
-msgstr "Topeltklõpsa valikurežiimi käivitamiseks"
+msgstr "Topeltklõpsa valikurežiimist väljumiseks"
 
 #: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
@@ -79,10 +77,8 @@ msgid "Azerbaijani"
 msgstr "aserbaidžaani"
 
 #: ../qml/keys/languages.js:21
-#, fuzzy
-#| msgid "Persian"
 msgid "Belarusian"
-msgstr "pärsia"
+msgstr "valgevene"
 
 #: ../qml/keys/languages.js:22
 msgid "Bulgarian"
@@ -90,19 +86,23 @@ msgstr "bulgaaria"
 
 #: ../qml/keys/languages.js:23
 msgid "Bengali"
-msgstr ""
+msgstr "bengali"
 
 #: ../qml/keys/languages.js:24
 msgid ""
 "Bengali\n"
 "(Avro)"
 msgstr ""
+"bengali\n"
+"(avro)"
 
 #: ../qml/keys/languages.js:25
 msgid ""
 "Bengali\n"
 "(Probhat)"
 msgstr ""
+"bengali\n"
+"(probhat)"
 
 #: ../qml/keys/languages.js:26
 msgid "Bosnian"
@@ -137,18 +137,20 @@ msgid "English"
 msgstr "inglise"
 
 #: ../qml/keys/languages.js:34
-#, fuzzy
-#| msgid "English"
 msgid ""
 "English\n"
 "(Dvorak)"
-msgstr "inglise"
+msgstr ""
+"inglise\n"
+"(dvorak)"
 
 #: ../qml/keys/languages.js:35
 msgid ""
 "English\n"
 "(Colemak)"
 msgstr ""
+"inglise\n"
+"(colemak)"
 
 #: ../qml/keys/languages.js:36
 msgid "Esperanto"
@@ -216,7 +218,7 @@ msgstr "läti"
 
 #: ../qml/keys/languages.js:51
 msgid "Macedonian"
-msgstr ""
+msgstr "makedoonia"
 
 #: ../qml/keys/languages.js:52
 msgid "Korean"
@@ -260,7 +262,7 @@ msgstr "rootsi"
 
 #: ../qml/keys/languages.js:62
 msgid "Thai"
-msgstr ""
+msgstr "tai"
 
 #: ../qml/keys/languages.js:63
 msgid "Turkish"
