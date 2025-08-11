@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2025-06-23 02:58+0000\n"
-"Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
-"Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"keyboard/vi/>\n"
+"PO-Revision-Date: 2025-08-13 20:02+0000\n"
+"Last-Translator: \"Bảo Nam (Namm)\" <namb20994@gmail.com>\n"
+"Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-keyboard/vi/>\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -30,7 +30,7 @@ msgstr "Làm lại"
 
 #: ../qml/ActionsToolbar.qml:58
 msgid "Undo"
-msgstr "Hoàn tắc"
+msgstr "Hoàn tác"
 
 #: ../qml/ActionsToolbar.qml:73
 msgid "Paste"
@@ -53,10 +53,8 @@ msgid "Swipe to move selection"
 msgstr "Vuốt để di chuyển vùng chọn"
 
 #: ../qml/Keyboard.qml:350
-#, fuzzy
-#| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
-msgstr "Chạm hai lần để vào chế độ chọn"
+msgstr "Chạm hai lần để thoát chế độ chọn"
 
 #: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
@@ -68,7 +66,7 @@ msgstr "Chạm hai lần để vào chế độ chọn"
 
 #: ../qml/keys/LanguageMenu.qml:106
 msgid "Settings"
-msgstr "Cài đặt"
+msgstr "Thiết lập"
 
 #: ../qml/keys/languages.js:19
 msgid "Arabic"
@@ -79,10 +77,8 @@ msgid "Azerbaijani"
 msgstr "Tiếng Azerbaijan"
 
 #: ../qml/keys/languages.js:21
-#, fuzzy
-#| msgid "Persian"
 msgid "Belarusian"
-msgstr "Tiếng Ba Tư"
+msgstr "Tiếng Belarus"
 
 #: ../qml/keys/languages.js:22
 msgid "Bulgarian"
@@ -90,19 +86,23 @@ msgstr "Tiếng Bulgaria"
 
 #: ../qml/keys/languages.js:23
 msgid "Bengali"
-msgstr ""
+msgstr "Tiếng Bengali"
 
 #: ../qml/keys/languages.js:24
 msgid ""
 "Bengali\n"
 "(Avro)"
 msgstr ""
+"Tiếng Bengali\n"
+"(bố cục bàn phím Avro)"
 
 #: ../qml/keys/languages.js:25
 msgid ""
 "Bengali\n"
 "(Probhat)"
 msgstr ""
+"Tiếng Bengali\n"
+"(bố cục bàn phím Probhat)"
 
 #: ../qml/keys/languages.js:26
 msgid "Bosnian"
@@ -137,18 +137,20 @@ msgid "English"
 msgstr "Tiếng Anh"
 
 #: ../qml/keys/languages.js:34
-#, fuzzy
-#| msgid "English"
 msgid ""
 "English\n"
 "(Dvorak)"
-msgstr "Tiếng Anh"
+msgstr ""
+"Tiếng Anh\n"
+"(bố cục bàn phím Dvorak)"
 
 #: ../qml/keys/languages.js:35
 msgid ""
 "English\n"
 "(Colemak)"
 msgstr ""
+"Tiếng Anh\n"
+"(bố cục bàn phím Colemak)"
 
 #: ../qml/keys/languages.js:36
 msgid "Esperanto"
@@ -216,7 +218,7 @@ msgstr "Tiếng Latvia"
 
 #: ../qml/keys/languages.js:51
 msgid "Macedonian"
-msgstr ""
+msgstr "Tiếng Macedonia"
 
 #: ../qml/keys/languages.js:52
 msgid "Korean"
@@ -260,7 +262,7 @@ msgstr "Tiếng Thụy Điển"
 
 #: ../qml/keys/languages.js:62
 msgid "Thai"
-msgstr ""
+msgstr "Tiếng Thái Lan"
 
 #: ../qml/keys/languages.js:63
 msgid "Turkish"
