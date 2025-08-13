@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2021-05-15 18:00+0000\n"
+"PO-Revision-Date: 2025-08-20 23:02+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
-"Language-Team: German <https://translate.ubports.com/projects/ubports/"
-"keyboard-component/de/>\n"
+"Language-Team: German <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-keyboard/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.13\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
@@ -53,10 +53,8 @@ msgid "Swipe to move selection"
 msgstr "Wischen zum Verschieben der Auswahl"
 
 #: ../qml/Keyboard.qml:350
-#, fuzzy
-#| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
-msgstr "Doppeltippen zum Aufrufen des Auswahlmodus"
+msgstr "Doppeltippen zum Beenden des Auswahlmodus"
 
 #: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
@@ -79,10 +77,8 @@ msgid "Azerbaijani"
 msgstr "Aserbaidschanisch"
 
 #: ../qml/keys/languages.js:21
-#, fuzzy
-#| msgid "Persian"
 msgid "Belarusian"
-msgstr "Persisch"
+msgstr "Belarussisch"
 
 #: ../qml/keys/languages.js:22
 msgid "Bulgarian"
@@ -90,19 +86,23 @@ msgstr "Bulgarisch"
 
 #: ../qml/keys/languages.js:23
 msgid "Bengali"
-msgstr ""
+msgstr "Bengalisch"
 
 #: ../qml/keys/languages.js:24
 msgid ""
 "Bengali\n"
 "(Avro)"
 msgstr ""
+"Bengalisch\n"
+"(Avro)"
 
 #: ../qml/keys/languages.js:25
 msgid ""
 "Bengali\n"
 "(Probhat)"
 msgstr ""
+"Bengalisch\n"
+"(Probhat)"
 
 #: ../qml/keys/languages.js:26
 msgid "Bosnian"
@@ -137,18 +137,20 @@ msgid "English"
 msgstr "Englisch"
 
 #: ../qml/keys/languages.js:34
-#, fuzzy
-#| msgid "English"
 msgid ""
 "English\n"
 "(Dvorak)"
-msgstr "Englisch"
+msgstr ""
+"Englisch\n"
+"(Dvorak)"
 
 #: ../qml/keys/languages.js:35
 msgid ""
 "English\n"
 "(Colemak)"
 msgstr ""
+"Englisch\n"
+"(Colemak)"
 
 #: ../qml/keys/languages.js:36
 msgid "Esperanto"
@@ -216,7 +218,7 @@ msgstr "Lettisch"
 
 #: ../qml/keys/languages.js:51
 msgid "Macedonian"
-msgstr ""
+msgstr "Mazedonisch"
 
 #: ../qml/keys/languages.js:52
 msgid "Korean"
@@ -260,7 +262,7 @@ msgstr "Schwedisch"
 
 #: ../qml/keys/languages.js:62
 msgid "Thai"
-msgstr ""
+msgstr "Thailändisch"
 
 #: ../qml/keys/languages.js:63
 msgid "Turkish"
