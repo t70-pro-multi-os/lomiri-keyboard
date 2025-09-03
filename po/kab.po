@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2025-08-27 20:31+0000\n"
+"PO-Revision-Date: 2025-09-09 19:02+0000\n"
 "Last-Translator: ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Kabyle <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-keyboard/kab/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 5.14-dev\n"
 
 #: ../qml/ActionsToolbar.qml:56
 msgid "Select All"
@@ -33,7 +33,7 @@ msgstr ""
 
 #: ../qml/ActionsToolbar.qml:73
 msgid "Paste"
-msgstr ""
+msgstr "Senṭeḍ"
 
 #: ../qml/ActionsToolbar.qml:74
 msgid "Copy"
@@ -41,11 +41,11 @@ msgstr "Nɣel"
 
 #: ../qml/ActionsToolbar.qml:75
 msgid "Cut"
-msgstr ""
+msgstr "Gzem"
 
 #: ../qml/FloatingActions.qml:62
 msgid "Done"
-msgstr ""
+msgstr "Yemmed"
 
 #: ../qml/Keyboard.qml:350
 msgid "Swipe to move selection"
