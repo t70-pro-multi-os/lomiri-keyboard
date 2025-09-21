@@ -8,17 +8,17 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2023-01-22 18:09+0000\n"
-"Last-Translator: Sergii Horichenko <m@sgg.im>\n"
-"Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"keyboard/uk/>\n"
+"PO-Revision-Date: 2025-09-27 18:01+0000\n"
+"Last-Translator: Libre Fox <libre_fox@ilyamikcoder.com>\n"
+"Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-keyboard/uk/>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 4.15.1\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Weblate 5.14-dev\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
@@ -54,10 +54,8 @@ msgid "Swipe to move selection"
 msgstr "Проведіть пальцем, щоб перемістити виділене"
 
 #: ../qml/Keyboard.qml:350
-#, fuzzy
-#| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
-msgstr "Двічі торкніться, щоб увійти в режим вибору"
+msgstr "Двічі торкніться, щоб вийти з режиму вибору"
 
 #: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
@@ -69,7 +67,7 @@ msgstr "Двічі торкніться, щоб увійти в режим ви�
 
 #: ../qml/keys/LanguageMenu.qml:106
 msgid "Settings"
-msgstr "Налаштування"
+msgstr "Параметри"
 
 #: ../qml/keys/languages.js:19
 msgid "Arabic"
@@ -80,10 +78,8 @@ msgid "Azerbaijani"
 msgstr "Азербайджанська"
 
 #: ../qml/keys/languages.js:21
-#, fuzzy
-#| msgid "Persian"
 msgid "Belarusian"
-msgstr "Перська"
+msgstr "Білоруська"
 
 #: ../qml/keys/languages.js:22
 msgid "Bulgarian"
@@ -91,19 +87,23 @@ msgstr "Болгарська"
 
 #: ../qml/keys/languages.js:23
 msgid "Bengali"
-msgstr ""
+msgstr "Бенгальська"
 
 #: ../qml/keys/languages.js:24
 msgid ""
 "Bengali\n"
 "(Avro)"
 msgstr ""
+"Бенгальська\n"
+"(Авро)"
 
 #: ../qml/keys/languages.js:25
 msgid ""
 "Bengali\n"
 "(Probhat)"
 msgstr ""
+"Бенгальська\n"
+"(Пробхат)"
 
 #: ../qml/keys/languages.js:26
 msgid "Bosnian"
@@ -138,18 +138,20 @@ msgid "English"
 msgstr "Англійська"
 
 #: ../qml/keys/languages.js:34
-#, fuzzy
-#| msgid "English"
 msgid ""
 "English\n"
 "(Dvorak)"
-msgstr "Англійська"
+msgstr ""
+"Англійська\n"
+"(Дворак)"
 
 #: ../qml/keys/languages.js:35
 msgid ""
 "English\n"
 "(Colemak)"
 msgstr ""
+"Англійська\n"
+"(Колемак)"
 
 #: ../qml/keys/languages.js:36
 msgid "Esperanto"
@@ -205,7 +207,7 @@ msgstr "Італійська"
 
 #: ../qml/keys/languages.js:48
 msgid "Japanese"
-msgstr "японська"
+msgstr "Японська"
 
 #: ../qml/keys/languages.js:49
 msgid "Lithuanian"
@@ -217,7 +219,7 @@ msgstr "Латиська"
 
 #: ../qml/keys/languages.js:51
 msgid "Macedonian"
-msgstr ""
+msgstr "Македонська"
 
 #: ../qml/keys/languages.js:52
 msgid "Korean"
@@ -261,7 +263,7 @@ msgstr "Шведська"
 
 #: ../qml/keys/languages.js:62
 msgid "Thai"
-msgstr ""
+msgstr "Тайська"
 
 #: ../qml/keys/languages.js:63
 msgid "Turkish"
@@ -276,16 +278,16 @@ msgid ""
 "Chinese\n"
 "(Pinyin)"
 msgstr ""
-"китайська\n"
-"(піньїнь)"
+"Китайська\n"
+"(Піньїнь)"
 
 #: ../qml/keys/languages.js:66
 msgid ""
 "Chinese\n"
 "(Chewing)"
 msgstr ""
-"китайська\n"
-"(чжуїнь)"
+"Китайська\n"
+"(Чжуїнь)"
 
 #~ msgid "Chinese - Pinyin"
 #~ msgstr "Китайська — піньїн"
