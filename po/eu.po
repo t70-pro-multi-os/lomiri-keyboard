@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2025-10-08 07:02+0000\n"
+"PO-Revision-Date: 2025-10-22 23:02+0000\n"
 "Last-Translator: Joana R <git@joana.click>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-keyboard/eu/>\n"
@@ -42,27 +42,27 @@ msgstr "Kopiatu"
 
 #: ../qml/ActionsToolbar.qml:75
 msgid "Cut"
-msgstr ""
+msgstr "Moztu"
 
 #: ../qml/FloatingActions.qml:62
 msgid "Done"
-msgstr ""
+msgstr "Eginda"
 
 #: ../qml/Keyboard.qml:350
 msgid "Swipe to move selection"
-msgstr ""
+msgstr "Lerratu aukeratua mugitzeko"
 
 #: ../qml/Keyboard.qml:350
 msgid "Double-tap to exit selection mode"
-msgstr ""
+msgstr "Birritan sakatu aukeratze modutik irtetzeko"
 
 #: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
-msgstr ""
+msgstr "Lerratu kurtsorea mugitzeko"
 
 #: ../qml/Keyboard.qml:351
 msgid "Double-tap to enter selection mode"
-msgstr ""
+msgstr "Birritan sakatu aukeratze modura sartzeko"
 
 #: ../qml/keys/LanguageMenu.qml:106
 msgid "Settings"
