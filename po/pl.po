@@ -8,17 +8,17 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2020-12-25 07:35+0000\n"
-"Last-Translator: Daniel Frańczak <danielfranczak5@wp.pl>\n"
-"Language-Team: Polish <https://translate.ubports.com/projects/ubports/"
-"keyboard-component/pl/>\n"
+"PO-Revision-Date: 2025-10-26 08:53+0000\n"
+"Last-Translator: Eryk Michalak <gnu.ewm@protonmail.com>\n"
+"Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-keyboard/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
-"|| n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 3.11.3\n"
+"Plural-Forms: nplurals=3; plural="
+"(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Weblate 5.14.1-dev\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
@@ -54,10 +54,8 @@ msgid "Swipe to move selection"
 msgstr "Przesuń, aby przenieść zaznaczenie"
 
 #: ../qml/Keyboard.qml:350
-#, fuzzy
-#| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
-msgstr "Kliknij dwukrotnie, aby przejść do trybu wyboru"
+msgstr "Kliknij dwukrotnie, aby wyjść z trybu wyboru"
 
 #: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
@@ -80,10 +78,8 @@ msgid "Azerbaijani"
 msgstr "azerbejdżański"
 
 #: ../qml/keys/languages.js:21
-#, fuzzy
-#| msgid "Persian"
 msgid "Belarusian"
-msgstr "Perski"
+msgstr "Białoruski"
 
 #: ../qml/keys/languages.js:22
 msgid "Bulgarian"
@@ -91,19 +87,23 @@ msgstr "Bułgarski"
 
 #: ../qml/keys/languages.js:23
 msgid "Bengali"
-msgstr ""
+msgstr "Bengalski"
 
 #: ../qml/keys/languages.js:24
 msgid ""
 "Bengali\n"
 "(Avro)"
 msgstr ""
+"Bengalski\n"
+"(Avro)"
 
 #: ../qml/keys/languages.js:25
 msgid ""
 "Bengali\n"
 "(Probhat)"
 msgstr ""
+"Bengalski\n"
+"(Probhat)"
 
 #: ../qml/keys/languages.js:26
 msgid "Bosnian"
@@ -138,18 +138,20 @@ msgid "English"
 msgstr "angielski"
 
 #: ../qml/keys/languages.js:34
-#, fuzzy
-#| msgid "English"
 msgid ""
 "English\n"
 "(Dvorak)"
-msgstr "angielski"
+msgstr ""
+"Angielski\n"
+"(Dvorak)"
 
 #: ../qml/keys/languages.js:35
 msgid ""
 "English\n"
 "(Colemak)"
 msgstr ""
+"Angielski\n"
+"(Colemak)"
 
 #: ../qml/keys/languages.js:36
 msgid "Esperanto"
@@ -217,7 +219,7 @@ msgstr "łotewski"
 
 #: ../qml/keys/languages.js:51
 msgid "Macedonian"
-msgstr ""
+msgstr "Macedoński"
 
 #: ../qml/keys/languages.js:52
 msgid "Korean"
@@ -261,7 +263,7 @@ msgstr "szwedzki"
 
 #: ../qml/keys/languages.js:62
 msgid "Thai"
-msgstr ""
+msgstr "Tajski"
 
 #: ../qml/keys/languages.js:63
 msgid "Turkish"
