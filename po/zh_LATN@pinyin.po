@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2025-11-11 13:51+0000\n"
+"PO-Revision-Date: 2025-11-20 10:51+0000\n"
 "Last-Translator: Wenwen Luo <wenwenluo130@gmail.com>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
 "lomiri/lomiri-keyboard/zh_LATN@pinyin/>\n"
@@ -45,11 +45,11 @@ msgstr "剪切"
 
 #: ../qml/FloatingActions.qml:62
 msgid "Done"
-msgstr ""
+msgstr "完成"
 
 #: ../qml/Keyboard.qml:350
 msgid "Swipe to move selection"
-msgstr ""
+msgstr "滑动以改变选择"
 
 #: ../qml/Keyboard.qml:350
 msgid "Double-tap to exit selection mode"
@@ -65,7 +65,7 @@ msgstr ""
 
 #: ../qml/keys/LanguageMenu.qml:106
 msgid "Settings"
-msgstr ""
+msgstr "设置"
 
 #: ../qml/keys/languages.js:19
 msgid "Arabic"
