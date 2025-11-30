@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2025-08-13 20:02+0000\n"
-"Last-Translator: \"Bảo Nam (Namm)\" <namb20994@gmail.com>\n"
-"Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-keyboard/vi/>\n"
+"PO-Revision-Date: 2025-12-07 13:00+0000\n"
+"Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
+"Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"keyboard/vi/>\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 5.15-dev\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
@@ -66,7 +66,7 @@ msgstr "Chạm hai lần để vào chế độ chọn"
 
 #: ../qml/keys/LanguageMenu.qml:106
 msgid "Settings"
-msgstr "Thiết lập"
+msgstr "Cài đặt"
 
 #: ../qml/keys/languages.js:19
 msgid "Arabic"
