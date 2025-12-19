@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2023-04-13 05:14+0000\n"
+"PO-Revision-Date: 2025-12-25 03:38+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/ka/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.17-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
@@ -53,10 +53,8 @@ msgid "Swipe to move selection"
 msgstr "გაუსვით მონიშნულის გადასატანად"
 
 #: ../qml/Keyboard.qml:350
-#, fuzzy
-#| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
-msgstr "მონიშვნის რეჟიმში გადასასვლელად ორჯერ დაატყაპუნეთ"
+msgstr "ორმაგი დატყაპუნება მონიშვნის რეჟიმიდან გასასვლელად"
 
 #: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
@@ -79,10 +77,8 @@ msgid "Azerbaijani"
 msgstr "აზერბაიჯანული"
 
 #: ../qml/keys/languages.js:21
-#, fuzzy
-#| msgid "Persian"
 msgid "Belarusian"
-msgstr "სპარსული"
+msgstr "ბელარუსული"
 
 #: ../qml/keys/languages.js:22
 msgid "Bulgarian"
@@ -137,12 +133,12 @@ msgid "English"
 msgstr "ინგლისური"
 
 #: ../qml/keys/languages.js:34
-#, fuzzy
-#| msgid "English"
 msgid ""
 "English\n"
 "(Dvorak)"
-msgstr "ინგლისური"
+msgstr ""
+"ინგლისური\n"
+"(დვორაკი)"
 
 #: ../qml/keys/languages.js:35
 msgid ""
