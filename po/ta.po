@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2025-08-13 20:02+0000\n"
-"Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
-"Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-keyboard/ta/>\n"
+"PO-Revision-Date: 2026-01-07 00:03+0000\n"
+"Last-Translator: Purushotham N <purshoth2005@gmail.com>\n"
+"Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"keyboard/ta/>\n"
 "Language: ta\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
@@ -53,10 +53,8 @@ msgid "Swipe to move selection"
 msgstr "தேர்வு செய்ததை நகர்த்துவதற்கு, தேய்க்க"
 
 #: ../qml/Keyboard.qml:350
-#, fuzzy
-#| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
-msgstr "தேர்வு செய்யும் முறைக்குள் செல்ல இருமுறைத் தட்டுக"
+msgstr "தேர்வு செய்யும் முறையிலிருந்து வெளியேற இருமுறைத் தட்டுக"
 
 #: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
@@ -79,10 +77,8 @@ msgid "Azerbaijani"
 msgstr "அசெர்பெய்ஜானி"
 
 #: ../qml/keys/languages.js:21
-#, fuzzy
-#| msgid "Persian"
 msgid "Belarusian"
-msgstr "பாரசீகம்"
+msgstr "பெலாரஷ்யன்"
 
 #: ../qml/keys/languages.js:22
 msgid "Bulgarian"
@@ -90,19 +86,23 @@ msgstr "பல்கேரியன்"
 
 #: ../qml/keys/languages.js:23
 msgid "Bengali"
-msgstr ""
+msgstr "வங்காளி"
 
 #: ../qml/keys/languages.js:24
 msgid ""
 "Bengali\n"
 "(Avro)"
 msgstr ""
+"வங்காளி\n"
+"(அவ்ரோ)"
 
 #: ../qml/keys/languages.js:25
 msgid ""
 "Bengali\n"
 "(Probhat)"
 msgstr ""
+"பெங்காலி\n"
+"(பிரபாத்)"
 
 #: ../qml/keys/languages.js:26
 msgid "Bosnian"
@@ -137,18 +137,20 @@ msgid "English"
 msgstr "ஆங்கிலம்"
 
 #: ../qml/keys/languages.js:34
-#, fuzzy
-#| msgid "English"
 msgid ""
 "English\n"
 "(Dvorak)"
-msgstr "ஆங்கிலம்"
+msgstr ""
+"ஆங்கிலம்\n"
+"(டுவோராக்)"
 
 #: ../qml/keys/languages.js:35
 msgid ""
 "English\n"
 "(Colemak)"
 msgstr ""
+"ஆங்கிலம்\n"
+"(கோல்மேக்)"
 
 #: ../qml/keys/languages.js:36
 msgid "Esperanto"
