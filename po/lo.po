@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2023-01-05 10:42+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-01-10 11:04+0000\n"
+"Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/lo/>\n"
 "Language: lo\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.15.1-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
@@ -27,28 +27,27 @@ msgstr "Select All"
 
 #: ../qml/ActionsToolbar.qml:57
 msgid "Redo"
-msgstr ""
+msgstr "ເຮັດຄືນ"
 
 #: ../qml/ActionsToolbar.qml:58
 msgid "Undo"
-msgstr ""
+msgstr "ກັບຄືນຄຳສັ່ງ"
 
 #: ../qml/ActionsToolbar.qml:73
 msgid "Paste"
-msgstr ""
+msgstr "ວາງ"
 
 #: ../qml/ActionsToolbar.qml:74
-#, fuzzy
 msgid "Copy"
-msgstr "Copy"
+msgstr "ສຳເນົາ"
 
 #: ../qml/ActionsToolbar.qml:75
 msgid "Cut"
-msgstr ""
+msgstr "ຕັດ"
 
 #: ../qml/FloatingActions.qml:62
 msgid "Done"
-msgstr ""
+msgstr "ສຳເລັດ"
 
 #: ../qml/Keyboard.qml:350
 msgid "Swipe to move selection"
@@ -68,7 +67,7 @@ msgstr ""
 
 #: ../qml/keys/LanguageMenu.qml:106
 msgid "Settings"
-msgstr "ຕັ້ງຄ່າ"
+msgstr "ການຕັ້ງຄ່າ"
 
 #: ../qml/keys/languages.js:19
 msgid "Arabic"
