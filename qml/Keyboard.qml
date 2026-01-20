@@ -43,7 +43,8 @@ Item {
     objectName: "fullScreenItem"
 
     property bool landscape: width > height
-    readonly property bool tablet: landscape ? width >= units.gu(90) : height >= units.gu(90)
+    readonly property bool tablet: landscape ? width / height <= 1.8 && width >= units.gu(90)
+										: height / width <= 1.8 && height >= units.gu(90)
 
     property bool cursorSwipe: false
     property int prevSwipePositionX
