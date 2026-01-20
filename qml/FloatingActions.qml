@@ -15,44 +15,44 @@ RowLayout {
         margins: units.gu(1)
         topMargin: toolbar.height + units.gu(1)
     }
-    
+
     FloatingActionKey {
         id: startLineButton
-        
+
         Layout.alignment: Qt.AlignLeft
         Layout.preferredWidth: units.gu(5)
         Layout.preferredHeight: units.gu(5)
         action: Action {
-                iconName: "go-first"
-                onTriggered: {
-                    if (cursorSwipeArea.selectionMode) {
-                        fullScreenItem.selectStartOfLine();
-                    } else {
-                        fullScreenItem.moveToStartOfLine();
-                    }
+            iconName: "go-first"
+            onTriggered: {
+                if (cursorSwipeArea.selectionMode) {
+                    fullScreenItem.selectStartOfLine();
+                } else {
+                    fullScreenItem.moveToStartOfLine();
                 }
             }
+        }
     }
-    
+
     FloatingActionKey {
         id: startDocButton
-        
+
         iconRotation: 90
         Layout.alignment: Qt.AlignLeft
         Layout.preferredWidth: units.gu(5)
         Layout.preferredHeight: units.gu(5)
         action: Action {
-                iconName: "go-first"
-                onTriggered: {
-                    if (cursorSwipeArea.selectionMode) {
-                        fullScreenItem.selectStartOfDocument();
-                    } else {
-                        fullScreenItem.moveToStartOfDocument();
-                    }
+            iconName: "go-first"
+            onTriggered: {
+                if (cursorSwipeArea.selectionMode) {
+                    fullScreenItem.selectStartOfDocument();
+                } else {
+                    fullScreenItem.moveToStartOfDocument();
                 }
             }
+        }
     }
-    
+
     FloatingActionKey {
         id: doneButton
 
@@ -93,43 +93,41 @@ RowLayout {
             }
         }
     }
-        
-        
-        
+
     FloatingActionKey {
         id: endDocButton
-        
+
         iconRotation: 90
         Layout.alignment: Qt.AlignRight
         Layout.preferredWidth: units.gu(5)
         Layout.preferredHeight: units.gu(5)
         action: Action {
-                iconName: "go-last"
-                onTriggered: {
-                    if (cursorSwipeArea.selectionMode) {
-                        fullScreenItem.selectEndOfDocument();
-                    } else {
-                        fullScreenItem.moveToEndOfDocument();
-                    }
+            iconName: "go-last"
+            onTriggered: {
+                if (cursorSwipeArea.selectionMode) {
+                    fullScreenItem.selectEndOfDocument();
+                } else {
+                    fullScreenItem.moveToEndOfDocument();
                 }
             }
+        }
     }
-    
+
     FloatingActionKey {
         id: endLineButton
-        
+
         Layout.alignment: Qt.AlignRight
         Layout.preferredWidth: units.gu(5)
         Layout.preferredHeight: units.gu(5)
         action: Action {
-                iconName: "go-last"
-                onTriggered: {
-                    if (cursorSwipeArea.selectionMode) {
-                        fullScreenItem.selectEndOfLine();
-                    } else {
-                        fullScreenItem.moveToEndOfLine();
-                    }
+            iconName: "go-last"
+            onTriggered: {
+                if (cursorSwipeArea.selectionMode) {
+                    fullScreenItem.selectEndOfLine();
+                } else {
+                    fullScreenItem.moveToEndOfLine();
                 }
             }
+        }
     }
 }
