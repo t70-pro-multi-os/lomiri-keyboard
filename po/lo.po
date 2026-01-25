@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2026-01-25 17:49+0000\n"
+"PO-Revision-Date: 2026-01-25 18:03+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/lo/>\n"
@@ -50,19 +50,19 @@ msgstr "ສຳເລັດ"
 
 #: ../qml/Keyboard.qml:350
 msgid "Swipe to move selection"
-msgstr ""
+msgstr "ເລື່ອນເພື່ອຍ້າຍສ່ວນທີ່ເລືອກ"
 
 #: ../qml/Keyboard.qml:350
 msgid "Double-tap to exit selection mode"
-msgstr ""
+msgstr "ແຕະສອງຄັ້ງເພື່ອອອກຈາກໂໝດເລືອກ"
 
 #: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
-msgstr ""
+msgstr "ເລື່ອນເພື່ອຍ້າຍເຄີເຊີ"
 
 #: ../qml/Keyboard.qml:351
 msgid "Double-tap to enter selection mode"
-msgstr ""
+msgstr "ແຕະສອງຄັ້ງເພື່ອເຂົ້າສູ່ໂໝດເລືອກ"
 
 #: ../qml/keys/LanguageMenu.qml:106
 msgid "Settings"
@@ -70,51 +70,55 @@ msgstr "ຕັ້ງຄ່າ"
 
 #: ../qml/keys/languages.js:19
 msgid "Arabic"
-msgstr ""
+msgstr "ອາຣັບ"
 
 #: ../qml/keys/languages.js:20
 msgid "Azerbaijani"
-msgstr ""
+msgstr "ອາເຊີໄບຈານ"
 
 #: ../qml/keys/languages.js:21
 msgid "Belarusian"
-msgstr ""
+msgstr "ເບລາຣຸດ"
 
 #: ../qml/keys/languages.js:22
 msgid "Bulgarian"
-msgstr ""
+msgstr "ບູນກາຣີ"
 
 #: ../qml/keys/languages.js:23
 msgid "Bengali"
-msgstr ""
+msgstr "ເບັງກາລີ"
 
 #: ../qml/keys/languages.js:24
 msgid ""
 "Bengali\n"
 "(Avro)"
 msgstr ""
+"ເບັງກາລີ\n"
+"(Avro)"
 
 #: ../qml/keys/languages.js:25
 msgid ""
 "Bengali\n"
 "(Probhat)"
 msgstr ""
+"ເບັງກາລີ\n"
+"(Probhat)"
 
 #: ../qml/keys/languages.js:26
 msgid "Bosnian"
-msgstr ""
+msgstr "ບົດສະນີ"
 
 #: ../qml/keys/languages.js:27
 msgid "Catalan"
-msgstr ""
+msgstr "ກາຕາລັງ"
 
 #: ../qml/keys/languages.js:28
 msgid "Czech"
-msgstr ""
+msgstr "ເຊັກ"
 
 #: ../qml/keys/languages.js:29
 msgid "Danish"
-msgstr ""
+msgstr "ແດນມາກ"
 
 #: ../qml/keys/languages.js:30
 msgid "German"
@@ -122,33 +126,35 @@ msgstr "ເຢຍລະມັນ"
 
 #: ../qml/keys/languages.js:31
 msgid "Emoji"
-msgstr ""
+msgstr "ອີໂມຈິ"
 
 #: ../qml/keys/languages.js:32
 msgid "Greek"
-msgstr ""
+msgstr "ເກຣັກ"
 
 #: ../qml/keys/languages.js:33
 msgid "English"
 msgstr "ອັງກິດ"
 
 #: ../qml/keys/languages.js:34
-#, fuzzy
-#| msgid "English"
 msgid ""
 "English\n"
 "(Dvorak)"
-msgstr "ອັງກິດ"
+msgstr ""
+"ອັງກິດ\n"
+"(Dvorak)"
 
 #: ../qml/keys/languages.js:35
 msgid ""
 "English\n"
 "(Colemak)"
 msgstr ""
+"ອັງກິດ\n"
+"(Colemak)"
 
 #: ../qml/keys/languages.js:36
 msgid "Esperanto"
-msgstr ""
+msgstr "ເອສເປຣັງໂຕ"
 
 #: ../qml/keys/languages.js:37
 msgid "Spanish"
@@ -156,27 +162,27 @@ msgstr "ສະເປນ"
 
 #: ../qml/keys/languages.js:38
 msgid "Persian"
-msgstr ""
+msgstr "ເປີເຊຍ"
 
 #: ../qml/keys/languages.js:39
 msgid "Finnish"
-msgstr ""
+msgstr "ຟິນແລນ"
 
 #: ../qml/keys/languages.js:40
 msgid "French"
-msgstr "ຟາລັງ"
+msgstr "ຝຣັ່ງ"
 
 #: ../qml/keys/languages.js:41
-#, fuzzy
-#| msgid "French"
 msgid ""
 "French\n"
 "(Swiss)"
-msgstr "ຟາລັງ"
+msgstr ""
+"ຝຣັ່ງ\n"
+"(ສະວິດ)"
 
 #: ../qml/keys/languages.js:42
 msgid "Scottish Gaelic"
-msgstr ""
+msgstr "ສະກັອດຕິສ ແກລິກ"
 
 #: ../qml/keys/languages.js:43
 msgid "Hebrew"
@@ -184,19 +190,19 @@ msgstr "ຢິວ"
 
 #: ../qml/keys/languages.js:44
 msgid "Croatian"
-msgstr ""
+msgstr "ໂຄຣເອເຊຍ"
 
 #: ../qml/keys/languages.js:45
 msgid "Hungarian"
-msgstr ""
+msgstr "ຮົງກາຣີ"
 
 #: ../qml/keys/languages.js:46
 msgid "Icelandic"
-msgstr ""
+msgstr "ໄອສແລນ"
 
 #: ../qml/keys/languages.js:47
 msgid "Italian"
-msgstr ""
+msgstr "ອີຕາລີ"
 
 #: ../qml/keys/languages.js:48
 msgid "Japanese"
@@ -204,39 +210,39 @@ msgstr "ຢີປຸ່ນ"
 
 #: ../qml/keys/languages.js:49
 msgid "Lithuanian"
-msgstr ""
+msgstr "ລີຕົວນີ"
 
 #: ../qml/keys/languages.js:50
 msgid "Latvian"
-msgstr ""
+msgstr "ລັດເວຍ"
 
 #: ../qml/keys/languages.js:51
 msgid "Macedonian"
-msgstr ""
+msgstr "ມາເຊໂດນີ"
 
 #: ../qml/keys/languages.js:52
 msgid "Korean"
-msgstr ""
+msgstr "ເກົາຫຼີ"
 
 #: ../qml/keys/languages.js:53
 msgid "Dutch"
-msgstr ""
+msgstr "ໂຮນລັງ"
 
 #: ../qml/keys/languages.js:54
 msgid "Norwegian"
-msgstr ""
+msgstr "ນອກແວ"
 
 #: ../qml/keys/languages.js:55
 msgid "Polish"
-msgstr ""
+msgstr "ໂປໂລຍ"
 
 #: ../qml/keys/languages.js:56
 msgid "Portuguese"
-msgstr ""
+msgstr "ປອກຕຸຍການ"
 
 #: ../qml/keys/languages.js:57
 msgid "Romanian"
-msgstr ""
+msgstr "ໂຣມານີ"
 
 #: ../qml/keys/languages.js:58
 msgid "Russian"
@@ -244,36 +250,40 @@ msgstr "ລັດເຊຍ"
 
 #: ../qml/keys/languages.js:59
 msgid "Slovenian"
-msgstr ""
+msgstr "ສະໂລວີນີ"
 
 #: ../qml/keys/languages.js:60
 msgid "Serbian"
-msgstr ""
+msgstr "ແຊັກບີ"
 
 #: ../qml/keys/languages.js:61
 msgid "Swedish"
-msgstr ""
+msgstr "ສະວີເດັນ"
 
 #: ../qml/keys/languages.js:62
 msgid "Thai"
-msgstr ""
+msgstr "ໄທ"
 
 #: ../qml/keys/languages.js:63
 msgid "Turkish"
-msgstr ""
+msgstr "ຕວກກີ"
 
 #: ../qml/keys/languages.js:64
 msgid "Ukrainian"
-msgstr ""
+msgstr "ອູແກຣນ"
 
 #: ../qml/keys/languages.js:65
 msgid ""
 "Chinese\n"
 "(Pinyin)"
-msgstr "ຈີນ (ປີນຈິນ)"
+msgstr ""
+"ຈີນ\n"
+"(ພິນອິນ)"
 
 #: ../qml/keys/languages.js:66
 msgid ""
 "Chinese\n"
 "(Chewing)"
-msgstr "ຈີນ"
+msgstr ""
+"ຈີນ\n"
+"(Chewing)"
