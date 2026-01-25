@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2026-01-25 15:46+0000\n"
+"PO-Revision-Date: 2026-01-25 16:48+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/lo/>\n"
@@ -38,7 +38,7 @@ msgstr "ວາງ"
 
 #: ../qml/ActionsToolbar.qml:74
 msgid "Copy"
-msgstr "ສຳເນົາ"
+msgstr "ຄັດລອກ"
 
 #: ../qml/ActionsToolbar.qml:75
 msgid "Cut"
