@@ -1,0 +1,8 @@
+file(GLOB QML_FILES *.qml *.js)
+install(FILES ${QML_FILES}
+    DESTINATION ${LOMIRI_KEYBOARD_DATA_DIR}
+)
+
+install(DIRECTORY keys languages images
+    DESTINATION ${LOMIRI_KEYBOARD_DATA_DIR}
+)

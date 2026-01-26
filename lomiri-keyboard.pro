@@ -91,7 +91,7 @@ coverage.clean_commands = rm -rf $$COVERAGE_DIR
 SUBDIRS = \
     src \
     data \
-    qml \
+    qml5 \
 #    benchmark \
     plugins \
     po \
