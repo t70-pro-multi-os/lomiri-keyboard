@@ -32,7 +32,6 @@
 
 #include <QDir>
 #include <QFile>
-#include <QRegExp>
 
 #include "coreutils.h"
 
