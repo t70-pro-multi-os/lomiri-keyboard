@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2024-05-29 17:23+0000\n"
-"Last-Translator: Ali Beyaz <alipolatbeyaz@gmail.com>\n"
+"PO-Revision-Date: 2026-01-30 10:33+0000\n"
+"Last-Translator: mahmucan nahmudo <erenbalik76@protonmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/tr/>\n"
 "Language: tr\n"
@@ -17,52 +17,52 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.6-dev\n"
+"X-Generator: Weblate 5.16-dev\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
 msgid "Select All"
-msgstr ""
+msgstr "Hepsini Seç"
 
 #: ../qml/ActionsToolbar.qml:57
 msgid "Redo"
-msgstr ""
+msgstr "Yinele"
 
 #: ../qml/ActionsToolbar.qml:58
 msgid "Undo"
-msgstr ""
+msgstr "Geri al"
 
 #: ../qml/ActionsToolbar.qml:73
 msgid "Paste"
-msgstr ""
+msgstr "Yapıştır"
 
 #: ../qml/ActionsToolbar.qml:74
 msgid "Copy"
-msgstr ""
+msgstr "Kopyala"
 
 #: ../qml/ActionsToolbar.qml:75
 msgid "Cut"
-msgstr ""
+msgstr "Kes"
 
 #: ../qml/FloatingActions.qml:62
 msgid "Done"
-msgstr ""
+msgstr "Tamamlandı"
 
 #: ../qml/Keyboard.qml:350
 msgid "Swipe to move selection"
-msgstr ""
+msgstr "Seçimi taşımak için kaydırın"
 
 #: ../qml/Keyboard.qml:350
 msgid "Double-tap to exit selection mode"
-msgstr ""
+msgstr "Seçim modundan çıkmak için iki kez dokunun"
 
 #: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
-msgstr ""
+msgstr "İmleci hareket ettirmek için kaydırın"
 
 #: ../qml/Keyboard.qml:351
 msgid "Double-tap to enter selection mode"
-msgstr ""
+msgstr "Seçim moduna girmek için iki kez dokunun"
 
 #: ../qml/keys/LanguageMenu.qml:106
 msgid "Settings"
@@ -78,29 +78,31 @@ msgstr "Azerice"
 
 #: ../qml/keys/languages.js:21
 msgid "Belarusian"
-msgstr ""
+msgstr "Belarusça"
 
 #: ../qml/keys/languages.js:22
-#, fuzzy
-#| msgid "Hungarian"
 msgid "Bulgarian"
-msgstr "Macarca"
+msgstr "Bulgarca"
 
 #: ../qml/keys/languages.js:23
 msgid "Bengali"
-msgstr ""
+msgstr "Bengalce"
 
 #: ../qml/keys/languages.js:24
 msgid ""
 "Bengali\n"
 "(Avro)"
 msgstr ""
+"Bengalce\n"
+"(Avro)"
 
 #: ../qml/keys/languages.js:25
 msgid ""
 "Bengali\n"
 "(Probhat)"
 msgstr ""
+"Bengalce\n"
+"(Probhat)"
 
 #: ../qml/keys/languages.js:26
 msgid "Bosnian"
@@ -140,17 +142,17 @@ msgstr "İngilizce"
 msgid ""
 "English\n"
 "(Dvorak)"
-msgstr "İngilizce"
+msgstr "İngilizce (Dvorak)"
 
 #: ../qml/keys/languages.js:35
 msgid ""
 "English\n"
 "(Colemak)"
-msgstr ""
+msgstr "İngilizce (Colemak)"
 
 #: ../qml/keys/languages.js:36
 msgid "Esperanto"
-msgstr ""
+msgstr "Esperanto"
 
 #: ../qml/keys/languages.js:37
 msgid "Spanish"
@@ -158,7 +160,7 @@ msgstr "İspanyolca"
 
 #: ../qml/keys/languages.js:38
 msgid "Persian"
-msgstr ""
+msgstr "Farsça"
 
 #: ../qml/keys/languages.js:39
 msgid "Finnish"
@@ -174,7 +176,9 @@ msgstr "Fransızca"
 msgid ""
 "French\n"
 "(Swiss)"
-msgstr "Fransızca"
+msgstr ""
+"Fransızca\n"
+" (İsviçre)"
 
 #: ../qml/keys/languages.js:42
 msgid "Scottish Gaelic"
@@ -206,7 +210,7 @@ msgstr "Japonca"
 
 #: ../qml/keys/languages.js:49
 msgid "Lithuanian"
-msgstr ""
+msgstr "Litvanya dili"
 
 #: ../qml/keys/languages.js:50
 msgid "Latvian"
@@ -214,11 +218,11 @@ msgstr "Letonca"
 
 #: ../qml/keys/languages.js:51
 msgid "Macedonian"
-msgstr ""
+msgstr "Makedonca"
 
 #: ../qml/keys/languages.js:52
 msgid "Korean"
-msgstr ""
+msgstr "Korece"
 
 #: ../qml/keys/languages.js:53
 msgid "Dutch"
@@ -258,11 +262,11 @@ msgstr "İsveççe"
 
 #: ../qml/keys/languages.js:62
 msgid "Thai"
-msgstr ""
+msgstr "Tay dili"
 
 #: ../qml/keys/languages.js:63
 msgid "Turkish"
-msgstr ""
+msgstr "Türkçe"
 
 #: ../qml/keys/languages.js:64
 msgid "Ukrainian"
