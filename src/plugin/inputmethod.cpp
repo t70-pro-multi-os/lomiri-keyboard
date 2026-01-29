@@ -49,7 +49,6 @@
 
 #include <QApplication>
 #include <QWidget>
-#include <QDesktopWidget>
 
 
 class MImUpdateEvent;
