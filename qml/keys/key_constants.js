@@ -75,9 +75,9 @@ var emailLayoutUrlKeyPadding = 1.5; // gu
 var languageMenuListViewPadding = 2.22; // gu
 
 var tabletWordribbonHeight = 6; // gu
-var phoneWordribbonHeight = 4; // gu
+var phoneWordribbonHeight = 5; // gu
 var tabletWordRibbonFontSize = 17 // dp
-var phoneWordRibbonFontSize = 14 // dp
+var phoneWordRibbonFontSize = 15 // dp
 
 var phoneKeyboardHeightPortrait = 0.40; // percent of screen
 var phoneKeyboardHeightLandscape = 0.57; // percent of screen
