@@ -82,6 +82,9 @@ var phoneWordRibbonFontSize = 14 // dp
 var phoneKeyboardHeightPortrait = 0.40; // percent of screen
 var phoneKeyboardHeightLandscape = 0.57; // percent of screen
 
+var tallPhoneKeyboardHeightPortrait = 0.35; // percent of screen
+var tallPhoneKeyboardHeightLandscape = 0.50; // percent of screen
+
 var tabletKeyboardHeightPortrait = 0.31; // percent of screen
 var tabletKeyboardHeightLandscape = 0.47; // percent of screen
 
