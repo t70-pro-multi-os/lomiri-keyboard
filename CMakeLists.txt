@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.25)
-project(lomiri-keyboard VERSION 1.0.3 LANGUAGES C CXX)
+project(lomiri-keyboard VERSION 1.2.0 LANGUAGES C CXX)
 
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
 
