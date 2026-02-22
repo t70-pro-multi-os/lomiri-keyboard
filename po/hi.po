@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2026-02-20 16:27+0000\n"
+"PO-Revision-Date: 2026-02-28 06:09+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/hi/>\n"
@@ -53,15 +53,15 @@ msgstr "स्वाइप करें तो सेलेक्शन को �
 
 #: ../qml/Keyboard.qml:350
 msgid "Double-tap to exit selection mode"
-msgstr "दो बार टैप करने से सेलेक्शन मोड को बंद कर दिया जाएगा।"
+msgstr "चयन मोड से बाहर निकलने के लिए दो बार टैप करें"
 
 #: ../qml/Keyboard.qml:351
 msgid "Swipe to move cursor"
-msgstr "स्वाइप करें तो कursor को स्थानांतरित करें।"
+msgstr "कर्सर को स्थानांतरित करने के लिए स्वाइप करें"
 
 #: ../qml/Keyboard.qml:351
 msgid "Double-tap to enter selection mode"
-msgstr "ડबल-टैप करने से चयनात्मक प्रक्रिया मोड में प्रवेश होगा।"
+msgstr "चयन मोड में प्रवेश करने के लिए दो बार टैप करें"
 
 #: ../qml/keys/LanguageMenu.qml:106
 msgid "Settings"
@@ -69,10 +69,7 @@ msgstr "निर्देशित"
 
 #: ../qml/keys/languages.js:19
 msgid "Arabic"
-msgstr ""
-"I don't see any UI string provided. Please provide the UI string you would "
-"like me to translate, and I'll be happy to assist you in translating it to "
-"Hindi."
+msgstr "अरबी"
 
 #: ../qml/keys/languages.js:20
 msgid "Azerbaijani"
@@ -90,74 +87,43 @@ msgstr ""
 
 #: ../qml/keys/languages.js:23
 msgid "Bengali"
-msgstr ""
-"I don't see any UI string provided in Bengali that needs translation. Please "
-"provide the UI string you'd like me to translate into Hindi, along with any "
-"specific requirements or context you have in mind. I'll be happy to help!"
+msgstr "बंगाली"
 
 #: ../qml/keys/languages.js:24
 msgid ""
 "Bengali\n"
 "(Avro)"
 msgstr ""
-"Bengali\n"
-"(अव्रो)\n"
-"\n"
-"Note: \"Avro\" is an English word in Hindi, which refers to a type of "
-"currency unit (₹)."
+"बंगाली\n"
+"(अव्रो)"
 
 #: ../qml/keys/languages.js:25
 msgid ""
 "Bengali\n"
 "(Probhat)"
 msgstr ""
-"பெங்காலி\n"
-"(Probhat)\n"
-"\n"
-"-Probhat-\n"
-"\n"
-"स्त्रील्का"
+"बंगाली \n"
+"(प्रभात)"
 
 #: ../qml/keys/languages.js:26
 msgid "Bosnian"
-msgstr ""
-"स्रोत: \"Bosnian\"\n"
-"\n"
-" अनुवाद: बोस्नियाई"
+msgstr "बोस्नियाई"
 
 #: ../qml/keys/languages.js:27
 msgid "Catalan"
-msgstr ""
-"कैथलान (Kathalān) को हिंदी में अनुवादित करने पर, हम पाते हैं:\n"
-"\n"
-"कैटालोनिया (Katālonyā)\n"
-"\n"
-"कैथलान शब्द का हिंदी में वर्तन रूप 'काथलान' या 'कठालान' हो सकता है, लेकिन यहाँ मैंने "
-"'कठालान' चुना है।\n"
-"\n"
-"यह ध्यान देना महत्वपूर्ण है कि 'कैथलान' शब्द का उपयोग विशेष रूप से हिंदी में 'कैथलोनिक' या "
-"'कैथलोनीय' वाली चीजों को संदर्भित करने के लिए होता है, जैसे कि एक देश या संगठन।"
+msgstr "कातालान"
 
 #: ../qml/keys/languages.js:28
 msgid "Czech"
-msgstr ""
-"I don't see a UI string provided. Please share the UI string you'd like me "
-"to translate to Hindi, and I'll be happy to help."
+msgstr "चेक"
 
 #: ../qml/keys/languages.js:29
 msgid "Danish"
-msgstr ""
-"I can't provide a translation of \"Danish\" as it is a proper noun referring "
-"to a country or a people, and translating it would be unnecessary.\n"
-"\n"
-"However, if you meant to ask for a translation of the UI string that "
-"contains the word \"Danish\", please provide the actual text."
+msgstr "डेनिश"
 
 #: ../qml/keys/languages.js:30
 msgid "German"
-msgstr ""
-"I don't see any UI string provided in German. Please provide the string "
-"you'd like me to translate, and I'll be happy to assist you."
+msgstr "जर्मन"
 
 #: ../qml/keys/languages.js:31
 msgid "Emoji"
