@@ -9,7 +9,7 @@ LIBS += \
     $${TOP_BUILDDIR}/$${LOMIRI_KEYBOARD_LIB} \
     -lgsettings-qt
 PRE_TARGETDEPS += $${TOP_BUILDDIR}/$${LOMIRI_KEYBOARD_VIEW_LIB} $${TOP_BUILDDIR}/$${LOMIRI_KEYBOARD_LIB}
-INCLUDEPATH += ../lib ../
+INCLUDEPATH += ../lib ../view
 DEFINES += MALIIT_DEFAULT_PROFILE=\\\"$$MALIIT_DEFAULT_PROFILE\\\"
 
 emoji_data.target = emojidata.xml

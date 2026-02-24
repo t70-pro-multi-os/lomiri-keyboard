@@ -28,11 +28,6 @@ add_custom_command(OUTPUT emojidata.h
     DEPENDS emojidata.xml
 )
 
-target_include_directories(lomiri-keyboard-plugin PRIVATE
-    ..
-    ../lib
-)
-
 target_link_libraries(lomiri-keyboard-plugin PRIVATE
     lomiri-keyboard
     lomiri-keyboard-view

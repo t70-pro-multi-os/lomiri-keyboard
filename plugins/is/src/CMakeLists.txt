@@ -4,10 +4,6 @@ qt_add_plugin(${PLUGIN_TARGET} SHARED
     ${PLUGIN_SOURCES}
 )
 
-target_include_directories(${PLUGIN_TARGET} PRIVATE
-    ../../westernsupport
-)
-
 target_link_libraries(${PLUGIN_TARGET} PRIVATE
     westernsupport
     Qt::Core

@@ -8,10 +8,6 @@ target_compile_definitions(${PLUGIN_TARGET} PRIVATE
     HUNSPELL_DICT_PATH=\"${HUNSPELL_DICT_PATH}\"
 )
 
-target_include_directories(${PLUGIN_TARGET} PRIVATE
-    ../../westernsupport
-)
-
 target_link_libraries(${PLUGIN_TARGET} PRIVATE
     westernsupport
     Qt::Core

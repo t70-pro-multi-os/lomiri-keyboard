@@ -9,6 +9,10 @@ qt_add_library(westernsupport STATIC
 )
 set_target_properties(westernsupport PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
+target_include_directories(westernsupport PUBLIC
+  $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>
+)
+
 target_compile_definitions(westernsupport PRIVATE
     WESTERNSUPPORT_LIBRARY
     HUNSPELL_DICT_PATH=\"${HUNSPELL_DICT_PATH}\"
