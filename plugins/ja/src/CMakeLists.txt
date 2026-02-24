@@ -1,21 +1,16 @@
 file(GLOB PLUGIN_SOURCES *.cpp *.h)
 set(PLUGIN_SOURCES
     ${PLUGIN_SOURCES}
-    ${CMAKE_SOURCE_DIR}/src/lib/logic/abstractlanguageplugin.h
-    ${CMAKE_SOURCE_DIR}/src/lib/logic/abstractlanguageplugin.cpp
 )
 
 qt_add_plugin(${PLUGIN_TARGET} SHARED
     ${PLUGIN_SOURCES}
 )
 
-target_include_directories(${PLUGIN_TARGET} PRIVATE
-    ${CMAKE_SOURCE_DIR}/src/lib/logic
-)
-
 target_link_libraries(${PLUGIN_TARGET} PRIVATE
     Qt::Core
     PkgConfig::MALIIT6_PLUGINS
+    languageplugin
 )
 
 install(TARGETS ${PLUGIN_TARGET}

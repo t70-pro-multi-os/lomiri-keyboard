@@ -5,8 +5,6 @@ file(GLOB PLUGIN_SOURCES
 set(PLUGIN_SOURCES
     ${PLUGIN_SOURCES}
     AvroPhonetic
-    ${CMAKE_SOURCE_DIR}/src/lib/logic/abstractlanguageplugin.h
-    ${CMAKE_SOURCE_DIR}/src/lib/logic/abstractlanguageplugin.cpp
 )
 
 qt_add_plugin(${PLUGIN_TARGET} SHARED
@@ -15,12 +13,12 @@ qt_add_plugin(${PLUGIN_TARGET} SHARED
 
 target_include_directories(${PLUGIN_TARGET} PRIVATE
     libengine
-    ${CMAKE_SOURCE_DIR}/src/lib/logic
 )
 
 target_link_libraries(${PLUGIN_TARGET} PRIVATE
     Qt::Core
     PkgConfig::MALIIT6_PLUGINS
+    languageplugin
 )
 
 install(TARGETS ${PLUGIN_TARGET}

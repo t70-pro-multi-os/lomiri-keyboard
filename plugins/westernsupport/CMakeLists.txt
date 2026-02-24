@@ -1,5 +1,4 @@
 qt_add_library(westernsupport STATIC
-    ../../src/lib/logic/abstractlanguageplugin.cpp ../../src/lib/logic/abstractlanguageplugin.h
     candidatescallback.cpp candidatescallback.h
     spellchecker.cpp spellchecker.h
     spellpredictworker.cpp spellpredictworker.h
@@ -15,18 +14,13 @@ target_compile_definitions(westernsupport PRIVATE
     HUNSPELL_DICT_PATH=\"${HUNSPELL_DICT_PATH}\"
 )
 
-target_include_directories(westernsupport PUBLIC
-    ../../src
-    ../../src/lib
-    ../../src/lib/logic
-)
-
 target_link_libraries(westernsupport PUBLIC
     Qt::Core
     Qt6::Core5Compat
     PkgConfig::MALIIT6_PLUGINS
     PkgConfig::HUNSPELL
     ${PRESAGE}
+    languageplugin
 )
 
 install(TARGETS westernsupport
