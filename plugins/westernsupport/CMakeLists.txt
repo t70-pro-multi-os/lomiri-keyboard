@@ -8,6 +8,7 @@ qt_add_library(westernsupport STATIC
     westernsupport.cpp westernsupport.h
     westernsupport_global.h
 )
+set_target_properties(westernsupport PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 target_compile_definitions(westernsupport PRIVATE
     WESTERNSUPPORT_LIBRARY

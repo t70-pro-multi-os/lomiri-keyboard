@@ -18,6 +18,7 @@ qt_add_library(lomiri-keyboard STATIC
     models/wordcandidate.cpp models/wordcandidate.h
     models/wordribbon.cpp models/wordribbon.h
 )
+set_target_properties(lomiri-keyboard PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 target_link_libraries(lomiri-keyboard PUBLIC
     Qt::Core
