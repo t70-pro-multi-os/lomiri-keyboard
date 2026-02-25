@@ -67,8 +67,11 @@ void SpellPredictWorker::parsePredictionText(const QString& surroundingLeft, con
         std::vector<std::string>::const_iterator it;
         for (it = predictions.begin(); it != predictions.end(); ++it) {
             QString prediction = QString::fromStdString(*it);
+            if (prediction.isEmpty()) {
+                continue;
+            }
             // Presage will implicitly learn any words the user types as part
-            // of its prediction model, so we only provide predictions for 
+            // of its prediction model, so we only provide predictions for
             // words that have been explicitly added to the spellcheck dictionary.
             QString predictionTitleCase = prediction;
             predictionTitleCase[0] = prediction.at(0).toUpper();
