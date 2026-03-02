@@ -18,6 +18,8 @@ SOURCES += coreutils.cpp
 
 include(../word-prediction.pri)
 
+DEFINES += "DEFAULT_PLUGIN=\\\"$${LOMIRI_KEYBOARD_PLUGIN_DIR}/en/libenplugin.so\\\""
+
 # for plugins
 API_HEADERS = logic/languageplugininterface.h
 API_HEADERS += logic/abstractplugininterface.h

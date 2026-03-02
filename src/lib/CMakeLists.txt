@@ -38,6 +38,10 @@ qt_add_library(lomiri-keyboard STATIC
 )
 set_target_properties(lomiri-keyboard PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
+target_compile_definitions(lomiri-keyboard PRIVATE
+    DEFAULT_PLUGIN=\"${LOMIRI_KEYBOARD_PLUGIN_DIR}/en/libenplugin.so\"
+)
+
 target_include_directories(languageplugin PUBLIC
   $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>
 )
