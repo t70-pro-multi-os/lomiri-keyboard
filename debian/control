@@ -558,10 +558,3 @@ Depends: lomiri-keyboard (= ${binary:Version}),
          ${shlibs:Depends},
 Description: Lomiri on-screen keyboard data files - Ukrainian
  Data files for the Lomiri virtual keyboard - Ukrainian
-
-Package: qml-module-lomiri-keyboard
-Architecture: any
-Depends: ${misc:Depends},
-         ${shlibs:Depends},
-Description: Lomiri on-screen keyboard data files - QML plugin
- QMl extension for the Lomiri virtual keyboard
