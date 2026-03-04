@@ -308,7 +308,7 @@ Item {
 
         Connections {
             target: input_method
-            onActivateAutocaps: {
+            function onActivateAutocaps() {
                 if (keypad.state == "CHARACTERS" && keypad.activeKeypadState != "CAPSLOCK" && !cursorSwipe) {
                     keypad.activeKeypadState = "SHIFTED";
                     keypad.autoCapsTriggered = true;
@@ -317,17 +317,17 @@ Item {
                 }
             }
 
-            onKeyboardReset: {
+            function onKeyboardReset() {
                 keypad.state = "CHARACTERS"
             }
-            onDeactivateAutocaps: {
+            function onDeactivateAutocaps() {
                 if(keypad.autoCapsTriggered) {
                     keypad.activeKeypadState = "NORMAL";
                     keypad.autoCapsTriggered = false;
                 }
                 keypad.delayedAutoCaps = false;
             }
-            onThemeChanged: Theme.load(target.theme)
+            function onThemeChanged(theme) { Theme.load(target.theme) }
         }
         
         FloatingActions {

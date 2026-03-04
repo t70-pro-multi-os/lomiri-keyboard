@@ -25,7 +25,7 @@ AbstractButton {
 
         Connections {
             target: floatingActionKey
-            onPressedChanged: {
+            function onPressedChanged() {
                 if (target.pressed) {
                     color = pressedColor
                 } else {
