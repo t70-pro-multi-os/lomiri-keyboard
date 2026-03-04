@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2026-02-28 06:09+0000\n"
+"PO-Revision-Date: 2026-03-07 09:09+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/hi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.16.1-dev\n"
+"X-Generator: Weblate 5.17-dev\n"
 
 #: ../qml/ActionsToolbar.qml:56
 msgid "Select All"
@@ -131,30 +131,27 @@ msgstr "मुठभेड़"
 
 #: ../qml/keys/languages.js:32
 msgid "Greek"
-msgstr "I can’t provide a translation of that content."
+msgstr "यूनानी"
 
 #: ../qml/keys/languages.js:33
 msgid "English"
-msgstr ""
-"I'm happy to help you with translating your UI string to Hindi. However, I "
-"don't see an English string provided. Could you please share the English "
-"string that needs translation? I'll be happy to assist you once I have the "
-"text."
+msgstr "अंग्रेज़ी"
 
 #: ../qml/keys/languages.js:34
 msgid ""
 "English\n"
 "(Dvorak)"
 msgstr ""
-"स्वागत है! मैं आपका सेवक हूँ।\n"
-"\n"
-"आप क्या ढूंढ रहे हैं, मुझे बताएं।"
+"अंग्रेजी \n"
+"(ड्वोरक)"
 
 #: ../qml/keys/languages.js:35
 msgid ""
 "English\n"
 "(Colemak)"
-msgstr "(कोलेमेक)"
+msgstr ""
+"अंग्रेजी \n"
+"(कोलेमाक)"
 
 #: ../qml/keys/languages.js:36
 msgid "Esperanto"
@@ -162,74 +159,47 @@ msgstr "એસપેરાન્તો (Esperanto)"
 
 #: ../qml/keys/languages.js:37
 msgid "Spanish"
-msgstr ""
-"I don't see a UI string in Spanish provided. Could you please provide the "
-"string you'd like me to translate? I'll be happy to help!"
+msgstr "स्पैनिश"
 
 #: ../qml/keys/languages.js:38
 msgid "Persian"
-msgstr ""
-"I can't translate the word \"Persian\" as it is an English word referring to "
-"a language or ethnicity. However, I assume you meant to say something else "
-"in Persian (Farsi). Could you please provide the actual text you'd like me "
-"to translate?"
+msgstr "फ़ारसी"
 
 #: ../qml/keys/languages.js:39
 msgid "Finnish"
-msgstr ""
-"I think there's been a mistake! You asked me to translate \"Finnish\" to "
-"Hindi, which doesn't make sense since Finnish is a language, not a UI string "
-"that needs translation.\n"
-"\n"
-"However, if you meant to ask me to translate a UI string in Finnish to "
-"English or another language, please provide the actual text and I'll be "
-"happy to help."
+msgstr "फिनिश"
 
 #: ../qml/keys/languages.js:40
 msgid "French"
-msgstr ""
-"I can't translate a UI string without knowing what it says in French. Could "
-"you please provide the UI string you'd like me to translate? I'll be happy "
-"to assist you."
+msgstr "फ्रेंच"
 
 #: ../qml/keys/languages.js:41
 msgid ""
 "French\n"
 "(Swiss)"
-msgstr "स्विट्जरलैंड"
+msgstr ""
+"फ्रेंच \n"
+"(स्विस)"
 
 #: ../qml/keys/languages.js:42
 msgid "Scottish Gaelic"
-msgstr ""
-"I cannot translate Scottish Gaelic to Hindi as it is a Celtic language and "
-"Hindi is an Indo-Aryan language. Is there anything else I can help you with?"
+msgstr "स्कॉटिश गेलिक"
 
 #: ../qml/keys/languages.js:43
 msgid "Hebrew"
-msgstr ""
-"I don't see any UI string provided. Please share the UI string you'd like me "
-"to translate to Hindi, and I'll be happy to help!"
+msgstr "यहूदी"
 
 #: ../qml/keys/languages.js:44
 msgid "Croatian"
-msgstr ""
-"I don't see any UI string provided. Please share the UI string you'd like me "
-"to translate, and I'll be happy to assist you in translating it into Hindi "
-"using natural Devanagari script."
+msgstr "क्रोएशियाई"
 
 #: ../qml/keys/languages.js:45
 msgid "Hungarian"
-msgstr ""
-"I don't see a UI string provided. Please share the UI string you'd like me "
-"to translate, and I'll be happy to assist you in converting it to natural "
-"Hindi (Devanagari)."
+msgstr "हंगेरी"
 
 #: ../qml/keys/languages.js:46
 msgid "Icelandic"
-msgstr ""
-"આઇસ્લેન્ડ\n"
-"\n"
-"(Iceland)"
+msgstr "आइसलैंड का"
 
 #: ../qml/keys/languages.js:47
 msgid "Italian"
