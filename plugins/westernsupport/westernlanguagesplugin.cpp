@@ -13,6 +13,7 @@ WesternLanguagesPlugin::WesternLanguagesPlugin(QObject *parent) :
     m_spellPredictThread = new QThread();
     m_spellPredictWorker = new SpellPredictWorker();
     m_spellPredictWorker->moveToThread(m_spellPredictThread);
+    connect(m_spellPredictThread, SIGNAL(finished()), m_spellPredictWorker, SLOT(deleteLater()));
 
     connect(m_spellPredictWorker, SIGNAL(newSpellingSuggestions(QString, QStringList)), this, SLOT(spellCheckFinishedProcessing(QString, QStringList)));
     connect(m_spellPredictWorker, SIGNAL(newPredictionSuggestions(QString, QStringList)), this, SIGNAL(newPredictionSuggestions(QString, QStringList)));
@@ -27,7 +28,6 @@ WesternLanguagesPlugin::WesternLanguagesPlugin(QObject *parent) :
 
 WesternLanguagesPlugin::~WesternLanguagesPlugin()
 {
-    m_spellPredictWorker->deleteLater();
     m_spellPredictThread->quit();
     m_spellPredictThread->wait();
 }

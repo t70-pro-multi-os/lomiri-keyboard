@@ -11,6 +11,7 @@ PinyinPlugin::PinyinPlugin(QObject *parent) :
     m_pinyinThread = new QThread();
     m_pinyinAdapter = new PinyinAdapter();
     m_pinyinAdapter->moveToThread(m_pinyinThread);
+    connect(m_pinyinThread, SIGNAL(finished()), m_pinyinAdapter, SLOT(deleteLater()));
 
     connect(m_pinyinAdapter, SIGNAL(newPredictionSuggestions(QString, QStringList)), this, SLOT(finishedProcessing(QString, QStringList)));
     connect(this, SIGNAL(parsePredictionText(QString)), m_pinyinAdapter, SLOT(parse(QString)));
@@ -20,7 +21,6 @@ PinyinPlugin::PinyinPlugin(QObject *parent) :
 
 PinyinPlugin::~PinyinPlugin()
 {
-    m_pinyinAdapter->deleteLater();
     m_pinyinThread->quit();
     m_pinyinThread->wait();
 }

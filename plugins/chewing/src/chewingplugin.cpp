@@ -11,6 +11,7 @@ ChewingPlugin::ChewingPlugin(QObject *parent) :
     m_chewingThread = new QThread();
     m_chewingAdapter = new ChewingAdapter();
     m_chewingAdapter->moveToThread(m_chewingThread);
+    connect(m_chewingThread, SIGNAL(finished()), m_chewingAdapter, SLOT(deleteLater()));
 
     connect(m_chewingAdapter, SIGNAL(newPredictionSuggestions(QString, QStringList)), this, SLOT(finishedProcessing(QString, QStringList)));
     connect(this, SIGNAL(parsePredictionText(QString)), m_chewingAdapter, SLOT(parse(QString)));
@@ -20,7 +21,6 @@ ChewingPlugin::ChewingPlugin(QObject *parent) :
 
 ChewingPlugin::~ChewingPlugin()
 {
-    m_chewingAdapter->deleteLater();
     m_chewingThread->quit();
     m_chewingThread->wait();
 }
