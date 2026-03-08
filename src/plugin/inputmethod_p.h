@@ -101,7 +101,7 @@ public:
         , editor(EditorOptions(), new Model::Text, new Logic::WordEngine)
         , event_handler()
         , host(host)
-        , view(0)
+        , view(nullptr)
         , autocapsEnabled(false)
         , wordEngineEnabled(false)
         , contentType(InputMethod::FreeTextContentType)
@@ -114,8 +114,8 @@ public:
         , preedit("")
         , m_geometry(new KeyboardGeometry(q))
         , m_settings()
-        , m_greeterStatus(new GreeterStatus())
-        , wordRibbon(new WordRibbon)
+        , m_greeterStatus(new GreeterStatus(q))
+        , wordRibbon(new WordRibbon(q))
         , previous_position(-1)
     {
         view = createWindow(host);
