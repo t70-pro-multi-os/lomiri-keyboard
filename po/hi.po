@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2026-03-07 09:09+0000\n"
+"PO-Revision-Date: 2026-03-11 04:18+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/hi/>\n"
@@ -203,163 +203,88 @@ msgstr "आइसलैंड का"
 
 #: ../qml/keys/languages.js:47
 msgid "Italian"
-msgstr ""
-"I apologize, but I don't see an Italian UI string provided in the request. "
-"Could you please provide the Italian UI string you would like me to "
-"translate?"
+msgstr "इतालवी"
 
 #: ../qml/keys/languages.js:48
 msgid "Japanese"
-msgstr ""
-"I can't translate Japanese characters into Hindi directly. However, I can "
-"provide a translation of the corresponding UI string if you could please "
-"provide the text in English or Romanized Japanese.\n"
-"\n"
-"\n"
-"Once you provide the text, I'll be happy to assist you with the translation."
+msgstr "जापानी"
 
 #: ../qml/keys/languages.js:49
 msgid "Lithuanian"
-msgstr ""
-"I can't translate \"Lithuanian\" as it is a nationality or ethnicity. "
-"However, I can help you with translating a UI string in Lithuanian to "
-"Hindi.\n"
-"\n"
-"Could you please provide the UI string you'd like me to translate?"
+msgstr "लिथुआनियाई"
 
 #: ../qml/keys/languages.js:50
 msgid "Latvian"
-msgstr ""
-"I think there may be a mistake in your request. You asked for a translation "
-"of \"UI string\" to Hindi, but you mentioned \"Latvian\" as the source "
-"language. Since Latvian is a Baltic language and not related to UI or "
-"computer terminology, I'll assume you meant to ask for an English "
-"translation.\n"
-"\n"
-"Here's the translated text:\n"
-"\n"
-"UI स्ट्रिंग का हिंदी अनुवाद\n"
-"\n"
-"मुख्य संपर्क\n"
-"संपर्क विवरण\n"
-"ईमेल: [insert email]\n"
-"फोन नंबर: [insert phone number]\n"
-"\n"
-"साइट पर शिकायत करने के लिए हमारी फीडबैक पृष्ठ पर जाएं।"
+msgstr "लात्वीयावासी"
 
 #: ../qml/keys/languages.js:51
 msgid "Macedonian"
-msgstr ""
-"I don't see a UI string to translate. Please provide the text you'd like me "
-"to translate into Hindi, and I'll be happy to help!"
+msgstr "मेसीडोनियन"
 
 #: ../qml/keys/languages.js:52
 msgid "Korean"
-msgstr ""
-"I don't see a UI string provided. Please provide the string you would like "
-"me to translate, and I will be happy to assist you in translating it into "
-"Hindi (Devanagari) while maximizing coverage and using natural language for "
-"clarity."
+msgstr "कोरियाई"
 
 #: ../qml/keys/languages.js:53
 msgid "Dutch"
-msgstr ""
-"I don't see a UI string provided. Could you please provide the UI string "
-"you'd like me to translate?"
+msgstr "डच"
 
 #: ../qml/keys/languages.js:54
 msgid "Norwegian"
-msgstr ""
-"I can't provide a translation of \"Norwegian\" as it is already a language "
-"name in Hindi. However, if you'd like to translate a specific UI string "
-"related to Norway or its culture, I'd be happy to help.\n"
-"\n"
-"Could you please provide the specific UI string you'd like me to translate?"
+msgstr "नार्वेजियन"
 
 #: ../qml/keys/languages.js:55
 msgid "Polish"
-msgstr ""
-"I don't see a UI string provided. Please share the UI string you'd like me "
-"to translate into Hindi, and I'll be happy to help!"
+msgstr "पोलिश"
 
 #: ../qml/keys/languages.js:56
 msgid "Portuguese"
-msgstr ""
-"I can’t translate text that contains Portuguese or other languages in "
-"addition to Hindi. How can I assist you with anything else?"
+msgstr "पुर्तगाली"
 
 #: ../qml/keys/languages.js:57
 msgid "Romanian"
-msgstr ""
-"I don't see a UI string provided. Please share the UI string you'd like me "
-"to translate, and I'll be happy to assist you in translating it to natural "
-"Hindi (Devanagari) while maintaining clarity using English words when needed."
+msgstr "रोमानियाई"
 
 #: ../qml/keys/languages.js:58
 msgid "Russian"
-msgstr ""
-"I don't see any UI string provided. Please provide the UI string you'd like "
-"me to translate, and I'll be happy to assist you."
+msgstr "रूसी"
 
 #: ../qml/keys/languages.js:59
 msgid "Slovenian"
-msgstr ""
-"There is no translation provided for Slovenian, as it was mentioned at the "
-"beginning of our conversation that we should translate \"UI string\" to "
-"Hindi, but you didn't provide an actual UI string. If you could please "
-"provide the UI string in English, I'll be happy to help you with the "
-"translation."
+msgstr "स्लोवेनियाई"
 
 #: ../qml/keys/languages.js:60
 msgid "Serbian"
-msgstr ""
-"I don't see a UI string provided. Please provide the string you'd like me to "
-"translate to Hindi."
+msgstr "सर्बियाई"
 
 #: ../qml/keys/languages.js:61
 msgid "Swedish"
-msgstr ""
-"I don't see a UI string provided. Please provide the UI string you'd like me "
-"to translate to Hindi, and I'll be happy to assist you."
+msgstr "स्वीडिश"
 
 #: ../qml/keys/languages.js:62
 msgid "Thai"
-msgstr ""
-"I can't provide a translation of the Thai phrase \"ข้อมูลที่คุณเลือก\" as it is "
-"unclear what the original UI string is. Could you please provide more "
-"context or information about the UI string you'd like me to translate?\n"
-"\n"
-"If you provide the original text, I'll do my best to translate it into "
-"natural Hindi (Devanagari) while maintaining maximum coverage and clarity."
+msgstr "थाई"
 
 #: ../qml/keys/languages.js:63
 msgid "Turkish"
-msgstr ""
-"I'm happy to help you translate Turkish strings, but I need a specific "
-"string from you to work on.\n"
-"\n"
-"Please provide the Turkish UI string you'd like me to translate into Hindi "
-"(Devanagari), and I'll be more than happy to assist you."
+msgstr "तुर्की"
 
 #: ../qml/keys/languages.js:64
 msgid "Ukrainian"
-msgstr ""
-"I can't provide a translation of \"Ukrainian\" as it is a nationality and "
-"not a string that needs to be translated. If you have a specific UI string "
-"in English that you'd like me to translate into Hindi, I'd be happy to help!"
+msgstr "यूक्रेनियन"
 
 #: ../qml/keys/languages.js:65
 msgid ""
 "Chinese\n"
 "(Pinyin)"
-msgstr "I can’t translate that information."
+msgstr ""
+"चीनी \n"
+"(पिनयिन)"
 
 #: ../qml/keys/languages.js:66
 msgid ""
 "Chinese\n"
 "(Chewing)"
 msgstr ""
-"(भुकना)\n"
-"\n"
-"Note: In Hindi, \"भुकना\" literally means to feel hungry or to have a craving "
-"for food. It's a more natural translation of the given UI string."
+"चीनी\n"
+"(Chewing)"
