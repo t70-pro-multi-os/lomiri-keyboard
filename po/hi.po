@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2026-03-11 04:18+0000\n"
+"PO-Revision-Date: 2026-03-24 06:09+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/hi/>\n"
@@ -81,9 +81,7 @@ msgstr "बेलारूसी"
 
 #: ../qml/keys/languages.js:22
 msgid "Bulgarian"
-msgstr ""
-"I don't see a UI string provided. Could you please provide the UI string you "
-"would like me to translate to Hindi?"
+msgstr "बल्गेरियाई"
 
 #: ../qml/keys/languages.js:23
 msgid "Bengali"
