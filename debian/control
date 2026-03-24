@@ -439,7 +439,7 @@ Description: Lomiri on-screen keyboard data files - Korean
 Package: lomiri-keyboard-norwegian-bokmal
 Architecture: any
 Depends: lomiri-keyboard (= ${binary:Version}),
-         myspell-nb
+         hunspell-no,
          ${misc:Depends},
          ${shlibs:Depends},
 Description: Lomiri on-screen keyboard data files - Norwegian Bokmål
