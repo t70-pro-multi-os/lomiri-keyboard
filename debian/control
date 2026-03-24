@@ -351,7 +351,7 @@ Description: Lomiri on-screen keyboard data files - German
 Package: lomiri-keyboard-greek
 Architecture: any
 Depends: lomiri-keyboard (= ${binary:Version}),
-         myspell-el-gr,
+         hunspell-el,
          ${misc:Depends},
          ${shlibs:Depends},
 Description: Lomiri on-screen keyboard data files - Greek
