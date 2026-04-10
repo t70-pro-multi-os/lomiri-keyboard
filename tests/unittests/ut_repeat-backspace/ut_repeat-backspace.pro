@@ -15,10 +15,10 @@ LIBS += \
 PRE_TARGETDEPS += $${TOP_BUILDDIR}/$${LOMIRI_KEYBOARD_LIB}
 
 HEADERS += \
-    ../common/wordengineprobe.h \
+    wordengineprobe.h \
 
 SOURCES += \
-    ../common/wordengineprobe.cpp \
+    wordengineprobe.cpp \
     ut_repeat-backspace.cpp \
 
 target.path = $$INSTALL_BIN
