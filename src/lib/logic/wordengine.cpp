@@ -432,8 +432,9 @@ bool WordEngine::similarWords(QString word1, QString word2) {
         return true;
     }
 
-    int *v0 = (int *) malloc(sizeof(int) * word1.size() + 1);
-    int *v1 = (int *) malloc(sizeof(int) * word1.size() + 1);
+    const int width = word1.size() + 1;
+    QVector<int> v0(width);
+    QVector<int> v1(width);
 
     for (int i = 0; i < word2.size() + 1; i++) {
         v0[i] = i;
@@ -449,16 +450,13 @@ bool WordEngine::similarWords(QString word1, QString word2) {
             v1[j + 1] = std::min(v1[j] + 1, v0[j] + cost);
         }
 
-        for (int j = 0; j < word1.size() + 1; j++) {
+        for (int j = 0; j < width; j++) {
             v0[j] = v1[j];
         }
     }
 
     double threshold = std::max(word1.size() / 3.0, 3.0);
     int distance = v1[word2.size()];
-
-    free(v0);
-    free(v1);
 
     return distance <= threshold;
 }
