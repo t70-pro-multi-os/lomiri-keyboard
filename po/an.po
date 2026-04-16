@@ -8,13 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-04-17 21:01+0000\n"
+"Last-Translator: Adolfo Jayme Barrientos <fitojb@ubuntu.com>\n"
+"Language-Team: Aragonese <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"keyboard/an/>\n"
 "Language: an\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.17.1-dev\n"
 
 #: ../qml/ActionsToolbar.qml:56
 msgid "Select All"
@@ -204,7 +207,7 @@ msgstr ""
 
 #: ../qml/keys/languages.js:51
 msgid "Macedonian"
-msgstr ""
+msgstr "Macedonyo"
 
 #: ../qml/keys/languages.js:52
 msgid "Korean"
