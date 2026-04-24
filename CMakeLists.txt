@@ -16,6 +16,7 @@ set(HUNSPELL_DICT_PATH "${CMAKE_INSTALL_FULL_DATADIR}/hunspell" CACHE STRING "Pa
 
 find_package(Qt6 REQUIRED COMPONENTS Core DBus Gui Qml Quick Widgets Core5Compat)
 if(ENABLE_TESTS)
+    enable_testing()
     find_package(Qt6 REQUIRED COMPONENTS QuickTest OpenGL)
 endif()
 
@@ -54,6 +55,5 @@ add_subdirectory(qml6)
 add_subdirectory(plugins)
 add_subdirectory(po)
 if(ENABLE_TESTS)
-    # FIXME
-    #add_subdirectory(tests)
+    add_subdirectory(tests)
 endif()
