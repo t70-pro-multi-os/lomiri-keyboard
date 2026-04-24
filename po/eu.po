@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-06 19:52+0000\n"
-"PO-Revision-Date: 2025-12-25 03:38+0000\n"
-"Last-Translator: Joana R <git@joana.click>\n"
+"PO-Revision-Date: 2026-04-26 08:09+0000\n"
+"Last-Translator: \"Хмеляускас Александр (JasonWalt Bab@)\" "
+"<mardimusa8@gmail.com>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/eu/>\n"
 "Language: eu\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 5.17.1-dev\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
@@ -85,8 +86,9 @@ msgid "Bulgarian"
 msgstr "Bulgariera"
 
 #: ../qml/keys/languages.js:23
+#, fuzzy
 msgid "Bengali"
-msgstr ""
+msgstr "Bengalera"
 
 #: ../qml/keys/languages.js:24
 msgid ""
