@@ -14,7 +14,7 @@ option(ENABLE_HUNSPELL "Build with support for presage predictive text entry" ON
 set(MALIIT_DEFAULT_PROFILE "lomiri" CACHE STRING "Default keyboard style")
 set(HUNSPELL_DICT_PATH "${CMAKE_INSTALL_FULL_DATADIR}/hunspell" CACHE STRING "Path to hunspell dictionaries")
 
-find_package(Qt6 REQUIRED COMPONENTS Core DBus Gui Qml Quick Widgets Core5Compat)
+find_package(Qt6 REQUIRED COMPONENTS Core DBus Gui Qml Quick Widgets Core5Compat ShaderTools)
 if(ENABLE_TESTS)
     enable_testing()
     find_package(Qt6 REQUIRED COMPONENTS QuickTest OpenGL)
