@@ -86,7 +86,7 @@ KeyPad {
             anchors.left: parent.left
             anchors.right: parent.right
 
-            height: panel.keyHeight + units.gu(UI.row_margin);
+            height: panel.keyHeight
 
             SymbolShiftKey { id: symShiftKey; label: "কখআ"; shifted: "কখআ";  anchors.left: parent.left; height: parent.height; }
             CharKey        { id: commaKey;    label: ","; shifted: "/";     anchors.left: symShiftKey.right; height: parent.height; }
