@@ -185,7 +185,7 @@ KeyPad {
                 normalColor: fullScreenItem.theme.backgroundColor
                 borderColor: normalColor
                 pressedColor: fullScreenItem.theme.backgroundColor
-                fontSize: units.gu(2.5)
+                keyFont.pixelSize: units.gu(2.5)
                 onKeySent: {
                     internal.updateRecent(key);
                 }

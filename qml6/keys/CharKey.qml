@@ -72,9 +72,8 @@ Item {
     property bool borderEnabled: fullScreenItem.theme.keyBorderEnabled
     property string borderColor: borderEnabled ? fullScreenItem.theme.charKeyBorderColor : "transparent"
 
-    // Scale the font so the label fits if a long word is set
-    property int fontSize: (fullScreenItem.landscape ? (height / 2) : (height / 2.8))
-                           * (4 / (label.length >= 2 ? (label.length <= 6 ? label.length + 2.5 : 8) : 4));
+    property alias keyFont: keyLabel.font
+    property alias annotationFont: annotationLabel.font
 
     /// annotation shows a small label in the upper right corner
     // if the annotiation property is set, it will be used. If not, the first position in extended[] list or extendedShifted[] list will
@@ -149,7 +148,8 @@ Item {
                 id: keyLabel
                 text: (panel.activeKeypadState === "NORMAL") ? label : shifted;
                 font.family: UI.fontFamily
-                font.pixelSize: fontSize
+                // Scale the font so the label fits if a long word is set
+                font.pixelSize: (fullScreenItem.landscape ? (key.height / 2) : (key.height / 2.8)) * (4 / (label.length >= 2 ? (label.length <= 6 ? label.length + 2.5 : 8) : 4))
                 font.weight: Font.Light
                 color: fullScreenItem.theme.fontColor
                 anchors.right: parent.right
@@ -180,7 +180,7 @@ Item {
                     y: annotationYOffset
                 }
                 font.family: UI.annotationFont
-                font.pixelSize: fontSize / 3
+                font.pixelSize: keyLabel.font.pixelSize / 3
                 font.weight: Font.Light
                 color: fullScreenItem.theme.annotationFontColor
                 visible: !panel.hideKeyLabels

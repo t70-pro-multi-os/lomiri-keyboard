@@ -64,7 +64,7 @@ CharKey {
             anchors.centerIn: parent
             anchors.verticalCenterOffset: -actionKeyRoot.rowMargin / 2 - units.gu(0.15)
             visible: (label == "" && !panel.hideKeyLabels)
-            height: actionKeyRoot.fontSize
+            height: actionKeyRoot.keyFont.pixelSize
             width: height
         }
     }

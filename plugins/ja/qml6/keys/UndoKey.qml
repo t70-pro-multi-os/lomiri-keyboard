@@ -21,5 +21,5 @@ import keys
 ActionKey {
     label: "戻す";
     action: "undo";
-    fontSize: units.gu(UI.undoFontSize);
+    keyFont.pixelSize: units.gu(UI.undoFontSize);
 }
