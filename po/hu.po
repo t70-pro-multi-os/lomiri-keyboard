@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2023-04-21 19:51+0000\n"
 "Last-Translator: Lundrin <berenyi.vilmos@tutanota.com>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -44,25 +44,21 @@ msgstr "Másolás"
 msgid "Cut"
 msgstr "Kivágás"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Kész"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Csúsztasson a kijelölés mozgatásához"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 #, fuzzy
 #| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
 msgstr "Nyomjon duplán a kijelölő módért"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Csúsztasson a kurzor mozgatásához"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Nyomjon duplán a kijelölő módért"
 
@@ -285,6 +281,9 @@ msgid ""
 msgstr ""
 "Kínai\n"
 "(chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Kész"
 
 #~ msgid "Language: "
 #~ msgstr "Nyelv: "

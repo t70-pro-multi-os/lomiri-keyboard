@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2024-05-11 15:00+0000\n"
 "Last-Translator: phlostically <phlostically@mailinator.com>\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -44,25 +44,21 @@ msgstr "Kopii"
 msgid "Cut"
 msgstr "Eltondi"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Farite"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Ŝovumi por movi elektitaĵon"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 #, fuzzy
 #| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
 msgstr "Duoble frapeti por ŝanĝi al elekta reĝimo"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Ŝovumi por movi kursoron"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Duoble frapeti por ŝanĝi al elekta reĝimo"
 
@@ -283,6 +279,9 @@ msgid ""
 msgstr ""
 "Ĉina\n"
 "(Tajvane)"
+
+#~ msgid "Done"
+#~ msgstr "Farite"
 
 #~ msgid "Language: "
 #~ msgstr "Lingvo: "

@@ -7,17 +7,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2025-10-26 08:53+0000\n"
 "Last-Translator: Eryk Michalak <gnu.ewm@protonmail.com>\n"
-"Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-keyboard/pl/>\n"
+"Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"keyboard/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural="
-"(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
 "X-Generator: Weblate 5.14.1-dev\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
@@ -45,23 +45,19 @@ msgstr "Kopiuj"
 msgid "Cut"
 msgstr "Wytnij"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Gotowe"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Przesuń, aby przenieść zaznaczenie"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
 msgstr "Kliknij dwukrotnie, aby wyjść z trybu wyboru"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Przesuń, aby przesunąć kursor"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Kliknij dwukrotnie, aby przejść do trybu wyboru"
 
@@ -288,6 +284,9 @@ msgid ""
 msgstr ""
 "Chiński\n"
 "(Chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Gotowe"
 
 #~ msgid "Chinese - Pinyin"
 #~ msgstr "chiński (pinyin)"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2021-03-13 12:33+0000\n"
 "Last-Translator: Ryan Argente <rargente@lonerider.one>\n"
 "Language-Team: French (Canada) <https://translate.ubports.com/projects/"
@@ -44,25 +44,21 @@ msgstr "Copier"
 msgid "Cut"
 msgstr "Couper"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Terminé"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Faites glisser pour déplacer la sélection"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 #, fuzzy
 #| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
 msgstr "Appuyez deux fois pour entrer en mode sélection"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Faites glisser pour déplacer le curseur"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Appuyez deux fois pour entrer en mode sélection"
 
@@ -285,6 +281,9 @@ msgid ""
 msgstr ""
 "chinois\n"
 "(chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Terminé"
 
 #~ msgid "Chinese - Pinyin"
 #~ msgstr "chinois - pinyin"

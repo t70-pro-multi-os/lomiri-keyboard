@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2026-05-11 19:11+0000\n"
 "Last-Translator: Alyaksandr Koshal <alyaksandr.koshal@gmail.com>\n"
 "Language-Team: Belarusian <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -45,23 +45,19 @@ msgstr "Скапіяваць"
 msgid "Cut"
 msgstr "Выразаць"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Завершана"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Правядзіце, каб перамясціць вылучэнне"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
 msgstr "Двойчы націсніце, каб выйсці з рэжыму выбару"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Правядзіце, каб перамясціць курсор"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Двойчы націсніце, каб перайсці ў рэжым вылучэння"
 
@@ -288,6 +284,9 @@ msgid ""
 msgstr ""
 "Кітайская\n"
 "(Чжуін)"
+
+#~ msgid "Done"
+#~ msgstr "Завершана"
 
 #~ msgid "Chinese - Pinyin"
 #~ msgstr "Кітайская - піньінь"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2025-07-17 00:37+0000\n"
 "Last-Translator: \"Alioc.\" <hit.177411245@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -44,25 +44,21 @@ msgstr "复制"
 msgid "Cut"
 msgstr "剪切"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "完成"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "滑动选择"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 #, fuzzy
 #| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
 msgstr "双击进入选择模式"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "滑动移动光标"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "双击进入选择模式"
 
@@ -285,6 +281,9 @@ msgid ""
 msgstr ""
 "中文\n"
 "（中文）"
+
+#~ msgid "Done"
+#~ msgstr "完成"
 
 #~ msgid "Chinese - Pinyin"
 #~ msgstr "汉语 - 拼音"

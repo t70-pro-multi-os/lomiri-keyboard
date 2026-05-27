@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2025-12-07 13:00+0000\n"
 "Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -44,23 +44,19 @@ msgstr "Sao chép"
 msgid "Cut"
 msgstr "Cắt"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Xong"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Vuốt để di chuyển vùng chọn"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
 msgstr "Chạm hai lần để thoát chế độ chọn"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Vuốt để di chuyển con trỏ"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Chạm hai lần để vào chế độ chọn"
 
@@ -287,3 +283,6 @@ msgid ""
 msgstr ""
 "Tiếng Trung\n"
 "(Chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Xong"

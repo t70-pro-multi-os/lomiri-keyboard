@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2020-12-25 07:35+0000\n"
 "Last-Translator: dano6 <dano.kutka@gmail.com>\n"
 "Language-Team: Slovak <https://translate.ubports.com/projects/ubports/"
@@ -44,25 +44,21 @@ msgstr "Kopírovať"
 msgid "Cut"
 msgstr "Vystrihnúť"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Hotovo"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Posunutím presuniete výber"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 #, fuzzy
 #| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
 msgstr "Dvojitým stlačením prejdete do režimu výberu"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Posunutím presuniete kurzor"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Dvojitým stlačením prejdete do režimu výberu"
 
@@ -285,6 +281,9 @@ msgid ""
 msgstr ""
 "Čínština\n"
 "(Chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Hotovo"
 
 #~ msgid "Chinese - Pinyin"
 #~ msgstr "Čínština - Pinyin"

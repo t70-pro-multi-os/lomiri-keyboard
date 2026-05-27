@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2020-12-24 08:57+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://translate.ubports.com/projects/ubports/"
@@ -45,25 +45,21 @@ msgstr "העתקה"
 msgid "Cut"
 msgstr "גזירה"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "סיום"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "יש להחליק כדי להעביר את הבחירה"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 #, fuzzy
 #| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
 msgstr "נגיעה כפולה כדי להיכנס למצב בחירה"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "יש להחליק כדי להעביר את הסמן"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "נגיעה כפולה כדי להיכנס למצב בחירה"
 
@@ -286,3 +282,6 @@ msgid ""
 msgstr ""
 "סינית\n"
 "(צ׳ואינג)"
+
+#~ msgid "Done"
+#~ msgstr "סיום"

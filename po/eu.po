@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2026-04-26 08:09+0000\n"
 "Last-Translator: \"Хмеляускас Александр (JasonWalt Bab@)\" "
 "<mardimusa8@gmail.com>\n"
@@ -45,23 +45,19 @@ msgstr "Kopiatu"
 msgid "Cut"
 msgstr "Moztu"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Eginda"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Lerratu aukeratua mugitzeko"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
 msgstr "Birritan sakatu aukeratze modutik irtetzeko"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Lerratu kurtsorea mugitzeko"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Birritan sakatu aukeratze modura sartzeko"
 
@@ -283,6 +279,9 @@ msgid ""
 msgstr ""
 "Txinera\n"
 "(Chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Eginda"
 
 #~ msgid "Chinese - Pinyin"
 #~ msgstr "Txinera - Pinyin"

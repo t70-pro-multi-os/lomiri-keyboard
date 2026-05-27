@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2025-08-13 20:02+0000\n"
 "Last-Translator: Steve <steve.kueffer.ch@gmail.com>\n"
 "Language-Team: French (Switzerland) <https://hosted.weblate.org/projects/"
@@ -44,25 +44,21 @@ msgstr "Copy"
 msgid "Cut"
 msgstr "Couper"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Terminé"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Faire glisser pour déplacer la sélection"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 #, fuzzy
 #| msgid "Double-tap to enter selection mode"
 msgid "Double-tap to exit selection mode"
 msgstr "Taper deux fois pour activer le mode sélection"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Faire glisser pour déplacer le curseur"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Taper deux fois pour activer le mode sélection"
 
@@ -285,3 +281,6 @@ msgid ""
 msgstr ""
 "Chinois\n"
 "(Chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Terminé"

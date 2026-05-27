@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2026-05-11 19:11+0000\n"
 "Last-Translator: Walter Garcia-Fontes <walter.garcia@upf.edu>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -44,23 +44,19 @@ msgstr "Copia"
 msgid "Cut"
 msgstr "Retalla"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Fet"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Llisqueu per moure la selecció"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
 msgstr "Toqueu dos cops per sortir del mode de selecció"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Llisqueu per moure el cursor"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Toqueu dos cops per entrar en el mode de selecció"
 
@@ -287,6 +283,9 @@ msgid ""
 msgstr ""
 "Xinès\n"
 "(Chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Fet"
 
 #~ msgid "Chinese - Pinyin"
 #~ msgstr "Xinès, pinyin"

@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2025-10-08 07:02+0000\n"
 "Last-Translator: Jozef Mlich <jmlich83@gmail.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-keyboard/cs/>\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"keyboard/cs/>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -44,23 +44,19 @@ msgstr "Kopírovat"
 msgid "Cut"
 msgstr "Vyjmout"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Hotovo"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Posunutím přesunete výběr"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
 msgstr "Dvojitým poklepáním ukončíte režimu výběru"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Posunutím přesunete kurzor"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Dvojitým poklepáním přejdete do režimu výběru"
 
@@ -287,6 +283,9 @@ msgid ""
 msgstr ""
 "Čínština\n"
 "(Chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Hotovo"
 
 #~ msgid "Language: "
 #~ msgstr "Jazyk: "

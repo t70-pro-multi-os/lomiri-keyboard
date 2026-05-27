@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2026-01-30 10:33+0000\n"
 "Last-Translator: mahmucan nahmudo <erenbalik76@protonmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -44,23 +44,19 @@ msgstr "Kopyala"
 msgid "Cut"
 msgstr "Kes"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Tamamlandı"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Seçimi taşımak için kaydırın"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
 msgstr "Seçim modundan çıkmak için iki kez dokunun"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "İmleci hareket ettirmek için kaydırın"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Seçim moduna girmek için iki kez dokunun"
 
@@ -287,6 +283,9 @@ msgid ""
 msgstr ""
 "Çince\n"
 "(Chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Tamamlandı"
 
 #~ msgid "Chinese - Pinyin"
 #~ msgstr "Çince - Pinyin"

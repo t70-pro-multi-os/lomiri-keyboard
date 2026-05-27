@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2025-08-13 20:02+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
-"Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-keyboard/nl/>\n"
+"Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"keyboard/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -44,23 +44,19 @@ msgstr "Kopiëren"
 msgid "Cut"
 msgstr "Knippen"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Sluiten"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Veeg om te selecteren"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
 msgstr "Dubbeltik om de selectiemodus te sluiten"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Veeg om de cursor te verplaatsen"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Dubbeltik om de selectiemodus te starten"
 
@@ -287,6 +283,9 @@ msgid ""
 msgstr ""
 "Chinees\n"
 "(Chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Sluiten"
 
 #~ msgid "Chinese - Pinyin"
 #~ msgstr "Chinees - Pinyin"

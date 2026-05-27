@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2026-02-28 06:09+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -44,23 +44,19 @@ msgstr "நகலெடு"
 msgid "Cut"
 msgstr "வெட்டுக"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "முடிந்தது"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "தேர்வு செய்ததை நகர்த்துவதற்கு, தேய்க்க"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
 msgstr "தேர்வு செய்யும் முறையிலிருந்து வெளியேற இருமுறைத் தட்டுக"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "நிலைக்காட்டியை நகர்த்துவதற்கு, தேய்க்க"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "தேர்வு செய்யும் முறைக்குள் செல்ல இருமுறைத் தட்டுக"
 
@@ -287,3 +283,6 @@ msgid ""
 msgstr ""
 "சீனம்\n"
 "(Chewing)"
+
+#~ msgid "Done"
+#~ msgstr "முடிந்தது"

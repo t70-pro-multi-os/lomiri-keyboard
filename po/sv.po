@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-06 19:52+0000\n"
+"POT-Creation-Date: 2026-05-27 10:53+0000\n"
 "PO-Revision-Date: 2026-02-01 06:04+0000\n"
 "Last-Translator: Daniel Wiik <d.wiik@outlook.com>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -44,23 +44,19 @@ msgstr "Kopiera"
 msgid "Cut"
 msgstr "Klipp ut"
 
-#: ../qml/FloatingActions.qml:62
-msgid "Done"
-msgstr "Klart"
-
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
 msgstr "Svep för att flytta val"
 
-#: ../qml/Keyboard.qml:350
+#: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
 msgstr "Dubbelklicka för att lämna valläget"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
 msgstr "Svep för att flytta pekare"
 
-#: ../qml/Keyboard.qml:351
+#: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
 msgstr "Dubbeltryck för att gå in i valläget"
 
@@ -287,6 +283,9 @@ msgid ""
 msgstr ""
 "Kinesiska\n"
 "(Chewing)"
+
+#~ msgid "Done"
+#~ msgstr "Klart"
 
 #~ msgid "Chinese - Pinyin"
 #~ msgstr "Kinesiska - Pinyin"
