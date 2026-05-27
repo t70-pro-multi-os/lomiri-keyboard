@@ -16,6 +16,7 @@
 
 import QtQuick
 import keys
+import "emoji.js" as Emoji
 
 CharKey {
     shifted: label
@@ -24,6 +25,7 @@ CharKey {
     normalColor: fullScreenItem.theme.backgroundColor
     borderColor: normalColor
     pressedColor: normalColor
+    keyFont.family: Emoji.fontFamily
     keyFont.pixelSize: fullScreenItem.landscape ? height / 1.8 : height / 2.5
     layer.enabled: !highlight
     layer.effect: ShaderEffect {
