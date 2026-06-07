@@ -27,6 +27,7 @@ AvroPlugin::AvroPlugin(QObject *parent) :
     m_avroThread = new QThread();
     m_AvroPhonetic = new AvroPhonetic();
     m_AvroPhonetic->moveToThread(m_avroThread);
+    connect(m_avroThread, SIGNAL(finished()), m_AvroPhonetic, SLOT(deleteLater()));
 
     connect(m_AvroPhonetic, SIGNAL(newPredictionSuggestions(QString, QStringList)), this, SLOT(finishedProcessing(QString, QStringList)));
     connect(this, SIGNAL(parsePredictionText(QString)), m_AvroPhonetic, SLOT(parse(QString)));
@@ -36,7 +37,6 @@ AvroPlugin::AvroPlugin(QObject *parent) :
 
 AvroPlugin::~AvroPlugin()
 {
-    m_AvroPhonetic->deleteLater();
     m_avroThread->quit();
     m_avroThread->wait();
 }

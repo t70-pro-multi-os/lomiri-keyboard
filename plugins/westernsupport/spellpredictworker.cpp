@@ -25,6 +25,7 @@
  *
  */
 
+#include <presageException.h>
 #include "spellpredictworker.h"
 
 #include <QDebug>
@@ -80,8 +81,10 @@ void SpellPredictWorker::parsePredictionText(const QString& surroundingLeft, con
             }
         }
 
-    } catch (int error) {
-        qWarning() << "An exception was thrown in libpresage when calling predict(), exception nr: " << error;
+    } catch (const PresageException& ex) {
+        qWarning() << "libpresage PresageException:" << ex.what() << "code:" << ex.code();
+    } catch (...) {
+        qWarning() << "Unknown exception from libpresage";
     }
 
     Q_EMIT newPredictionSuggestions(origPreedit, list);
@@ -117,8 +120,10 @@ void SpellPredictWorker::setLanguage(QString locale, QString pluginPath)
 
     try {
         m_presage.config("Presage.Predictors.DefaultSmoothedNgramPredictor.DBFILENAME", fullPath.toLatin1().data());
-    } catch (int error) {
-        qWarning() << "An exception was thrown in libpresage when changing language database, exception nr: " << error;
+    } catch (const PresageException& ex) {
+        qWarning() << "An exception was thrown in libpresage when changing language database, libpresage PresageException:" << ex.what() << "code:" << ex.code();
+    } catch (...) {
+        qWarning() << "Unknown exception from libpresage";
     }
 }
 

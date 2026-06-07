@@ -11,6 +11,7 @@ JapanesePlugin::JapanesePlugin(QObject *parent) :
     m_anthyThread = new QThread();
     m_anthyAdapter = new AnthyAdapter();
     m_anthyAdapter->moveToThread(m_anthyThread);
+    connect(m_anthyThread, SIGNAL(finished()), m_anthyAdapter, SLOT(deleteLater()));
 
     connect(m_anthyAdapter, SIGNAL(newPredictionSuggestions(QString, QStringList)), this, SLOT(finishedProcessing(QString, QStringList)));
     connect(this, SIGNAL(parsePredictionText(QString)), m_anthyAdapter, SLOT(parse(const QString&)));
@@ -21,7 +22,6 @@ JapanesePlugin::JapanesePlugin(QObject *parent) :
 
 JapanesePlugin::~JapanesePlugin()
 {
-    m_anthyAdapter->deleteLater();
     m_anthyThread->quit();
     m_anthyThread->wait();
 }
@@ -56,4 +56,3 @@ void JapanesePlugin::finishedProcessing(QString word, QStringList suggestions)
         m_processingWord = false;
     }
 }
-
