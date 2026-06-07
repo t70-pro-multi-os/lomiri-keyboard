@@ -182,6 +182,8 @@ KeyPad {
                 visible: label != ""
                 label: emoji != null ? emoji.char : ""
                 shifted: label
+                pressTimeout: 85
+                enabled: !c1.movingHorizontally
                 normalColor: fullScreenItem.theme.backgroundColor
                 borderColor: normalColor
                 pressedColor: fullScreenItem.theme.backgroundColor
