@@ -31,6 +31,7 @@
 
 #include "plugin.h"
 #include "inputmethod.h"
+#include "emojimodel.h"
 
 #include <QtQml>
 #include <libintl.h>
@@ -44,6 +45,8 @@ MaliitKeyboardPlugin::MaliitKeyboardPlugin(QObject *parent)
 
     qmlRegisterUncreatableType<InputMethod>("LomiriKeyboard", 1, 0, "InputMethod",
                                             QString("InputMethod can't be created in QML"));
+    qmlRegisterSingletonType<EmojiModel>("LomiriKeyboard", 1, 0, "EmojiModel",
+                                         &EmojiModel::qmlInstance);
 }
 
 QString MaliitKeyboardPlugin::name() const
