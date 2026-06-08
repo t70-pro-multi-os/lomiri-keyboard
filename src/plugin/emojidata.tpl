@@ -22,25 +22,20 @@ inline QStringList emojiBasesList()
 
 inline QMap<QString, QStringList> emojiVariantsList()
 {
-    return {
-#if defined(__aarch64__) || defined(__x86_64__)
-	[+ FOR variants +][+
-        IF (< 1 (count "variant")) +]
-        {"[+ base[0] . text +]", {[+
-            FOR variant "," +]"[+ text +]"[+
-            ENDFOR variant +]}}[+
-            IF (not (last-for?)) +],[+ ENDIF +][+
-        ENDIF +][+
-    ENDFOR variants +]
-#endif
-	};
+    QMap<QString, QStringList> result;
+    [+ FOR variants +][+ IF (< 1 (count "variant")) +][+
+        FOR variant +]
+        result[QStringLiteral("[+ base[0] . text +]")].append(QStringLiteral("[+ text +]"));[+
+        ENDFOR variant +][+
+    ENDIF +][+ ENDFOR variants +]
+    return result;
 }
 
 inline QMap<QString, int> emojiCategories()
 {
-	return {[+ FOR category ","+]
-		{"[+ name +]", [+ start +]}[+
-	ENDFOR category +]};
+    return {[+ FOR category ","+]
+        {"[+ name +]", [+ start +]}[+
+    ENDFOR category +]};
 }
 
 }
