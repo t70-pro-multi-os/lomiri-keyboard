@@ -3,10 +3,12 @@ Section: libs
 Priority: optional
 Maintainer: UBports Developers <developers@ubports.com>
 XSBC-Original-Maintainer: Michael Hasselmann <michaelh@openismus.com>
-Build-Depends: debhelper-compat (= 12),
+Build-Depends: autogen,
+               debhelper-compat (= 12),
                dh-migrations | hello,
                dh-python,
                doxygen,
+               guile,
                libanthy-dev,
                libchewing3-dev,
                libgl1-mesa-dev | libgl-dev,
@@ -27,6 +29,7 @@ Build-Depends: debhelper-compat (= 12),
                qtdeclarative5-private-dev,
                qml-module-qtmultimedia,
                qml-module-lomiri-components,
+               unicode-data,
                xauth,
                xvfb,
                presage,
