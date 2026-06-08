@@ -13,7 +13,7 @@ INCLUDEPATH += ../lib ../
 DEFINES += MALIIT_DEFAULT_PROFILE=\\\"$$MALIIT_DEFAULT_PROFILE\\\"
 
 emoji_data.target = emojidata.xml
-emoji_data.commands = guile ../../tools/gen-emoji.scm
+emoji_data.commands = guile --no-auto-compile ../../tools/gen-emoji.scm
 QMAKE_EXTRA_TARGETS += emoji_data
 QMAKE_CLEAN += emojidata.xml
 
