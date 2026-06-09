@@ -49,6 +49,7 @@ SUBDIRS = \
     uk \
     pinyin \
     chewing \
+    ka
 
 ar.depends = westernsupport
 az.depends = westernsupport
@@ -78,6 +79,7 @@ hr.depends = westernsupport
 hu.depends = westernsupport
 is.depends = westernsupport
 it.depends = westernsupport
+ka.depends = westernsupport
 ko.depends = westernsupport
 lt.depends = westernsupport
 lv.depends = westernsupport

@@ -112,6 +112,7 @@ Depends: autopilot-qt5 (>= 1.4),
          lomiri-keyboard-persian (>= ${source:Version}),
          lomiri-keyboard-finnish (>= ${source:Version}),
          lomiri-keyboard-french (>= ${source:Version}),
+         lomiri-keyboard-georgian (>= ${source:Version}),
          lomiri-keyboard-german (>= ${source:Version}),
          lomiri-keyboard-greek (>= ${source:Version}),
          lomiri-keyboard-hebrew (>= ${source:Version}),
@@ -341,6 +342,15 @@ Depends: lomiri-keyboard (= ${binary:Version}),
          ${shlibs:Depends},
 Description: Lomiri on-screen keyboard data files - French
  Data files for the Lomiri virtual keyboard - French
+
+Package: lomiri-keyboard-georgian
+Architecture: any
+Depends: lomiri-keyboard (= ${binary:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: Lomiri on-screen keyboard data files - Georgian
+ Data files for the Lomiri virtual keyboard - Georgian
+
 
 Package: lomiri-keyboard-german
 Architecture: any
