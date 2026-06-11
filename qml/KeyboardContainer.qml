@@ -44,11 +44,28 @@ Item {
     }
 
     Loader {
+        id: symbolKeypadLoader
+        anchors.fill: parent
+        asynchronous: false
+        visible: panel.state !== "CHARACTERS"
+        source: internal.symbolKeypadSource
+        onLoaded: {
+            if (delayedAutoCaps) {
+                activeKeypadState = "SHIFTED";
+                delayedAutoCaps = false;
+            } else {
+                activeKeypadState = "NORMAL";
+            }
+        }
+    }
+
+    Loader {
         id: characterKeypadLoader
         objectName: "characterKeyPadLoader"
         anchors.fill: parent
         asynchronous: false
-        source: panel.state === "CHARACTERS" ? internal.characterKeypadSource : internal.symbolKeypadSource
+        visible: panel.state === "CHARACTERS"
+        source: internal.characterKeypadSource
         onLoaded: {
             if (delayedAutoCaps) {
                 activeKeypadState = "SHIFTED";
