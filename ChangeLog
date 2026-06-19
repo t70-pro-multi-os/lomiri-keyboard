@@ -1,6 +1,427 @@
+2026-06-19 Mike Gabriel
+
+        * Release 1.1.0 (HEAD -> main, tag: 1.1.0)
+
+2026-06-12 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/klhio/fix-symbols-segfault' into 'main'
+          (5dc2ad94)
+
+2026-06-11 Maciej Sopyło
+
+        * KeyboardContainer: don't unload keypads (49476564)
+
+2026-06-09 Mike Gabriel
+
+        * Merge branch 'ka' into 'main' (4120de38)
+
+2026-02-15 Mike Gabriel
+
+        * plugins/plugins.pro: Georgian (ka) depends on westernsupport
+          internal library. (f953c779)
+
+2023-12-09 Ratchanan Srirattanamet
+
+        * Apply 1 suggestion(s) to 1 file(s) (42cfcaa1)
+
+2023-09-21 HackerShohag
+
+        * ka support: name fix (77df3b1e)
+        * ka support: database text from wikipedia (22dd87f9)
+
+2023-09-20 HackerShohag
+
+        * ka support: layout & domains (b6ceef52)
+
+2023-09-02 HackerShohag
+
+        * ka support: Database installation. (cd3e4f11)
+        * ka support: Fix for builds. (8afe0c9b)
+
+2021-07-28 alexandrius
+
+        * ka support: Change .install directory. (d3b42494)
+        * ka support: Refactor ubuntu to lomiri. (89c3d7dd)
+        * Add Georgian (ka) support. (4023a46b)
+
+2026-06-08 Maciej Sopyło
+
+        * Merge branch 'personal/klhio/emoji-gen-fixes' into 'main'
+          (0f3198ab)
+        * gen-emoji: do not use initializer lists for variants (bcb1bb28)
+        * gen-emoji: disable compilation of the build script (6392a723)
+
+2026-06-08 Mike Gabriel
+
+        * Merge branch 'personal/klhio/fix-emoji-keyboard' into 'main'
+          (f1a8a4ed)
+
+2026-06-07 Maciej Sopyło
+
+        * emoji: rework emoji keyboard, load source data at build time
+          (c992b44f)
+        * CharKey: prevent haptics/sound while swiping (83d42b0a)
+        * Merge branch 'personal/lduboeuf/remove_possible_leaks' into 'main'
+          (3401e53c)
+
+2026-04-14 Lionel Duboeuf
+
+        * wordengine.cpp : prevent duplicate suggestion signal connections on
+          language switch (15dff6f2)
+        * wordengine.cpp : Replace manual malloc/free allocations in
+          WordEngine::similarWords() with QVector<int>. (b5e48f06)
+        * catch proper Exception from presage library (45cf3ae2)
+
+2026-03-08 Lionel Duboeuf
+
+        * Make sure GreeterStatus and WordRibbon get destroyed (22ea5f3d)
+
+2026-03-06 Lionel Duboeuf
+
+        * Harden predictive plugin thread and object lifetimes (ad7deccd)
+
+2026-05-27 Hosted Weblate
+
+        * Update translation files (11db5b7d)
+
+2026-05-27 Ratchanan Srirattanamet
+
+        * po:/ update .pot file (95041cc4)
+
+2026-05-11 Walter Garcia-Fontes
+
+        * Translated using Weblate (Catalan) (6e45e12d)
+
+2026-05-04 Alyaksandr Koshal
+
+        * Translated using Weblate (Belarusian) (b2baae0d)
+
+2026-05-11 Ratchanan Srirattanamet
+
+        * Merge branch 'main_-_tallphones' into 'main' (458fe833)
+
+2026-03-06 Kugi Eusebio
+
+        * Use spaces instead of Tabs (cc79d0b5)
+
+2026-02-19 Kugi Eusebio
+
+        * Slightly increased ribbon sizes for phones (fc89b228)
+        * Add separate height values for tall phones (bef085d5)
+
+2026-04-19 Adolfo Jayme Barrientos
+
+        * Translated using Weblate (Spanish) (67d615fa)
+
+2026-04-24 Хмеляускас Александр (JasonWalt Bab@)
+
+        * Translated using Weblate (Basque) (be143df1)
+
+2026-04-16 Adolfo Jayme Barrientos
+
+        * Translated using Weblate (Spanish) (5fa90ef9)
+        * Translated using Weblate (Aragonese) (d4dbbbe1)
+
+2026-04-01 Andi Chandler
+
+        * Translated using Weblate (English (United Kingdom)) (f658dc31)
+
+2026-03-30 Mike Gabriel
+
+        * Merge branch 'mariogrip-main-patch-30365' into 'main' (287622ee)
+
+2026-03-29 Marius Gripsgard
+
+        * debian: Also allow libqt5gui5t64 as an option (a4b1b74e)
+
+2026-03-24 Mike Gabriel
+
+        * Merge branch 'mariogrip-main-patch-70907' into 'main' (bcfe0f59)
+
+2026-03-24 Marius Gripsgard
+
+        * Switch from myspell-el-gr to hunspell-el for greek (441f9ce3)
+
+2026-03-24 Mike Gabriel
+
+        * Merge branch 'mariogrip-main-patch-40266' into 'main' (5d3b5711)
+
+2026-03-24 Marius Gripsgard
+
+        * Switch from myspell-nb to hunspell-no (05938e3d)
+
+2026-03-17 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (563490cc)
+
+2026-03-10 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (6ef18ac3)
+
+2026-03-02 Andi Chandler
+
+        * Translated using Weblate (English (United Kingdom)) (c3059a50)
+
+2026-03-06 Łukasz Pawłowski
+
+        * Translated using Weblate (Kashubian) (2ee6c92d)
+
+2026-03-04 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (e8fcab99)
+
+2026-03-03 Mike Gabriel
+
+        * Merge branch 'personal/gberh/split-off-qml' into 'main' (fdf3b35f)
+
+2026-02-18 Guido Berhoerster
+
+        * debian: Remove qml-module-lomiri-keyboard subpackage (9ba330e4)
+        * Split off Lomiri Keyboard QML module into a separate project
+          (0920fbf3)
+
+2026-02-22 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (8c0a0014)
+
+2026-02-23 தமிழ்நேரம்
+
+        * Translated using Weblate (Tamil) (5b7e46fb)
+
+2026-02-25 Mike Gabriel
+
+        * Merge branch 'personal/lduboeuf/prevent_segfault' into 'main'
+          (2f9e5a39)
+
+2026-02-25 Lionel Duboeuf
+
+        * Prediction engine: Prevent potential segfault (fdd4062e)
+
+2026-02-20 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (731d8224)
+
+2026-02-15 Mike Gabriel
+
+        * Merge branch 'main_-_floatingkeyslayout' into 'main' (ac6654ce)
+
+2026-01-20 kugiigi
+
+        * Cleaned up extra spaces and indentions (c391aff6)
+        * Tweaked layout of the floating keys in cursor mover mode (d168755b)
+
+2026-02-13 Mike Gabriel
+
+        * Merge branch 'main_-_tabletdetection' into 'main' (8cc0a33f)
+
+2026-01-20 kugiigi
+
+        * Adjust logic for detecting tablet sizing (30dea71d)
+
+2026-01-31 Daniel Wiik
+
+        * Translated using Weblate (Swedish) (1a3f4389)
+
+2026-01-29 mahmucan nahmudo
+
+        * Translated using Weblate (Turkish) (c280b07e)
+
+2026-01-25 BoneNI
+
+        * Translated using Weblate (Lao) (33a5be06)
+        * Translated using Weblate (Lao) (7fce8f0f)
+        * Translated using Weblate (Lao) (ed58526d)
+        * Translated using Weblate (Lao) (9f333532)
+
+2026-01-25 Jiri Grönroos
+
+        * Translated using Weblate (Finnish) (9064d747)
+
+2026-01-25 BoneNI
+
+        * Translated using Weblate (Lao) (dcc8edda)
+
+2026-01-10 BoneNI
+
+        * Translated using Weblate (Lao) (0574ba46)
+
+2025-12-31 Purushotham N
+
+        * Translated using Weblate (Tamil) (d17fdf65)
+
+2025-12-19 Joana R
+
+        * Translated using Weblate (Basque) (aa48def6)
+
+2025-12-19 Temuri Doghonadze
+
+        * Translated using Weblate (Georgian) (eacc12b4)
+
+2025-11-30 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (069f77ff)
+
+2025-11-17 Wenwen Luo
+
+        * Translated using Weblate (Chinese (Simplified) (zh_LATN@pinyin))
+          (f7bbbd58)
+
+2025-11-10 Wenwen Luo
+
+        * Translated using Weblate (Chinese (Simplified) (zh_LATN@pinyin))
+          (d208864d)
+
+2025-10-23 Eryk Michalak
+
+        * Translated using Weblate (Polish) (5b7ecaa3)
+
+2025-10-17 Joana R
+
+        * Translated using Weblate (Basque) (805612bc)
+
+2025-10-06 Joana R
+
+        * Translated using Weblate (Basque) (c38cfdad)
+
+2025-10-01 Jozef Mlich
+
+        * Translated using Weblate (Czech) (059481cd)
+
+2025-10-06 Mike Gabriel
+
+        * Merge branch 'main' into 'main' (5e51ab59)
+
+2025-10-06 Abdullah AL Shohag
+
+        * bn-avro: update keyboard layouts to prefer Bengali danda (e89ac296)
+        * bn-avro: use Bengali danda as full stop sequence (35d2cb3f)
+
+2025-09-21 Libre Fox
+
+        * Translated using Weblate (Ukrainian) (dcbb1a54)
+
+2025-09-03 ButterflyOfFire
+
+        * Translated using Weblate (Kabyle) (4a71c2c2)
+
+2025-09-02 Milo Ivir
+
+        * Translated using Weblate (Croatian) (f7681923)
+
+2025-08-31 Niko
+
+        * Translated using Weblate (Serbian) (b0f298db)
+
+2025-08-26 ButterflyOfFire
+
+        * Translated using Weblate (Kabyle) (6a32b68e)
+
+2025-08-24 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (600fec7e)
+
+2025-08-19 Kristoffer Grundström
+
+        * Translated using Weblate (Swedish) (7ba379c3)
+
+2025-08-14 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (0b832789)
+
+2025-08-14 Ettore Atalan
+
+        * Translated using Weblate (German) (bd7dc369)
+
+2025-08-11 Bảo Nam (Namm)
+
+        * Translated using Weblate (Vietnamese) (ecad8553)
+
+2025-08-07 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (2210e4ef)
+
+2025-08-06 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (0f6d5be8)
+
+2025-08-10 Steve
+
+        * Translated using Weblate (French (Switzerland)) (f33c863e)
+        * Translated using Weblate (French) (fa302400)
+
+2025-08-07 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (c99f90ba)
+
+2025-08-11 Valery Levanchuk
+
+        * Translated using Weblate (Belarusian) (96af562b)
+
+2025-08-06 Hosted Weblate
+
+        * Update translation files (cf311004)
+
+2025-08-07 Ratchanan Srirattanamet
+
+        * po/: update .pot file (d83d12ae)
+        * Merge branch 'en-colemak' into 'main' (f9123ec9)
+
+2025-07-29 Brandon Rogers
+
+        * Added Colemak layout (English) (7528d694)
+
+2025-07-25 ButterflyOfFire
+
+        * Translated using Weblate (Kabyle) (1b5dbe9c)
+
+2025-07-11 Alioc
+
+        * Translated using Weblate (Chinese (Simplified Han script))
+          (bbc53d18)
+
+2025-07-02 Ratchanan Srirattanamet
+
+        * Merge branch 'keyboard_vibrations' into 'main' (be93ce37)
+
+2025-07-01 Adam Havelka
+
+        *  #2221 re-enable keyboard vibrations by default (bccb3fe5)
+
+2025-06-23 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (d7a1ad61)
+
+2025-06-22 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (ca31db24)
+
+2025-06-19 Øjvind Fritjof Arnfred
+
+        * Translated using Weblate (Danish) (76328fc8)
+
+2025-06-10 Mike Gabriel
+
+        * Merge branch 'fix/drop-ordered-subdir' into 'main' (6360570b)
+
+2025-06-10 OPNA2608
+
+        * treewide: Don't require ordered subdir processing (96b6e196)
+
+2025-05-19 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (43034d1b)
+
+2025-05-18 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (b3e54dab)
+
+2025-05-06 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (fb389278)
+
 2025-05-05 Mike Gabriel
 
-        * Release 1.0.3 (HEAD -> main, tag: 1.0.3)
+        * Release 1.0.3 (cb788472) (tag: 1.0.3)
 
 2025-04-16 Ratchanan Srirattanamet
 
@@ -116,7 +537,7 @@
         * Added translation using Weblate (German (Walser)) (7a4c8602)
         * Added translation using Weblate (Meadow Mari) (cd5313de)
         * Added translation using Weblate (Crimean Tatar) (ced1c219)
-        * Added translation using Weblate (Chuvash) (a07fd44b)
+        * Added translation using Weblate (Chuvash) (a07fd44b5)
         * Added translation using Weblate (Silesian) (185f1bce)
         * Added translation using Weblate (Latin) (b388eef6)
         * Added translation using Weblate (Venetian) (f85e33b6)
