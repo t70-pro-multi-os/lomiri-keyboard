@@ -2,7 +2,7 @@
 
 #include "models/wordribbon.h"
 #include "plugin/inputmethod.h"
-#include "common/inputmethodhostprobe.h"
+#include "inputmethodhostprobe.h"
 
 #include <maliit/plugins/abstractinputmethodhost.h>
 
@@ -27,6 +27,8 @@ private:
 
     QHash<int, QByteArray> roles;
     roles.insert(WordRibbon::WordRole, "word");
+    roles.insert(WordRibbon::IsUserInputRole, "isUserInput");
+    roles.insert(WordRibbon::IsPrimaryCandidateRole, "isPrimaryCandidate");
     QCOMPARE( wr.roleNames(), roles );
 
 

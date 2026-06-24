@@ -34,7 +34,7 @@
 
 #include "models/key.h"
 #include "models/wordcandidate.h"
-#include "view/abstracttexteditor.h"
+#include "abstracttexteditor.h"
 
 #include <maliit/plugins/abstractinputmethodhost.h>
 #include <QtCore>

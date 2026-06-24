@@ -35,8 +35,6 @@
 namespace MaliitKeyboard {
 namespace Logic {
 
-#define DEFAULT_PLUGIN "/usr/lib/lomiri-keyboard/plugins/en/libenplugin.so"
-
 //! \class WordEngine
 //! \brief Provides error correction (based on Hunspell) and word
 //! prediction (based on Presage).

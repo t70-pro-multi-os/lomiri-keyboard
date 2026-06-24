@@ -31,7 +31,7 @@
 
 #include "utils.h"
 #include "wordengineprobe.h"
-#include "common/inputmethodhostprobe.h"
+#include "inputmethodhostprobe.h"
 
 #include "plugin/editor.h"
 #include "models/key.h"

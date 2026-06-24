@@ -23,4 +23,5 @@ INCLUDEPATH += \
     ../ \
     ../common \
     ../../../src/lib \
+    ../../../src/view/ \
     ../../../src \

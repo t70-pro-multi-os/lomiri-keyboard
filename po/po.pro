@@ -2,11 +2,11 @@ TEMPLATE = subdirs
 
 PROJECTNAME = lomiri-keyboard
 
-SOURCECODE = ../qml/*.qml \
-             ../qml/keys/*.qml \ 
-             ../qml/keys/languages.js \
-             ../qml/languages/*.qml \
-             ../plugins/*/qml/*.qml
+SOURCECODE = ../qml?/*.qml \
+             ../qml?/keys/*.qml \ 
+             ../qml?/keys/languages.js \
+             ../qml?/languages/*.qml \
+             ../plugins/*/qml?/*.qml
 
 message("")
 message(" Project Name: $$PROJECTNAME ")

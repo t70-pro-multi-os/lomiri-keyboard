@@ -9,13 +9,11 @@ SOURCES += \
            utils-gui.cpp \
            inputmethodhostprobe.cpp \
            mockscreen.cpp \
-           wordengineprobe.cpp \
 
 HEADERS += \
            utils.h \
            inputmethodhostprobe.h \
            mockscreen.h \
-           wordengineprobe.h \
 
 contains(QT_MAJOR_VERSION, 4) {
     QT = core gui

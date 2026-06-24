@@ -1,3 +1,9 @@
+lomiri-keyboard (1.2.0) UNRELEASED; urgency=medium
+
+  * 
+
+ -- Guido Berhoerster <guido+ubports@berhoerster.name>  Fri, 20 Feb 2026 13:52:18 +0100
+
 lomiri-keyboard (1.1.0) unstable; urgency=medium
 
   * Upstream-provided Debian package for lomiri-keyboard. See upstream

@@ -41,7 +41,7 @@
 // #include "logic/layouthelper.h"
 //#include "logic/style.h"
 
-#include "view/setup.h"
+#include "setup.h"
 
 #include <maliit/plugins/subviewdescription.h>
 #include <maliit/plugins/updateevent.h>
@@ -49,7 +49,6 @@
 
 #include <QApplication>
 #include <QWidget>
-#include <QDesktopWidget>
 
 
 class MImUpdateEvent;

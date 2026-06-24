@@ -37,6 +37,13 @@
 
 #include <QKeyEvent>
 
+struct KeyEventData
+{
+    QEvent::Type type = QEvent::None;
+    int key = 0;
+    Qt::KeyboardModifiers modifiers = Qt::NoModifier;
+};
+
 class InputMethodHostProbe
     : public MAbstractInputMethodHost
 {
@@ -45,7 +52,7 @@ class InputMethodHostProbe
 private:
     QString m_commit_string_history;
     QString m_last_preedit_string;
-    QKeyEvent m_last_key_event;
+    KeyEventData m_last_key_event;
     int m_key_event_count;
     QList<Maliit::PreeditTextFormat> m_last_preedit_text_format_list;
     int m_last_replace_start;
@@ -73,12 +80,12 @@ public:
                            int replace_length,
                            int cursor_pos);
 
-    QKeyEvent lastKeyEvent() const;
+    KeyEventData lastKeyEvent() const;
     int keyEventCount() const;
     void sendKeyEvent(const QKeyEvent& event, Maliit::EventRequestType);
     QList<Maliit::PreeditTextFormat> lastPreeditTextFormatList() const;
 
-    Q_SIGNAL void keyEventSent(QKeyEvent ev);
+    Q_SIGNAL void keyEventSent(KeyEventData ev);
 
     // unused reimpl
     int contentType(bool&) override {return 0;}

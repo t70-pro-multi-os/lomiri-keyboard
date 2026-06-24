@@ -1,7 +1,7 @@
 TEMPLATE = subdirs
 SUBDIRS = \
     src \
-    qml
+    qml5
 
 QMAKE_EXTRA_TARGETS += check
 check.target = check
