@@ -19,7 +19,7 @@ import QtMultimedia
 import Lomiri.Components
 import Lomiri.Components.Popups
 
-import "key_constants.js" as UI
+import keys
 
 FlickCharKey {
     padding: UI.actionKeyPadding

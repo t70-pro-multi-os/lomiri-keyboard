@@ -20,7 +20,7 @@ import Lomiri.Components
 import Lomiri.Components.Popups
 
 import "modifier.js" as Modifier
-import "key_constants.js" as UI
+import keys
 
 FlickCharKey {
     label: (isPreedit && layoutState == "kana") ? " ゛ ゜" : "␣"
