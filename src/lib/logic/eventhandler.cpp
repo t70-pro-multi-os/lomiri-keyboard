@@ -49,14 +49,14 @@ EventHandler::~EventHandler()
 
 void EventHandler::onWordCandidatePressed(QString word, bool userInput)
 {
-    WordCandidate candidate(userInput ? WordCandidate::SourceUser 
+    WordCandidate candidate(userInput ? WordCandidate::SourceUser
                                       : WordCandidate::SourcePrediction, word);
     Q_EMIT wordCandidatePressed(candidate);
 }
 
 void EventHandler::onWordCandidateReleased(QString word, bool userInput)
 {
-    WordCandidate candidate(userInput ? WordCandidate::SourceUser 
+    WordCandidate candidate(userInput ? WordCandidate::SourceUser
                                       : WordCandidate::SourcePrediction, word);
     Q_EMIT wordCandidateReleased(candidate);
 }

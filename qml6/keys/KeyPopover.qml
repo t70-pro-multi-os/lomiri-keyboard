@@ -63,7 +63,7 @@ Item {
                 // The emoji layout uses a GridView, which requires
                 // a different location calculation
                 __anchorItem.x = point.x;
-            } else { 
+            } else {
                 __anchorItem.x = item.x + item.parent.x
             }
             __anchorItem.y = point.y - panel.keyHeight;

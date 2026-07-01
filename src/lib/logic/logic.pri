@@ -20,6 +20,6 @@ SOURCES += \
     logic/abstractwordengine.cpp \
     logic/wordengine.cpp \
     logic/eventhandler.cpp \
-    logic/abstractlanguageplugin.cpp  
+    logic/abstractlanguageplugin.cpp
 
 DEPENDPATH += $$LOGIC_DIR

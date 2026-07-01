@@ -8,7 +8,7 @@ Rectangle{
     id: actionsToolbar
 	
     color: fullScreenItem.theme.backgroundColor
-    
+
     anchors {
         left: parent.left
         right: parent.right
@@ -17,7 +17,7 @@ Rectangle{
     states: [
         State {
             name: "wordribbon"
-        
+
             AnchorChanges {
                 target: actionsToolbar
                 anchors.top: undefined
@@ -34,22 +34,22 @@ Rectangle{
             }
          }
     ]
-    
+
     // Disable clicking behind the toolbar
     MouseArea {
         anchors.fill: parent
         z: -1
     }
-    
+
     RowLayout {
         anchors.fill: parent
-        
+
         ActionBar {
             id: leadingActionBar
-            
+
             Layout.alignment: Qt.AlignVCenter | Qt.AlignLeft
             Layout.fillHeight: true
-            
+
             numberOfSlots: 4
             delegate: ActionsToolbarButton{fullLayout: fullScreenItem.width > units.gu(80)}
             actions: [		
@@ -58,15 +58,15 @@ Rectangle{
                 Action { text: i18n.tr("Undo"); iconName: "undo"; onTriggered: fullScreenItem.undo();}
             ]
         }
-        
+
         ActionBar {
             id: trailingActionBar
-            
+
             Layout.fillHeight: true
             Layout.alignment: Qt.AlignVCenter | Qt.AlignRight
-            
+
             delegate: ActionsToolbarButton{fullLayout: fullScreenItem.width > units.gu(45)}
-            
+
             // TODO: Disabled dynamic visibility of copy and cut buttons until input_method.hasSelection is working properly in QtWebEngine
             // ubports/ubuntu-touch#1157 <https://github.com/ubports/ubuntu-touch/issues/1157>
             actions: [

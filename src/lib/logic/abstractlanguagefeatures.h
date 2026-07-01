@@ -41,7 +41,7 @@ class AbstractLanguageFeatures
     // FIXME: Add a language/locale property (also for AbstractWordEngine)
 public:
     virtual ~AbstractLanguageFeatures() {}
-    
+
     virtual bool alwaysShowSuggestions() const = 0;
     virtual bool autoCapsAvailable() const = 0;
     virtual bool activateAutoCaps(const QString &preedit) const = 0;

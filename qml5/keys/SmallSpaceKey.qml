@@ -27,7 +27,7 @@ ActionKey {
     iconNormal: "keyboard-spacebar"
     iconShifted: "keyboard-spacebar"
     iconCapsLock: "keyboard-spacebar"
-    
+
     action: "space"
     switchBackFromSymbols: true
 }

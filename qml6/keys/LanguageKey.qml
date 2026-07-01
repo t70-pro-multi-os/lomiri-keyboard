@@ -36,7 +36,7 @@ ActionKey {
 
         if (maliit_input_method.useHapticFeedback)
             pressEffect.start();
-        
+
         held = false;
     }
 

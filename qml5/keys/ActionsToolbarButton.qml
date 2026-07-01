@@ -5,26 +5,26 @@ import "key_constants.js" as UI
 
 AbstractButton {
     id: toolbarButton
-    
+
     /* design */
     property string normalColor: fullScreenItem.theme.backgroundColor
     property string pressedColor: fullScreenItem.theme.charKeyPressedColor
-    
+
     property bool fullLayout: false
-    
+
     anchors {
         top: parent ? parent.top : undefined
         bottom: parent ? parent.bottom : undefined
     }
     width: buttonsRow.width + units.gu(2)
-    
+
     action: modelData
-    
+
     onClicked: {
         fullScreenItem.keyFeedback();
         fullScreenItem.timerSwipe.restart();
     }
-    
+
     style: Rectangle {
         color: normalColor
 
@@ -56,25 +56,25 @@ AbstractButton {
             bottom: parent.bottom
             horizontalCenter: parent.horizontalCenter
         }
-        
+
         Icon {
             id: icon
 
             Layout.preferredWidth: label.text ? units.gu(2) : units.gu(3)
             Layout.preferredHeight: Layout.preferredWidth
             Layout.alignment: Qt.AlignVCenter | Qt.AlignHCenter
-            
+
             name: action.iconName
             visible: action.iconName
             color: fullScreenItem.theme.fontColor
         }
-        
+
         Label {
             id: label
-            
+
             Layout.fillWidth: true
             Layout.alignment: Qt.AlignVCenter | Qt.AlignHCenter
-            
+
             visible: fullLayout
             font.pixelSize: units.dp(fullScreenItem.tablet ? UI.tabletWordRibbonFontSize : UI.phoneWordRibbonFontSize)
             font.family: UI.fontFamily

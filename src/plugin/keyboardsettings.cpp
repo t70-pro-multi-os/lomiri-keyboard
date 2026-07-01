@@ -94,7 +94,7 @@ void KeyboardSettings::setActiveLanguage(const QString& id)
 }
 
 /*!
- * \brief KeyboardSettings::previousLanguage returns the language that was 
+ * \brief KeyboardSettings::previousLanguage returns the language that was
  * active immediately before the current one.
  * \return previously language
  */
