@@ -34,12 +34,12 @@ AbstractLanguagePlugin::AbstractLanguagePlugin(QObject *parent)
 AbstractLanguagePlugin::~AbstractLanguagePlugin()
 {}
 
-void AbstractLanguagePlugin::predict(const QString& surroundingLeft, const QString& preedit) 
+void AbstractLanguagePlugin::predict(const QString& surroundingLeft, const QString& preedit)
 {
     Q_UNUSED(surroundingLeft)
     Q_UNUSED(preedit)
 }
- 
+
 void AbstractLanguagePlugin::wordCandidateSelected(QString word)
 {
     Q_UNUSED(word)

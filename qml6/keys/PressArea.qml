@@ -33,7 +33,7 @@ MultiPointTouchArea {
     property alias mouseX: point.x
     property alias mouseY: point.y
     // Keep track of the touch start position ourselves instead of using
-    // point.startY, as this always reports 0 for mouse interaction 
+    // point.startY, as this always reports 0 for mouse interaction
     // (https://bugreports.qt.io/browse/QTBUG-41692)
     property real startY
 
@@ -52,7 +52,7 @@ MultiPointTouchArea {
     }
 
     touchPoints: [
-        TouchPoint { 
+        TouchPoint {
             id: point
             property double lastY
             property double lastYChange
@@ -67,7 +67,7 @@ MultiPointTouchArea {
                         swipedOut = true;
                         cancelPress();
                     }
-                    
+
                     // Dirty hack, see onReleased below
                     if (point.y > panel.height) {
                         // Touch point released past height of keyboard.

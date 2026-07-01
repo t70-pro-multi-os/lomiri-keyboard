@@ -1,5 +1,5 @@
 .import "keys/key_constants.js" as UI
-        
+
 var defaultTheme = {
 			"fontColor": UI.fontColor,
 			"selectionColor": UI.selectionColor,
@@ -25,7 +25,7 @@ var load = function (jsonName){
             if (xhr.status == 200) {
                 var currentTheme = fullScreenItem.theme
                 var newTheme = JSON.parse(xhr.responseText)
-                
+
                 for (var key in newTheme) {
                     if (currentTheme.hasOwnProperty(key)) {
                         currentTheme[key] = newTheme[key]

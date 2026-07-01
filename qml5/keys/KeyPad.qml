@@ -51,7 +51,7 @@ Item {
     function calculateKeyWidth() {
         var maxNrOfKeys = 0;
         var width = panel.width;
-        
+
         if (typeof(content.maxNrOfKeys) != 'undefined') {
             maxNrOfKeys = content.maxNrOfKeys;
         } else {

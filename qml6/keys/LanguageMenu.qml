@@ -33,7 +33,7 @@ Item {
 
         onClicked: canvas.languageMenuShown = false
     }
-    
+
     Rectangle{
         color: fullScreenItem.theme.charKeyColor
         anchors.fill: parent
@@ -54,13 +54,13 @@ Item {
         clip: true
 
         model: maliit_input_method.enabledLanguages
-        
+
         delegate: ListItem {
                 highlightColor: fullScreenItem.theme.charKeyPressedColor
                 divider{
                     visible: modelData != maliit_input_method.enabledLanguages[maliit_input_method.enabledLanguages.length - 1]
                 }
-                
+
                 ListItemLayout {
                     title.text: Languages.languageIdToName(modelData)
                     title.color: fullScreenItem.theme.fontColor
@@ -90,7 +90,7 @@ Item {
             Column {
                 width: menuList.width
                 height: settingsItem.height + settingsDiv.height * 2
-                
+
                 ListItem {
                     id: settingsDiv
                     height: units.dp(2)

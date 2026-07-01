@@ -3,15 +3,15 @@ import Lomiri.Components 1.3
 
 AbstractButton {
     id: floatingActionKey
-    
+
     /* design */
     property string normalColor: fullScreenItem.theme.charKeyColor
     property string pressedColor: fullScreenItem.theme.charKeyPressedColor
     property bool keyFeedback: true
-    
+
     //TODO: Remove if ever more appropriate icons become available that don't need rotation.
     property alias iconRotation: icon.rotation
-    
+
     onClicked: {
         if (keyFeedback) {
             fullScreenItem.keyFeedback();

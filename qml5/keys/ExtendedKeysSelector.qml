@@ -64,10 +64,10 @@ KeyPopover {
     onEnabledChanged: {
         canvas.extendedKeysShown = enabled
     }
-    
+
     Rectangle{
         id: popoverBackground
-        
+
         //fix anchor loop, see https://forum.qt.io/topic/103522/anchor-loop-with-layout-centerin/4
         anchors.horizontalCenter: anchorItem.horizontalCenter
         anchors.verticalCenter: anchorItem.verticalCenter
@@ -81,7 +81,7 @@ KeyPopover {
         }
 
         height: rowOfKeys.height
-        
+
         color: fullScreenItem.theme.charKeyColor
         radius: units.gu(0.8)
         border{

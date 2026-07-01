@@ -25,7 +25,7 @@ import "key_constants.js" as UI
 KeyPopover {
     id: root
 
-    width: currentlyAssignedKey ? (panel.keyWidth > label.width ? 
+    width: currentlyAssignedKey ? (panel.keyWidth > label.width ?
                                   panel.keyWidth + units.gu(UI.magnifierHorizontalPadding)
                                   : label.width + units.gu(UI.magnifierHorizontalPadding)) : 0
     // Use visible key height instead of real key height to allow for bottom
@@ -46,11 +46,10 @@ KeyPopover {
             hidePopperAnimation.start();
         }
     }
-    
+
     Rectangle{
         id: popper
-        
-        
+
         width: parent.width
         height: parent.height
 
@@ -63,7 +62,7 @@ KeyPopover {
         scale: animationStep
         transformOrigin: Item.Bottom
         opacity: animationStep
-        
+
         color: fullScreenItem.theme.charKeyColor
         radius: units.gu(0.8)
         border{

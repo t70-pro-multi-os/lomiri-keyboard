@@ -66,7 +66,7 @@ Q_SIGNALS:
     void visibleRectChanged();
     void orientationChanged();
     void shownChanged();
-    
+
 private:
     int m_keypadHeight;
     int m_canvasHeight;

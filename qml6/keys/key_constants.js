@@ -89,4 +89,4 @@ var tabletKeyboardHeightPortrait = 0.31; // percent of screen
 var tabletKeyboardHeightLandscape = 0.47; // percent of screen
 
 /* for UITK Components */
-var toolkitTheme = "Lomiri.Components.Themes.Ambiance" 
+var toolkitTheme = "Lomiri.Components.Themes.Ambiance"

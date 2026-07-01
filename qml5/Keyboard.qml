@@ -62,7 +62,7 @@ Item {
     onYChanged: fullScreenItem.reportKeyboardVisibleRect();
     onWidthChanged: fullScreenItem.reportKeyboardVisibleRect();
     onHeightChanged: fullScreenItem.reportKeyboardVisibleRect();
-    
+
     Component.onCompleted: Theme.load(maliit_input_method.theme)
 
     Item {
@@ -187,21 +187,21 @@ Item {
                 //TODO: Sets the theme for all UITK components used in the OSK. Replace those components to remove the need for this.
                 ActionItem {
                     id: dummy
-                    
+
                     visible: false
                     theme.name: fullScreenItem.theme.toolkitTheme
-                }                
-                
+                }
+
                 ActionsToolbar {
                     id: toolbar
                     objectName: "actionsToolbar"
-                    
+
                     z: 1
                     visible: fullScreenItem.cursorSwipe
                     height: fullScreenItem.tablet ? units.gu(UI.tabletWordribbonHeight) : units.gu(UI.phoneWordribbonHeight)
                     state: wordRibbon.visible ? "wordribbon" : "top"
                 }
-                    
+
 
                 Item {
                     id: keyboardComp
@@ -220,7 +220,7 @@ Item {
 
                         color: fullScreenItem.theme.backgroundColor
                     }
-                
+
                     Item {
                         id: borderTop
                         width: parent.width
@@ -292,7 +292,7 @@ Item {
                         keypad.switchBack = false;
                         maliit_input_method.activeLanguage = maliit_input_method.previousLanguage;
                     }
-                    
+
                     // Exit cursor swipe mode when the keyboard hides
                     fullScreenItem.exitSwipeMode();
                 }
@@ -329,11 +329,11 @@ Item {
             }
             function onThemeChanged(theme) { Theme.load(target.theme) }
         }
-        
+
         FloatingActions {
             id: floatingActions
             objectName: "floatingActions"
-            
+
             z: 1
             visible: fullScreenItem.cursorSwipe && !cursorSwipeArea.pressed && !bottomSwipe.pressed
         }
@@ -343,47 +343,47 @@ Item {
 
             property point lastRelease
             property bool selectionMode: false
-            
+
             anchors {
                 fill: parent
                 topMargin: toolbar.height
             }
-            
+
             enabled: cursorSwipe
 
             Rectangle {
                 anchors.fill: parent
                 visible: parent.enabled
                 color: cursorSwipeArea.selectionMode ? fullScreenItem.theme.selectionColor : fullScreenItem.theme.charKeyPressedColor
-                
+
                 Label {
                     visible: !cursorSwipeArea.pressed && !bottomSwipe.pressed
                     horizontalAlignment: Text.AlignHCenter
                     color: cursorSwipeArea.selectionMode ? LomiriColors.porcelain : fullScreenItem.theme.fontColor
                     wrapMode: Text.WordWrap
-                    
+
                     anchors {
                         left: parent.left
                         right: parent.right
                         verticalCenter: parent.verticalCenter
                     }
-                    
+
                     text: cursorSwipeArea.selectionMode ? i18n.tr("Swipe to move selection") + "\n\n" + i18n.tr("Double-tap to exit selection mode")
                                 : i18n.tr("Swipe to move cursor") + "\n\n" + i18n.tr("Double-tap to enter selection mode")
                 }
             }
-            
+
             function exitSelectionMode() {
                 selectionMode = false
                 fullScreenItem.timerSwipe.restart()
             }
-            
+
             onSelectionModeChanged: {
                 if (fullScreenItem.cursorSwipe) {
                     fullScreenItem.keyFeedback();
                 }
             }
-            
+
             onMouseXChanged: {
                 processSwipe(mouseX, mouseY)
             }
@@ -399,7 +399,7 @@ Item {
                     fullScreenItem.timerSwipe.restart()
                 } else {
                     fullScreenItem.timerSwipe.stop()
-                    
+
                     // TODO: Disabled word selection until input_method.hasSelection is fixed in QtWebEngine
                     // ubports/ubuntu-touch#1157 <https://github.com/ubports/ubuntu-touch/issues/1157>
                     /*
@@ -413,7 +413,7 @@ Item {
 
                 lastRelease = Qt.point(mouse.x, mouse.y)
             }
-            
+
             onDoubleClicked: {
                 // We avoid triggering double click accidentally by using a threshold
                 var xReleaseDiff = Math.abs(lastRelease.x - mouse.x)
@@ -431,10 +431,10 @@ Item {
                 }
             }
         }
-        
+
         SwipeArea{
             id: bottomSwipe
-            
+
             property bool draggingCustom: distance >= units.gu(4)
             property bool readyToSwipe: false
 
@@ -468,7 +468,7 @@ Item {
                     fullScreenItem.timerSwipe.stop()
                 }
             }
-            
+
             Timer {
                 id: swipeDelay
                 interval: 100
@@ -502,20 +502,20 @@ Item {
             fullScreenItem.exitSwipeMode();
         }
     }
-    
+
     onCursorSwipeChanged:{
         if (cursorSwipe && input_method.hasSelection) {
             cursorSwipeArea.selectionMode = true
         }
-        
+
         fullScreenItem.keyFeedback();
     }
-    
+
     SoundEffect {
         id: audioFeedback
         source: maliit_input_method.audioFeedbackSound
     }
-    
+
     HapticsEffect {
         id: pressEffect
         attackIntensity: 0.0
@@ -525,27 +525,27 @@ Item {
         fadeTime: 50
         fadeIntensity: 0.0
     }
-    
+
     Connections {
         target: maliit_input_method
         onAudioFeedbackSoundChanged: audioFeedback.source = sound;
     }
-    
+
     function keyFeedback() {
         if (maliit_input_method.useHapticFeedback) {
             pressEffect.start()
         }
-        
+
         if (maliit_input_method.useAudioFeedback) {
             audioFeedback.play()
         }
     }
-    
+
     function exitSwipeMode() {
         fullScreenItem.cursorSwipe = false
         fullScreenItem.timerSwipe.stop()
         cursorSwipeArea.selectionMode = false
-        
+
         // We only enable autocaps after cursor movement has stopped
         if (keypad.delayedAutoCaps) {
             keypad.activeKeypadState = "SHIFTED"
@@ -673,7 +673,7 @@ Item {
                 sendRightKey();
             }
             prevSwipePositionX = positionX
-        } 
+        }
 
         if (positionY < prevSwipePositionY - units.gu(4)) {
             if(cursorSwipeArea.selectionMode){
