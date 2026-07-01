@@ -14,9 +14,10 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+// keys has to be imported before "keys/" otherwise the japanese layout will break
 import QtQuick 2.4
-import "keys/"
 import keys 1.0
+import "keys/"
 
 KeyPad {
     anchors.fill: parent
