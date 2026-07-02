@@ -18,3 +18,9 @@ PressArea 1.0 PressArea.qml
 SpaceKey 1.0 SpaceKey.qml
 UrlKey 1.0 UrlKey.qml
 UI 1.0 key_constants.js
+FlickArea 1.0 FlickArea.qml
+FlickCharKey 1.0 FlickCharKey.qml
+FlickPop 1.0 FlickPop.qml
+FlickPopKey 1.0 FlickPopKey.qml
+CursorKey 1.0 CursorKey.qml
+DomainKey 1.0 DomainKey.qml

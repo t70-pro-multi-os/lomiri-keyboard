@@ -15,7 +15,6 @@
  */
 
 import QtQuick
-import "key_constants.js" as UI
 import keys
 
 ActionKey {

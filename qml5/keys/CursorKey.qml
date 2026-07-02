@@ -14,9 +14,8 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-import QtQuick
-import "key_constants.js" as UI
-import keys
+import QtQuick 2.4
+import keys 1.0
 
 ActionKey {
     label: action == "left" ? "⬅" : "➡";
