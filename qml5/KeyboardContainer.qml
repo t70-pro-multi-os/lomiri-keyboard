@@ -49,14 +49,7 @@ Item {
         asynchronous: false
         visible: panel.state !== "CHARACTERS"
         source: internal.symbolKeypadSource
-        onLoaded: {
-            if (delayedAutoCaps) {
-                activeKeypadState = "SHIFTED";
-                delayedAutoCaps = false;
-            } else {
-                activeKeypadState = "NORMAL";
-            }
-        }
+        onLoaded: internal.afterKeypadLoaded(symbolKeypadLoader)
     }
 
     Loader {
@@ -66,14 +59,7 @@ Item {
         asynchronous: false
         visible: panel.state === "CHARACTERS"
         source: internal.characterKeypadSource
-        onLoaded: {
-            if (delayedAutoCaps) {
-                activeKeypadState = "SHIFTED";
-                delayedAutoCaps = false;
-            } else {
-                activeKeypadState = "NORMAL";
-            }
-        }
+        onLoaded: internal.afterKeypadLoaded(characterKeypadLoader)
     }
 
     ExtendedKeysSelector {
@@ -154,6 +140,18 @@ Item {
             // FreeTextContentType used as fallback
             canvas.layoutId = "freetext";
             return maliit_input_method.currentPluginPath + "/Keyboard_" + language + ".qml";
+        }
+
+        function afterKeypadLoaded(keypad) {
+            if (!keypad.visible) {
+                return;
+            }
+            if (panel.delayedAutoCaps) {
+                panel.activeKeypadState = "SHIFTED";
+                panel.delayedAutoCaps = false;
+            } else {
+                panel.activeKeypadState = "NORMAL";
+            }
         }
     }
 }
