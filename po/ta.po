@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 10:53+0000\n"
-"PO-Revision-Date: 2026-08-13 16:07+0000\n"
+"PO-Revision-Date: 2026-08-21 09:43+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/ta/>\n"
@@ -30,7 +30,7 @@ msgstr "மறுபடி செய்"
 
 #: ../qml/ActionsToolbar.qml:58
 msgid "Undo"
-msgstr "செயல் மறு"
+msgstr "செய்தசெயல் நீக்கு"
 
 #: ../qml/ActionsToolbar.qml:73
 msgid "Paste"
@@ -38,7 +38,7 @@ msgstr "ஒட்டு"
 
 #: ../qml/ActionsToolbar.qml:74
 msgid "Copy"
-msgstr "நகல்"
+msgstr "நகலெடு"
 
 #: ../qml/ActionsToolbar.qml:75
 msgid "Cut"
@@ -50,7 +50,7 @@ msgstr "தேர்வை நகர்த்த தேய்க்கவும�
 
 #: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
-msgstr "தேர்வு முறையிலிருந்து வெளியேற இருமுறைத் தட்டு"
+msgstr "தேர்வு செயல்முறையிலிருந்து வெளியேற இருமுறைத் தட்டு"
 
 #: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
@@ -58,7 +58,7 @@ msgstr "திரைச்சுட்டியை நகர்த்த தே�
 
 #: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
-msgstr "தேர்வு செய்யும் முறைக்குள் உட்புக இருமுறைத் தட்டு"
+msgstr "தேர்வு செயல்முறைக்குள் உட்புக இருமுறைத் தட்டு"
 
 #: ../qml/keys/LanguageMenu.qml:106
 msgid "Settings"
