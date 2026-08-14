@@ -49,6 +49,7 @@ SUBDIRS = \
     uk \
     pinyin \
     chewing \
+    vi \
     ka
 
 ar.depends = westernsupport
@@ -95,6 +96,7 @@ sr.depends = westernsupport
 sv.depends = westernsupport
 tr.depends = westernsupport
 uk.depends = westernsupport
+vi.depends = westernsupport
 
 QMAKE_EXTRA_TARGETS += check
 check.target = check

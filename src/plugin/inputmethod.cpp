@@ -265,6 +265,7 @@ void InputMethod::onAutoCorrectSettingChanged()
     d->editor.setAutoCorrectEnabled(d->m_settings.autoCompletion());
 }
 
+
 void InputMethod::onDoubleSpaceSettingChanged()
 {
     Q_D(InputMethod);
