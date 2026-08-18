@@ -1,139 +1,1583 @@
-Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Source: https://gitlab.com/ubports/development/core/lomiri-keyboard/
+Upstream-Name: lomiri-keyboard
+
+Files: AUTHORS
+ CMakeLists.txt
+ benchmark/benchmark.pro
+ benchmark/.gitignore
+ benchmark/CMakeLists.txt
+ ChangeLog
+ config.pri
+ data/data.pro
+ data/.gitignore
+ data/CMakeLists.txt
+ data/schemas/com.lomiri.keyboard.maliit.gschema.xml
+ data/styles/lomiri/images/background.png
+ data/styles/lomiri/images/backspace-icon.png
+ data/styles/lomiri/images/border_bottom.png
+ data/styles/lomiri/images/border_top.png
+ data/styles/lomiri/images/close-icon.png
+ data/styles/lomiri/images/extended-background.png
+ data/styles/lomiri/images/extended-key-background.png
+ data/styles/lomiri/images/extended-key-background-pressed.png
+ data/styles/lomiri/images/icon_backspace@18.png
+ data/styles/lomiri/images/icon_backspace@20.png
+ data/styles/lomiri/images/icon_enter@18.png
+ data/styles/lomiri/images/icon_enter@20.png
+ data/styles/lomiri/images/icon_shift@18.png
+ data/styles/lomiri/images/icon_shift@20.png
+ data/styles/lomiri/images/icon_shift_white@18.png
+ data/styles/lomiri/images/icon_shift_white@20.png
+ data/styles/lomiri/images/key-background.png
+ data/styles/lomiri/images/key-background-pressed.png
+ data/styles/lomiri/images/key-background-special.png
+ data/styles/lomiri/images/key-background-special-pressed.png
+ data/styles/lomiri/images/keybg@18.png
+ data/styles/lomiri/images/keybg_action@18.png
+ data/styles/lomiri/images/keybg_action_active@18.png
+ data/styles/lomiri/images/keybg_capslock_bg@18.png
+ data/styles/lomiri/images/keyboard_popover.png
+ data/styles/lomiri/images/language-icon.png
+ data/styles/lomiri/images/return-icon.png
+ data/styles/lomiri/images/shift-icon.png
+ data/styles/lomiri/images/shift-latched-icon.png
+ data/styles/lomiri/images/small-cut.png
+ data/styles/lomiri/images/small-square-smile.png
+ data/styles/lomiri/images/square-smile.png
+ data/styles/lomiri/sounds/key_tick2_quiet.wav
+ data/styles/lomiri/themes/Ambiance.json
+ data/styles/lomiri/themes/BorderedBlack.json
+ data/styles/lomiri/themes/BorderedGrey.json
+ data/styles/lomiri/themes/BorderedWhite.json
+ data/styles/lomiri/themes/JustBlack.json
+ data/styles/lomiri/themes/JustGrey.json
+ data/styles/lomiri/themes/JustWhite.json
+ data/styles/lomiri/themes/SuruBlack.json
+ data/styles/lomiri/themes/SuruDark.json
+ doc/keyboard-styling-calc.ods
+ .gitignore
+ lomiri-keyboard.pro
+ plugins/CMakeLists.txt
+ plugins/README
+ plugins/ar/CMakeLists.txt
+ plugins/ar/ar.pro
+ plugins/ar/qml5/qml5.pro
+ plugins/ar/qml6/CMakeLists.txt
+ plugins/ar/src/CMakeLists.txt
+ plugins/ar/src/arabicplugin.h
+ plugins/ar/src/arabicplugin.json
+ plugins/ar/src/database_ar.db
+ plugins/ar/src/free_ebook.txt
+ plugins/ar/src/src.pro
+ plugins/az/CMakeLists.txt
+ plugins/az/az.pro
+ plugins/az/qml5/qml5.pro
+ plugins/az/qml6/CMakeLists.txt
+ plugins/az/src/CMakeLists.txt
+ plugins/az/src/azerbaijaniplugin.h
+ plugins/az/src/azerbaijaniplugin.json
+ plugins/az/src/database_az.db
+ plugins/az/src/free_ebook.txt
+ plugins/az/src/src.pro
+ plugins/be/CMakeLists.txt
+ plugins/be/be.pro
+ plugins/be/qml5/qml5.pro
+ plugins/be/qml6/CMakeLists.txt
+ plugins/be/src/CMakeLists.txt
+ plugins/be/src/belarusianplugin.h
+ plugins/be/src/belarusianplugin.json
+ plugins/be/src/database_be.db
+ plugins/be/src/free_ebook.txt
+ plugins/be/src/src.pro
+ plugins/bg/CMakeLists.txt
+ plugins/bg/bg.pro
+ plugins/bg/qml5/qml5.pro
+ plugins/bg/qml6/CMakeLists.txt
+ plugins/bg/src/CMakeLists.txt
+ plugins/bg/src/bulgarianplugin.h
+ plugins/bg/src/bulgarianplugin.json
+ plugins/bg/src/database_bg.db
+ plugins/bg/src/free_ebook.txt
+ plugins/bg/src/src.pro
+ plugins/bn-avro/CMakeLists.txt
+ plugins/bn-avro/bn-avro.pro
+ plugins/bn-avro/qml5/qml5.pro
+ plugins/bn-avro/qml6/CMakeLists.txt
+ plugins/bn-avro/src/CMakeLists.txt
+ plugins/bn-avro/src/avroplugin.json
+ plugins/bn-avro/src/src.pro
+ plugins/bn-probhat/CMakeLists.txt
+ plugins/bn-probhat/bn-probhat.pro
+ plugins/bn-probhat/qml5/qml5.pro
+ plugins/bn-probhat/qml6/CMakeLists.txt
+ plugins/bn-probhat/src/CMakeLists.txt
+ plugins/bn-probhat/src/bengaliplugin.h
+ plugins/bn-probhat/src/bengaliplugin.json
+ plugins/bn-probhat/src/src.pro
+ plugins/bn/CMakeLists.txt
+ plugins/bn/bn.pro
+ plugins/bn/qml5/qml5.pro
+ plugins/bn/qml6/CMakeLists.txt
+ plugins/bn/src/CMakeLists.txt
+ plugins/bn/src/bengaliplugin.h
+ plugins/bn/src/bengaliplugin.json
+ plugins/bn/src/database_bn.db
+ plugins/bn/src/src.pro
+ plugins/bs/CMakeLists.txt
+ plugins/bs/bs.pro
+ plugins/bs/qml5/qml5.pro
+ plugins/bs/qml6/CMakeLists.txt
+ plugins/bs/src/CMakeLists.txt
+ plugins/bs/src/bosnianplugin.h
+ plugins/bs/src/bosnianplugin.json
+ plugins/bs/src/database_bs.db
+ plugins/bs/src/free_ebook.txt
+ plugins/bs/src/src.pro
+ plugins/ca/CMakeLists.txt
+ plugins/ca/ca.pro
+ plugins/ca/qml5/qml5.pro
+ plugins/ca/qml6/CMakeLists.txt
+ plugins/ca/src/CMakeLists.txt
+ plugins/ca/src/catalanplugin.h
+ plugins/ca/src/catalanplugin.json
+ plugins/ca/src/database_ca.db
+ plugins/ca/src/overrides.csv
+ plugins/ca/src/paulina_buxareu.txt
+ plugins/ca/src/src.pro
+ plugins/chewing/CMakeLists.txt
+ plugins/chewing/chewing.pro
+ plugins/chewing/qml5/qml5.pro
+ plugins/chewing/qml6/CMakeLists.txt
+ plugins/chewing/src/CMakeLists.txt
+ plugins/chewing/src/chewingplugin.cpp
+ plugins/chewing/src/chewingplugin.h
+ plugins/chewing/src/chewingplugin.json
+ plugins/chewing/src/src.pro
+ plugins/cs/CMakeLists.txt
+ plugins/cs/cs.pro
+ plugins/cs/qml5/qml5.pro
+ plugins/cs/qml6/CMakeLists.txt
+ plugins/cs/src/CMakeLists.txt
+ plugins/cs/src/czechplugin.h
+ plugins/cs/src/czechplugin.json
+ plugins/cs/src/database_cs.db
+ plugins/cs/src/free_ebook.txt
+ plugins/cs/src/src.pro
+ plugins/da/CMakeLists.txt
+ plugins/da/da.pro
+ plugins/da/qml5/qml5.pro
+ plugins/da/qml6/CMakeLists.txt
+ plugins/da/src/CMakeLists.txt
+ plugins/da/src/danishplugin.h
+ plugins/da/src/danishplugin.json
+ plugins/da/src/database_da.db
+ plugins/da/src/free_ebook.txt
+ plugins/da/src/overrides.csv
+ plugins/da/src/src.pro
+ plugins/de/CMakeLists.txt
+ plugins/de/de.pro
+ plugins/de/qml5/qml5.pro
+ plugins/de/qml6/CMakeLists.txt
+ plugins/de/src/CMakeLists.txt
+ plugins/de/src/buddenbrooks.txt
+ plugins/de/src/database_de.db
+ plugins/de/src/germanplugin.h
+ plugins/de/src/germanplugin.json
+ plugins/de/src/src.pro
+ plugins/el/CMakeLists.txt
+ plugins/el/el.pro
+ plugins/el/qml5/qml5.pro
+ plugins/el/qml6/CMakeLists.txt
+ plugins/el/src/CMakeLists.txt
+ plugins/el/src/database_el.db
+ plugins/el/src/grazia_deledda-christos_alexandridis.txt
+ plugins/el/src/greekplugin.h
+ plugins/el/src/greekplugin.json
+ plugins/el/src/src.pro
+ plugins/emoji/CMakeLists.txt
+ plugins/emoji/emoji.pro
+ plugins/emoji/qml5/qml5.pro
+ plugins/emoji/qml6/CMakeLists.txt
+ plugins/emoji/qml6/emoji.js
+ plugins/emoji/src/CMakeLists.txt
+ plugins/emoji/src/emojiplugin.cpp
+ plugins/emoji/src/emojiplugin.h
+ plugins/emoji/src/emojiplugin.json
+ plugins/emoji/src/src.pro
+ plugins/en-colemak/CMakeLists.txt
+ plugins/en-colemak/en-colemak.pro
+ plugins/en-colemak/qml5/qml5.pro
+ plugins/en-colemak/qml6/CMakeLists.txt
+ plugins/en-colemak/src/CMakeLists.txt
+ plugins/en-colemak/src/englishcolemakplugin.h
+ plugins/en-colemak/src/englishcolemakplugin.json
+ plugins/en-colemak/src/overrides.csv
+ plugins/en-colemak/src/src.pro
+ plugins/en/CMakeLists.txt
+ plugins/en/en.pro
+ plugins/en/qml5/qml5.pro
+ plugins/en/qml6/CMakeLists.txt
+ plugins/en/src/CMakeLists.txt
+ plugins/en/src/database_en.db
+ plugins/en/src/englishplugin.h
+ plugins/en/src/englishplugin.json
+ plugins/en/src/overrides.csv
+ plugins/en/src/src.pro
+ plugins/en/src/the_picture_of_dorian_gray.txt
+ plugins/en@dv/CMakeLists.txt
+ plugins/en@dv/en@dv.pro
+ plugins/en@dv/qml5/qml5.pro
+ plugins/en@dv/qml6/CMakeLists.txt
+ plugins/en@dv/src/CMakeLists.txt
+ plugins/en@dv/src/englishdvorakplugin.h
+ plugins/en@dv/src/englishdvorakplugin.json
+ plugins/en@dv/src/overrides.csv
+ plugins/en@dv/src/src.pro
+ plugins/eo/CMakeLists.txt
+ plugins/eo/eo.pro
+ plugins/eo/qml5/qml5.pro
+ plugins/eo/qml6/CMakeLists.txt
+ plugins/eo/src/CMakeLists.txt
+ plugins/eo/src/alicio_en_mirlando.txt
+ plugins/eo/src/database_eo.db
+ plugins/eo/src/esperantoplugin.h
+ plugins/eo/src/esperantoplugin.json
+ plugins/eo/src/src.pro
+ plugins/es/CMakeLists.txt
+ plugins/es/es.pro
+ plugins/es/qml5/qml5.pro
+ plugins/es/qml6/CMakeLists.txt
+ plugins/es/src/CMakeLists.txt
+ plugins/es/src/database_es.db
+ plugins/es/src/el_quijote.txt
+ plugins/es/src/spanishplugin.h
+ plugins/es/src/spanishplugin.json
+ plugins/es/src/src.pro
+ plugins/fa/CMakeLists.txt
+ plugins/fa/fa.pro
+ plugins/fa/qml5/qml5.pro
+ plugins/fa/qml6/CMakeLists.txt
+ plugins/fa/src/CMakeLists.txt
+ plugins/fa/src/database_fa.db
+ plugins/fa/src/free_ebook.txt
+ plugins/fa/src/persianplugin.h
+ plugins/fa/src/persianplugin.json
+ plugins/fa/src/src.pro
+ plugins/fi/CMakeLists.txt
+ plugins/fi/fi.pro
+ plugins/fi/qml5/qml5.pro
+ plugins/fi/qml6/CMakeLists.txt
+ plugins/fi/src/CMakeLists.txt
+ plugins/fi/src/database_fi.db
+ plugins/fi/src/finnishplugin.h
+ plugins/fi/src/finnishplugin.json
+ plugins/fi/src/free_ebook.txt
+ plugins/fi/src/src.pro
+ plugins/fr-ch/CMakeLists.txt
+ plugins/fr-ch/fr-ch.pro
+ plugins/fr-ch/qml5/qml5.pro
+ plugins/fr-ch/qml6/CMakeLists.txt
+ plugins/fr-ch/src/CMakeLists.txt
+ plugins/fr-ch/src/frenchplugin.h
+ plugins/fr-ch/src/frenchplugin.json
+ plugins/fr-ch/src/src.pro
+ plugins/fr/CMakeLists.txt
+ plugins/fr/fr.pro
+ plugins/fr/qml5/qml5.pro
+ plugins/fr/qml6/CMakeLists.txt
+ plugins/fr/src/CMakeLists.txt
+ plugins/fr/src/database_fr.db
+ plugins/fr/src/frenchplugin.h
+ plugins/fr/src/frenchplugin.json
+ plugins/fr/src/les_trois_mousquetaires.txt
+ plugins/fr/src/overrides.csv
+ plugins/fr/src/src.pro
+ plugins/gd/CMakeLists.txt
+ plugins/gd/gd.pro
+ plugins/gd/qml5/qml5.pro
+ plugins/gd/qml6/CMakeLists.txt
+ plugins/gd/src/CMakeLists.txt
+ plugins/gd/src/database_gd.db
+ plugins/gd/src/gaelicplugin.h
+ plugins/gd/src/gaelicplugin.json
+ plugins/gd/src/src.pro
+ plugins/gd/src/teacsa.txt
+ plugins/he/CMakeLists.txt
+ plugins/he/he.pro
+ plugins/he/qml5/qml5.pro
+ plugins/he/qml6/CMakeLists.txt
+ plugins/he/src/CMakeLists.txt
+ plugins/he/src/database_he.db
+ plugins/he/src/free_ebook.txt
+ plugins/he/src/hebrewplugin.h
+ plugins/he/src/hebrewplugin.json
+ plugins/he/src/overrides.csv
+ plugins/he/src/src.pro
+ plugins/hr/CMakeLists.txt
+ plugins/hr/hr.pro
+ plugins/hr/qml5/qml5.pro
+ plugins/hr/qml6/CMakeLists.txt
+ plugins/hr/src/CMakeLists.txt
+ plugins/hr/src/croatianplugin.h
+ plugins/hr/src/croatianplugin.json
+ plugins/hr/src/database_hr.db
+ plugins/hr/src/knjiga.txt
+ plugins/hr/src/src.pro
+ plugins/hu/CMakeLists.txt
+ plugins/hu/hu.pro
+ plugins/hu/qml5/qml5.pro
+ plugins/hu/qml6/CMakeLists.txt
+ plugins/hu/src/CMakeLists.txt
+ plugins/hu/src/database_hu.db
+ plugins/hu/src/free_ebook.txt
+ plugins/hu/src/hungarianplugin.h
+ plugins/hu/src/hungarianplugin.json
+ plugins/hu/src/src.pro
+ plugins/is/CMakeLists.txt
+ plugins/is/is.pro
+ plugins/is/qml5/qml5.pro
+ plugins/is/qml6/CMakeLists.txt
+ plugins/is/src/CMakeLists.txt
+ plugins/is/src/althingi_umraedur_2004_2005.txt
+ plugins/is/src/database_is.db
+ plugins/is/src/icelandicplugin.h
+ plugins/is/src/icelandicplugin.json
+ plugins/is/src/src.pro
+ plugins/it/CMakeLists.txt
+ plugins/it/it.pro
+ plugins/it/qml5/qml5.pro
+ plugins/it/qml6/CMakeLists.txt
+ plugins/it/src/CMakeLists.txt
+ plugins/it/src/database_it.db
+ plugins/it/src/italianplugin.h
+ plugins/it/src/italianplugin.json
+ plugins/it/src/la_francia_dal_primo_impero.txt
+ plugins/it/src/overrides.csv
+ plugins/it/src/src.pro
+ plugins/ja/CMakeLists.txt
+ plugins/ja/ja.pro
+ plugins/ja/qml5/qml5.pro
+ plugins/ja/qml6/CMakeLists.txt
+ plugins/ja/src/CMakeLists.txt
+ plugins/ja/src/japaneseplugin.cpp
+ plugins/ja/src/japaneseplugin.h
+ plugins/ja/src/japaneseplugin.json
+ plugins/ja/src/src.pro
+ plugins/ka/CMakeLists.txt
+ plugins/ka/ka.pro
+ plugins/ka/qml5/qml5.pro
+ plugins/ka/qml6/CMakeLists.txt
+ plugins/ka/src/CMakeLists.txt
+ plugins/ka/src/database_ka.db
+ plugins/ka/src/free_ebook.txt
+ plugins/ka/src/georgianplugin.h
+ plugins/ka/src/georgianplugin.json
+ plugins/ka/src/src.pro
+ plugins/ko/CMakeLists.txt
+ plugins/ko/ko.pro
+ plugins/ko/qml5/qml5.pro
+ plugins/ko/qml6/CMakeLists.txt
+ plugins/ko/src/CMakeLists.txt
+ plugins/ko/src/korean.txt
+ plugins/ko/src/database_ko.db
+ plugins/ko/src/koreanplugin.cpp
+ plugins/ko/src/koreanplugin.h
+ plugins/ko/src/koreanplugin.json
+ plugins/ko/src/src.pro
+ plugins/lt/CMakeLists.txt
+ plugins/lt/lt.pro
+ plugins/lt/qml5/qml5.pro
+ plugins/lt/qml6/CMakeLists.txt
+ plugins/lt/src/CMakeLists.txt
+ plugins/lt/src/database_lt.db
+ plugins/lt/src/free_ebook.txt
+ plugins/lt/src/lithuanianplugin.h
+ plugins/lt/src/lithuanianplugin.json
+ plugins/lt/src/src.pro
+ plugins/lv/CMakeLists.txt
+ plugins/lv/lv.pro
+ plugins/lv/qml5/qml5.pro
+ plugins/lv/qml6/CMakeLists.txt
+ plugins/lv/src/CMakeLists.txt
+ plugins/lv/src/database_lv.db
+ plugins/lv/src/free_ebook.txt
+ plugins/lv/src/latvianplugin.h
+ plugins/lv/src/latvianplugin.json
+ plugins/lv/src/src.pro
+ plugins/mk/CMakeLists.txt
+ plugins/mk/mk.pro
+ plugins/mk/qml5/qml5.pro
+ plugins/mk/qml6/CMakeLists.txt
+ plugins/mk/src/CMakeLists.txt
+ plugins/mk/src/database_mk.db
+ plugins/mk/src/free_ebook.txt
+ plugins/mk/src/macedonianplugin.h
+ plugins/mk/src/macedonianplugin.json
+ plugins/mk/src/src.pro
+ plugins/nb/CMakeLists.txt
+ plugins/nb/nb.pro
+ plugins/nb/qml5/qml5.pro
+ plugins/nb/qml6/CMakeLists.txt
+ plugins/nb/src/CMakeLists.txt
+ plugins/nb/src/database_nb.db
+ plugins/nb/src/free_ebook.txt
+ plugins/nb/src/norwegianplugin.h
+ plugins/nb/src/norwegianplugin.json
+ plugins/nb/src/src.pro
+ plugins/nl/CMakeLists.txt
+ plugins/nl/nl.pro
+ plugins/nl/qml5/qml5.pro
+ plugins/nl/qml6/CMakeLists.txt
+ plugins/nl/src/CMakeLists.txt
+ plugins/nl/src/database_nl.db
+ plugins/nl/src/dutchplugin.h
+ plugins/nl/src/dutchplugin.json
+ plugins/nl/src/free_ebook.txt
+ plugins/nl/src/overrides.csv
+ plugins/nl/src/src.pro
+ plugins/pinyin/CMakeLists.txt
+ plugins/pinyin/pinyin.pro
+ plugins/pinyin/qml5/qml5.pro
+ plugins/pinyin/qml6/CMakeLists.txt
+ plugins/pinyin/src/CMakeLists.txt
+ plugins/pinyin/src/pinyinplugin.cpp
+ plugins/pinyin/src/pinyinplugin.h
+ plugins/pinyin/src/pinyinplugin.json
+ plugins/pinyin/src/src.pro
+ plugins/pl/CMakeLists.txt
+ plugins/pl/pl.pro
+ plugins/pl/qml5/qml5.pro
+ plugins/pl/qml6/CMakeLists.txt
+ plugins/pl/src/CMakeLists.txt
+ plugins/pl/src/database_pl.db
+ plugins/pl/src/polishplugin.h
+ plugins/pl/src/polishplugin.json
+ plugins/pl/src/src.pro
+ plugins/pl/src/ziemia_obiecana_tom_pierwszy_4.txt
+ plugins/plugins.pro
+ plugins/pt/CMakeLists.txt
+ plugins/pt/pt.pro
+ plugins/pt/qml5/qml5.pro
+ plugins/pt/qml6/CMakeLists.txt
+ plugins/pt/src/CMakeLists.txt
+ plugins/pt/src/database_pt.db
+ plugins/pt/src/historias_sem_data.txt
+ plugins/pt/src/overrides.csv
+ plugins/pt/src/portugueseplugin.h
+ plugins/pt/src/portugueseplugin.json
+ plugins/pt/src/src.pro
+ plugins/ro/CMakeLists.txt
+ plugins/ro/qml5/qml5.pro
+ plugins/ro/qml6/CMakeLists.txt
+ plugins/ro/ro.pro
+ plugins/ro/src/CMakeLists.txt
+ plugins/ro/src/amintiri_din_copilarie.txt
+ plugins/ro/src/database_ro.db
+ plugins/ro/src/romanianplugin.h
+ plugins/ro/src/romanianplugin.json
+ plugins/ro/src/src.pro
+ plugins/ru/CMakeLists.txt
+ plugins/ru/qml5/qml5.pro
+ plugins/ru/qml6/CMakeLists.txt
+ plugins/ru/ru.pro
+ plugins/ru/src/CMakeLists.txt
+ plugins/ru/src/database_ru.db
+ plugins/ru/src/free_ebook.txt
+ plugins/ru/src/russianplugin.h
+ plugins/ru/src/russianplugin.json
+ plugins/ru/src/src.pro
+ plugins/sl/CMakeLists.txt
+ plugins/sl/qml5/qml5.pro
+ plugins/sl/qml6/CMakeLists.txt
+ plugins/sl/sl.pro
+ plugins/sl/src/CMakeLists.txt
+ plugins/sl/src/database_sl.db
+ plugins/sl/src/free_ebook.txt
+ plugins/sl/src/slovenianplugin.h
+ plugins/sl/src/slovenianplugin.json
+ plugins/sl/src/src.pro
+ plugins/sr/CMakeLists.txt
+ plugins/sr/qml5/qml5.pro
+ plugins/sr/qml6/CMakeLists.txt
+ plugins/sr/sr.pro
+ plugins/sr/src/CMakeLists.txt
+ plugins/sr/src/database_sr.db
+ plugins/sr/src/free_ebook.txt
+ plugins/sr/src/serbianplugin.h
+ plugins/sr/src/serbianplugin.json
+ plugins/sr/src/src.pro
+ plugins/sv/CMakeLists.txt
+ plugins/sv/qml5/qml5.pro
+ plugins/sv/qml6/CMakeLists.txt
+ plugins/sv/src/CMakeLists.txt
+ plugins/sv/src/database_sv.db
+ plugins/sv/src/free_ebook.txt
+ plugins/sv/src/overrides.csv
+ plugins/sv/src/src.pro
+ plugins/sv/src/swedishplugin.h
+ plugins/sv/src/swedishplugin.json
+ plugins/sv/sv.pro
+ plugins/th/CMakeLists.txt
+ plugins/th/qml5/qml5.pro
+ plugins/th/qml6/CMakeLists.txt
+ plugins/th/src/CMakeLists.txt
+ plugins/th/src/src.pro
+ plugins/th/src/thaiplugin.cpp
+ plugins/th/src/thaiplugin.h
+ plugins/th/src/thaiplugin.json
+ plugins/th/th.pro
+ plugins/tr/CMakeLists.txt
+ plugins/tr/qml5/qml5.pro
+ plugins/tr/qml6/CMakeLists.txt
+ plugins/tr/src/CMakeLists.txt
+ plugins/tr/src/database_tr.db
+ plugins/tr/src/free_ebook.txt
+ plugins/tr/src/src.pro
+ plugins/tr/src/turkishplugin.h
+ plugins/tr/src/turkishplugin.json
+ plugins/tr/tr.pro
+ plugins/uk/CMakeLists.txt
+ plugins/uk/qml5/qml5.pro
+ plugins/uk/qml6/CMakeLists.txt
+ plugins/uk/src/CMakeLists.txt
+ plugins/uk/src/database_uk.db
+ plugins/uk/src/free_ebook.txt
+ plugins/uk/src/src.pro
+ plugins/uk/src/ukrainianplugin.h
+ plugins/uk/src/ukrainianplugin.json
+ plugins/uk/uk.pro
+ plugins/westernsupport/CMakeLists.txt
+ plugins/westernsupport/candidatescallback.cpp
+ plugins/westernsupport/candidatescallback.h
+ plugins/westernsupport/westernlanguagesplugin.cpp
+ plugins/westernsupport/westernlanguagesplugin.h
+ plugins/westernsupport/westernsupport.cpp
+ plugins/westernsupport/westernsupport.h
+ plugins/westernsupport/westernsupport.pro
+ plugins/westernsupport/westernsupport_global.h
+ po/CMakeLists.txt
+ po/LINGUAS
+ po/POTFILES.in
+ po/po.pro
+ qml5/ActionsToolbar.qml
+ qml5/FloatingActions.qml
+ qml5/images/action_key@27.png
+ qml5/images/action_key@27.sci
+ qml5/images/action_key_bg@18.png
+ qml5/images/action_key_bg@18.sci
+ qml5/images/b2.png
+ qml5/images/border_bottom.png
+ qml5/images/border_top.png
+ qml5/images/grey_key@27.png
+ qml5/images/grey_key@27.sci
+ qml5/images/icon_backspace@18.png
+ qml5/images/icon_enter@18.png
+ qml5/images/icon_shift@18.png
+ qml5/images/icon_shift_upsidedown@18.png
+ qml5/images/icon_shift_white@18.png
+ qml5/images/key_bg@18.png
+ qml5/images/key_bg@18.sci
+ qml5/images/keybg_action@18.png
+ qml5/images/keybg_action@18.sci
+ qml5/images/keybg_action_active@18.png
+ qml5/images/keybg_action_active@18.sci
+ qml5/images/keybg_capslock_bg@18.png
+ qml5/images/keyboard-caps-disabled.svg
+ qml5/images/keyboard-caps-enabled.svg
+ qml5/images/keyboard-caps-locked.svg
+ qml5/images/keyboard_popover.png
+ qml5/images/keyboard_spacebar@27.png
+ qml5/images/magnified_key@27.png
+ qml5/images/magnified_key@27.sci
+ qml5/images/popover@27.png
+ qml5/images/popover@27.sci
+ qml5/images/popover_tooltip@27.png
+ qml5/images/rect3846.png
+ qml5/images/tablet_icon_backspace@20.png
+ qml5/images/tablet_icon_return@20.png
+ qml5/images/tablet_icon_shift@20.png
+ qml5/images/tablet_icon_shift_white@20.png
+ qml5/images/white_key@27.png
+ qml5/images/white_key@27.sci
+ qml5/keys/ActionsToolbarButton.qml
+ qml5/keys/DropShadow.qml
+ qml5/keys/FloatingActionKey.qml
+ qml5/keys/qmldir
+ qml5/prototype.qmlproject
+ qml5/qml5.pro
+ qml5/theme_loader.js
+ qml6/ActionsToolbar.qml
+ qml6/CMakeLists.txt
+ qml6/FloatingActions.qml
+ qml6/images/action_key@27.png
+ qml6/images/action_key@27.sci
+ qml6/images/action_key_bg@18.png
+ qml6/images/action_key_bg@18.sci
+ qml6/images/b2.png
+ qml6/images/border_bottom.png
+ qml6/images/border_top.png
+ qml6/images/grey_key@27.png
+ qml6/images/grey_key@27.sci
+ qml6/images/icon_backspace@18.png
+ qml6/images/icon_enter@18.png
+ qml6/images/icon_shift@18.png
+ qml6/images/icon_shift_upsidedown@18.png
+ qml6/images/icon_shift_white@18.png
+ qml6/images/key_bg@18.png
+ qml6/images/key_bg@18.sci
+ qml6/images/keybg_action@18.png
+ qml6/images/keybg_action@18.sci
+ qml6/images/keybg_action_active@18.png
+ qml6/images/keybg_action_active@18.sci
+ qml6/images/keybg_capslock_bg@18.png
+ qml6/images/keyboard-caps-disabled.svg
+ qml6/images/keyboard-caps-enabled.svg
+ qml6/images/keyboard-caps-locked.svg
+ qml6/images/keyboard_popover.png
+ qml6/images/keyboard_spacebar@27.png
+ qml6/images/magnified_key@27.png
+ qml6/images/magnified_key@27.sci
+ qml6/images/popover@27.png
+ qml6/images/popover@27.sci
+ qml6/images/popover_tooltip@27.png
+ qml6/images/rect3846.png
+ qml6/images/tablet_icon_backspace@20.png
+ qml6/images/tablet_icon_return@20.png
+ qml6/images/tablet_icon_shift@20.png
+ qml6/images/tablet_icon_shift_white@20.png
+ qml6/images/white_key@27.png
+ qml6/images/white_key@27.sci
+ qml6/keys/ActionsToolbarButton.qml
+ qml6/keys/DropShadow.qml
+ qml6/keys/FloatingActionKey.qml
+ qml6/keys/qmldir
+ qml6/theme_loader.js
+ src/CMakeLists.txt
+ src/plugin/plugin.json
+ README.md
+ src/config-plugin.pri
+ src/config.pri
+ src/lib/CMakeLists.txt
+ src/lib/coreutils.cpp
+ src/lib/coreutils.h
+ src/lib/lib.pro
+ src/lib/logic/languageplugininterface.h
+ src/lib/logic/logic.pri
+ src/lib/models/models.pri
+ src/plugin/CMakeLists.txt
+ src/plugin/emojimodel.cpp
+ src/plugin/emojimodel.h
+ src/plugin/plugin.pro
+ src/src.pro
+ src/view/.gitignore
+ src/view/CMakeLists.txt
+ src/view/view.pro
+ src/word-prediction.pri
+ tests/CMakeLists.txt
+ STYLING
+ tests/autopilot/lomiri-keyboard-tester.desktop
+ tests/manual/disableOSKsettings.sh
+ tests/qmltests/api-test/api-test.pro
+ tests/qmltests/api-test/api_tests.qml
+ tests/qmltests/qml-api-tests/imports/MaliitTestSupport/qmldir
+ tests/qmltests/qml-api-tests/plugin.cpp
+ tests/qmltests/qml-api-tests/qml-api-tests.pro
+ tests/qmltests/qml-api-tests/tst_inputMethodHints.qml
+ tests/qmltests/qml-test-app/keyboard-test.qml
+ tests/qmltests/qml-test-app/layout-test.qml
+ tests/qmltests/qml-test-app/qml-test-app.pro
+ tests/qmltests/qmltests.pro
+ tests/testlayout/qml/qml.pro
+ tests/testlayout/src/database_testlayout.db
+ tests/testlayout/src/empty.txt
+ tests/testlayout/src/src.pro
+ tests/testlayout/src/testlayoutplugin.h
+ tests/testlayout/src/testlayoutplugin.json
+ tests/testlayout/testlayout.pro
+ tests/tests.pro
+ tests/unittests/CMakeLists.txt
+ tests/unittests/common-check.pri
+ tests/unittests/common/CMakeLists.txt
+ tests/unittests/common/common.pro
+ tests/unittests/common/helper.js
+ tests/unittests/unittests.pro
+ tests/unittests/ut_editor/.gitignore
+ tests/unittests/ut_editor/CMakeLists.txt
+ tests/unittests/ut_editor/ut_editor.pro
+ tests/unittests/ut_keyboardgeometry/CMakeLists.txt
+ tests/unittests/ut_keyboardgeometry/ut_keyboardgeometry.pro
+ tests/unittests/ut_keyboardsettings/CMakeLists.txt
+ tests/unittests/ut_keyboardsettings/ut_keyboardsettings.pro
+ tests/unittests/ut_languagefeatures/CMakeLists.txt
+ tests/unittests/ut_languagefeatures/ut_languagefeatures.pro
+ tests/unittests/ut_preedit-string/.gitignore
+ tests/unittests/ut_preedit-string/CMakeLists.txt
+ tests/unittests/ut_preedit-string/ut_preedit-string.pro
+ tests/unittests/ut_repeat-backspace/.gitignore
+ tests/unittests/ut_repeat-backspace/CMakeLists.txt
+ tests/unittests/ut_repeat-backspace/ut_repeat-backspace.pro
+ tests/unittests/ut_text/CMakeLists.txt
+ tests/unittests/ut_text/ut_text.pro
+ tests/unittests/ut_word-candidates/.gitignore
+ tests/unittests/ut_word-candidates/CMakeLists.txt
+ tests/unittests/ut_word-candidates/ut_word-candidates.pro
+ tests/unittests/ut_wordengine/.gitignore
+ tests/unittests/ut_wordengine/CMakeLists.txt
+ tests/unittests/ut_wordengine/ut_wordengine.cpp
+ tests/unittests/ut_wordengine/ut_wordengine.pro
+ tools/README
+ tools/gen-class
+ tools/gen-test
+ tools/overrides-from-hunspell.py
+ tools/templates/test-proj.tmpl
+ unittests.sh
+ VERSION
+ word-prediction.pri
+Copyright: 2013-2016, Canonical Ltd.
+License: LGPL-3
+Comment:
+ Files without license/copyright information. Assuming license from
+ COPYING file, assuming copyright holdership from origin of the project
+ (Git history, et al.).
+ .
+ For artwork files the assumption may not apply, also the license in
+ COPYING.CC-BY might apply, unfortunately it is unclear what exact
+ license is referred to by the file.
+
+Files: plugins/bn-avro/src/data/autocorrect.json
+ plugins/bn-avro/src/data/avrophonetic.json
+ plugins/bn-avro/src/data/dictionary.json
+ plugins/bn-avro/src/data/regex.json
+ plugins/bn-avro/src/data/suffix.json
+ plugins/bn-avro/src/libengine/qlevenshtein.hpp
+Copyright: Copyright: 2013, Canonical Ltd.
+  2021, Abdullah AL Shohag
+License: GPL-3
+Comment:
+ These files are part of OpenBangla Avro Phonetic and distributed under
+ GPLv3.
+
+Files: plugins/ar/qml5/Keyboard_ar.qml
+ plugins/ar/qml5/Keyboard_ar_email.qml
+ plugins/ar/qml5/Keyboard_ar_url.qml
+ plugins/ar/qml5/Keyboard_ar_url_search.qml
+ plugins/ar/qml6/Keyboard_ar.qml
+ plugins/ar/qml6/Keyboard_ar_email.qml
+ plugins/ar/qml6/Keyboard_ar_url.qml
+ plugins/ar/qml6/Keyboard_ar_url_search.qml
+ plugins/az/qml5/Keyboard_az.qml
+ plugins/az/qml5/Keyboard_az_email.qml
+ plugins/az/qml5/Keyboard_az_url.qml
+ plugins/az/qml5/Keyboard_az_url_search.qml
+ plugins/az/qml6/Keyboard_az.qml
+ plugins/az/qml6/Keyboard_az_email.qml
+ plugins/az/qml6/Keyboard_az_url.qml
+ plugins/az/qml6/Keyboard_az_url_search.qml
+ plugins/bg/qml5/Keyboard_bg.qml
+ plugins/bg/qml5/Keyboard_bg_email.qml
+ plugins/bg/qml5/Keyboard_bg_url.qml
+ plugins/bg/qml5/Keyboard_bg_url_search.qml
+ plugins/bg/qml6/Keyboard_bg.qml
+ plugins/bg/qml6/Keyboard_bg_email.qml
+ plugins/bg/qml6/Keyboard_bg_url.qml
+ plugins/bg/qml6/Keyboard_bg_url_search.qml
+ plugins/bs/qml5/Keyboard_bs.qml
+ plugins/bs/qml5/Keyboard_bs_email.qml
+ plugins/bs/qml5/Keyboard_bs_url.qml
+ plugins/bs/qml5/Keyboard_bs_url_search.qml
+ plugins/bs/qml6/Keyboard_bs.qml
+ plugins/bs/qml6/Keyboard_bs_email.qml
+ plugins/bs/qml6/Keyboard_bs_url.qml
+ plugins/bs/qml6/Keyboard_bs_url_search.qml
+ plugins/ca/qml5/Keyboard_ca.qml
+ plugins/ca/qml5/Keyboard_ca_email.qml
+ plugins/ca/qml5/Keyboard_ca_url.qml
+ plugins/ca/qml5/Keyboard_ca_url_search.qml
+ plugins/ca/qml6/Keyboard_ca.qml
+ plugins/ca/qml6/Keyboard_ca_email.qml
+ plugins/ca/qml6/Keyboard_ca_url.qml
+ plugins/ca/qml6/Keyboard_ca_url_search.qml
+ plugins/chewing/qml5/Keyboard_zh-hant.qml
+ plugins/chewing/qml5/Keyboard_zh-hant_email.qml
+ plugins/chewing/qml5/Keyboard_zh-hant_url.qml
+ plugins/chewing/qml5/Keyboard_zh-hant_url_search.qml
+ plugins/chewing/qml6/Keyboard_zh-hant.qml
+ plugins/chewing/qml6/Keyboard_zh-hant_email.qml
+ plugins/chewing/qml6/Keyboard_zh-hant_url.qml
+ plugins/chewing/qml6/Keyboard_zh-hant_url_search.qml
+ plugins/chewing/src/chewingadapter.cpp
+ plugins/chewing/src/chewingadapter.h
+ plugins/chewing/src/chewinglanguagefeatures.cpp
+ plugins/chewing/src/chewinglanguagefeatures.h
+ plugins/cs/qml5/Keyboard_cs.qml
+ plugins/cs/qml5/Keyboard_cs_email.qml
+ plugins/cs/qml5/Keyboard_cs_url.qml
+ plugins/cs/qml5/Keyboard_cs_url_search.qml
+ plugins/cs/qml6/Keyboard_cs.qml
+ plugins/cs/qml6/Keyboard_cs_email.qml
+ plugins/cs/qml6/Keyboard_cs_url.qml
+ plugins/cs/qml6/Keyboard_cs_url_search.qml
+ plugins/da/qml5/Keyboard_da.qml
+ plugins/da/qml5/Keyboard_da_email.qml
+ plugins/da/qml5/Keyboard_da_url.qml
+ plugins/da/qml5/Keyboard_da_url_search.qml
+ plugins/da/qml6/Keyboard_da.qml
+ plugins/da/qml6/Keyboard_da_email.qml
+ plugins/da/qml6/Keyboard_da_url.qml
+ plugins/da/qml6/Keyboard_da_url_search.qml
+ plugins/de/qml5/Keyboard_de.qml
+ plugins/de/qml5/Keyboard_de_email.qml
+ plugins/de/qml5/Keyboard_de_url.qml
+ plugins/de/qml5/Keyboard_de_url_search.qml
+ plugins/de/qml6/Keyboard_de.qml
+ plugins/de/qml6/Keyboard_de_email.qml
+ plugins/de/qml6/Keyboard_de_url.qml
+ plugins/de/qml6/Keyboard_de_url_search.qml
+ plugins/el/qml5/Keyboard_el.qml
+ plugins/el/qml5/Keyboard_el_email.qml
+ plugins/el/qml5/Keyboard_el_url.qml
+ plugins/el/qml5/Keyboard_el_url_search.qml
+ plugins/el/qml6/Keyboard_el.qml
+ plugins/el/qml6/Keyboard_el_email.qml
+ plugins/el/qml6/Keyboard_el_url.qml
+ plugins/el/qml6/Keyboard_el_url_search.qml
+ plugins/emoji/qml5/CategoryKey.qml
+ plugins/emoji/qml5/Keyboard_emoji.qml
+ plugins/emoji/qml6/CategoryKey.qml
+ plugins/emoji/qml6/Keyboard_emoji.qml
+ plugins/emoji/qml6/Keyboard_emoji_email.qml
+ plugins/emoji/qml6/Keyboard_emoji_url.qml
+ plugins/emoji/qml6/Keyboard_emoji_url_search.qml
+ plugins/emoji/src/categorylayereffect.frag
+ plugins/emoji/src/emojilanguagefeatures.cpp
+ plugins/emoji/src/emojilanguagefeatures.h
+ plugins/en-colemak/qml5/Keyboard_en-colemak.qml
+ plugins/en-colemak/qml5/Keyboard_en-colemak_email.qml
+ plugins/en-colemak/qml5/Keyboard_en-colemak_url.qml
+ plugins/en-colemak/qml5/Keyboard_en-colemak_url_search.qml
+ plugins/en-colemak/qml6/Keyboard_en-colemak.qml
+ plugins/en-colemak/qml6/Keyboard_en-colemak_email.qml
+ plugins/en-colemak/qml6/Keyboard_en-colemak_url.qml
+ plugins/en-colemak/qml6/Keyboard_en-colemak_url_search.qml
+ plugins/en/qml5/Keyboard_en.qml
+ plugins/en/qml5/Keyboard_en_email.qml
+ plugins/en/qml5/Keyboard_en_url.qml
+ plugins/en/qml5/Keyboard_en_url_search.qml
+ plugins/en/qml6/Keyboard_en.qml
+ plugins/en/qml6/Keyboard_en_email.qml
+ plugins/en/qml6/Keyboard_en_url.qml
+ plugins/en/qml6/Keyboard_en_url_search.qml
+ plugins/en@dv/qml5/Keyboard_en@dv.qml
+ plugins/en@dv/qml5/Keyboard_en@dv_email.qml
+ plugins/en@dv/qml5/Keyboard_en@dv_url.qml
+ plugins/en@dv/qml5/Keyboard_en@dv_url_search.qml
+ plugins/en@dv/qml6/Keyboard_en@dv.qml
+ plugins/en@dv/qml6/Keyboard_en@dv_email.qml
+ plugins/en@dv/qml6/Keyboard_en@dv_url.qml
+ plugins/en@dv/qml6/Keyboard_en@dv_url_search.qml
+ plugins/eo/qml5/Keyboard_eo.qml
+ plugins/eo/qml5/Keyboard_eo_email.qml
+ plugins/eo/qml5/Keyboard_eo_url.qml
+ plugins/eo/qml5/Keyboard_eo_url_search.qml
+ plugins/eo/qml6/Keyboard_eo.qml
+ plugins/eo/qml6/Keyboard_eo_email.qml
+ plugins/eo/qml6/Keyboard_eo_url.qml
+ plugins/eo/qml6/Keyboard_eo_url_search.qml
+ plugins/es/qml5/Keyboard_es.qml
+ plugins/es/qml5/Keyboard_es_email.qml
+ plugins/es/qml5/Keyboard_es_url.qml
+ plugins/es/qml5/Keyboard_es_url_search.qml
+ plugins/es/qml6/Keyboard_es.qml
+ plugins/es/qml6/Keyboard_es_email.qml
+ plugins/es/qml6/Keyboard_es_url.qml
+ plugins/es/qml6/Keyboard_es_url_search.qml
+ plugins/fa/qml5/Keyboard_fa.qml
+ plugins/fa/qml5/Keyboard_fa_email.qml
+ plugins/fa/qml5/Keyboard_fa_url.qml
+ plugins/fa/qml5/Keyboard_fa_url_search.qml
+ plugins/fa/qml5/Keyboard_symbols_fa.qml
+ plugins/fa/qml6/Keyboard_fa.qml
+ plugins/fa/qml6/Keyboard_fa_email.qml
+ plugins/fa/qml6/Keyboard_fa_url.qml
+ plugins/fa/qml6/Keyboard_fa_url_search.qml
+ plugins/fa/qml6/Keyboard_symbols_fa.qml
+ plugins/fi/qml5/Keyboard_fi.qml
+ plugins/fi/qml5/Keyboard_fi_email.qml
+ plugins/fi/qml5/Keyboard_fi_url.qml
+ plugins/fi/qml5/Keyboard_fi_url_search.qml
+ plugins/fi/qml6/Keyboard_fi.qml
+ plugins/fi/qml6/Keyboard_fi_email.qml
+ plugins/fi/qml6/Keyboard_fi_url.qml
+ plugins/fi/qml6/Keyboard_fi_url_search.qml
+ plugins/fr-ch/qml5/Keyboard_fr-ch.qml
+ plugins/fr-ch/qml5/Keyboard_fr-ch_email.qml
+ plugins/fr-ch/qml5/Keyboard_fr-ch_url.qml
+ plugins/fr-ch/qml5/Keyboard_fr-ch_url_search.qml
+ plugins/fr-ch/qml6/Keyboard_fr-ch.qml
+ plugins/fr-ch/qml6/Keyboard_fr-ch_email.qml
+ plugins/fr-ch/qml6/Keyboard_fr-ch_url.qml
+ plugins/fr-ch/qml6/Keyboard_fr-ch_url_search.qml
+ plugins/fr/qml5/Keyboard_fr.qml
+ plugins/fr/qml5/Keyboard_fr_email.qml
+ plugins/fr/qml5/Keyboard_fr_url.qml
+ plugins/fr/qml5/Keyboard_fr_url_search.qml
+ plugins/fr/qml6/Keyboard_fr.qml
+ plugins/fr/qml6/Keyboard_fr_email.qml
+ plugins/fr/qml6/Keyboard_fr_url.qml
+ plugins/fr/qml6/Keyboard_fr_url_search.qml
+ plugins/gd/qml5/Keyboard_gd.qml
+ plugins/gd/qml5/Keyboard_gd_email.qml
+ plugins/gd/qml5/Keyboard_gd_url.qml
+ plugins/gd/qml5/Keyboard_gd_url_search.qml
+ plugins/gd/qml6/Keyboard_gd.qml
+ plugins/gd/qml6/Keyboard_gd_email.qml
+ plugins/gd/qml6/Keyboard_gd_url.qml
+ plugins/gd/qml6/Keyboard_gd_url_search.qml
+ plugins/he/qml5/Keyboard_he.qml
+ plugins/he/qml5/Keyboard_he_email.qml
+ plugins/he/qml5/Keyboard_he_url.qml
+ plugins/he/qml5/Keyboard_he_url_search.qml
+ plugins/he/qml6/Keyboard_he.qml
+ plugins/he/qml6/Keyboard_he_email.qml
+ plugins/he/qml6/Keyboard_he_url.qml
+ plugins/he/qml6/Keyboard_he_url_search.qml
+ plugins/hr/qml5/Keyboard_hr.qml
+ plugins/hr/qml5/Keyboard_hr_email.qml
+ plugins/hr/qml5/Keyboard_hr_url.qml
+ plugins/hr/qml5/Keyboard_hr_url_search.qml
+ plugins/hr/qml6/Keyboard_hr.qml
+ plugins/hr/qml6/Keyboard_hr_email.qml
+ plugins/hr/qml6/Keyboard_hr_url.qml
+ plugins/hr/qml6/Keyboard_hr_url_search.qml
+ plugins/hu/qml5/Keyboard_hu.qml
+ plugins/hu/qml5/Keyboard_hu_email.qml
+ plugins/hu/qml5/Keyboard_hu_url.qml
+ plugins/hu/qml5/Keyboard_hu_url_search.qml
+ plugins/hu/qml6/Keyboard_hu.qml
+ plugins/hu/qml6/Keyboard_hu_email.qml
+ plugins/hu/qml6/Keyboard_hu_url.qml
+ plugins/hu/qml6/Keyboard_hu_url_search.qml
+ plugins/is/qml5/Keyboard_is.qml
+ plugins/is/qml5/Keyboard_is_email.qml
+ plugins/is/qml5/Keyboard_is_url.qml
+ plugins/is/qml5/Keyboard_is_url_search.qml
+ plugins/is/qml6/Keyboard_is.qml
+ plugins/is/qml6/Keyboard_is_email.qml
+ plugins/is/qml6/Keyboard_is_url.qml
+ plugins/is/qml6/Keyboard_is_url_search.qml
+ plugins/it/qml5/Keyboard_it.qml
+ plugins/it/qml5/Keyboard_it_email.qml
+ plugins/it/qml5/Keyboard_it_url.qml
+ plugins/it/qml5/Keyboard_it_url_search.qml
+ plugins/it/qml6/Keyboard_it.qml
+ plugins/it/qml6/Keyboard_it_email.qml
+ plugins/it/qml6/Keyboard_it_url.qml
+ plugins/it/qml6/Keyboard_it_url_search.qml
+ plugins/ja/qml5/Keyboard_ja.qml
+ plugins/ja/qml5/Keyboard_ja_email.qml
+ plugins/ja/qml5/Keyboard_ja_url.qml
+ plugins/ja/qml5/Keyboard_ja_url_search.qml
+ plugins/ja/qml5/keys/CommitKey.qml
+ plugins/ja/qml5/keys/KanaSwitchKey.qml
+ plugins/ja/qml5/keys/ModifierKey.qml
+ plugins/ja/qml5/keys/UndoKey.qml
+ plugins/ja/qml6/Keyboard_ja.qml
+ plugins/ja/qml6/Keyboard_ja_email.qml
+ plugins/ja/qml6/Keyboard_ja_url.qml
+ plugins/ja/qml6/Keyboard_ja_url_search.qml
+ plugins/ja/qml6/keys/CommitKey.qml
+ plugins/ja/qml6/keys/KanaSwitchKey.qml
+ plugins/ja/qml6/keys/ModifierKey.qml
+ plugins/ja/qml6/keys/UndoKey.qml
+ plugins/ja/src/anthyadapter.cpp
+ plugins/ja/src/anthyadapter.h
+ plugins/ja/src/japaneselanguagefeatures.cpp
+ plugins/ja/src/japaneselanguagefeatures.h
+ plugins/ka/qml5/Keyboard_ka.qml
+ plugins/ka/qml5/Keyboard_ka_email.qml
+ plugins/ka/qml5/Keyboard_ka_url.qml
+ plugins/ka/qml5/Keyboard_ka_url_search.qml
+ plugins/ka/qml6/Keyboard_ka.qml
+ plugins/ka/qml6/Keyboard_ka_email.qml
+ plugins/ka/qml6/Keyboard_ka_url.qml
+ plugins/ka/qml6/Keyboard_ka_url_search.qml
+ plugins/ko/qml5/Keyboard_ko.qml
+ plugins/ko/qml5/Keyboard_ko_email.qml
+ plugins/ko/qml5/Keyboard_ko_url.qml
+ plugins/ko/qml5/Keyboard_ko_url_search.qml
+ plugins/ko/qml5/keys/HBackspaceKey.qml
+ plugins/ko/qml5/keys/HCharKey.qml
+ plugins/ko/qml6/Keyboard_ko.qml
+ plugins/ko/qml6/Keyboard_ko_email.qml
+ plugins/ko/qml6/Keyboard_ko_url.qml
+ plugins/ko/qml6/Keyboard_ko_url_search.qml
+ plugins/ko/qml6/keys/HBackspaceKey.qml
+ plugins/ko/qml6/keys/HCharKey.qml
+ plugins/ko/src/koreanlanguagefeatures.cpp
+ plugins/ko/src/koreanlanguagefeatures.h
+ plugins/lt/qml5/Keyboard_lt.qml
+ plugins/lt/qml5/Keyboard_lt_email.qml
+ plugins/lt/qml5/Keyboard_lt_url.qml
+ plugins/lt/qml5/Keyboard_lt_url_search.qml
+ plugins/lt/qml6/Keyboard_lt.qml
+ plugins/lt/qml6/Keyboard_lt_email.qml
+ plugins/lt/qml6/Keyboard_lt_url.qml
+ plugins/lt/qml6/Keyboard_lt_url_search.qml
+ plugins/lv/qml5/Keyboard_lv.qml
+ plugins/lv/qml5/Keyboard_lv_email.qml
+ plugins/lv/qml5/Keyboard_lv_url.qml
+ plugins/lv/qml5/Keyboard_lv_url_search.qml
+ plugins/lv/qml6/Keyboard_lv.qml
+ plugins/lv/qml6/Keyboard_lv_email.qml
+ plugins/lv/qml6/Keyboard_lv_url.qml
+ plugins/lv/qml6/Keyboard_lv_url_search.qml
+ plugins/nb/qml5/Keyboard_nb.qml
+ plugins/nb/qml5/Keyboard_nb_email.qml
+ plugins/nb/qml5/Keyboard_nb_url.qml
+ plugins/nb/qml5/Keyboard_nb_url_search.qml
+ plugins/nb/qml6/Keyboard_nb.qml
+ plugins/nb/qml6/Keyboard_nb_email.qml
+ plugins/nb/qml6/Keyboard_nb_url.qml
+ plugins/nb/qml6/Keyboard_nb_url_search.qml
+ plugins/nl/qml5/Keyboard_nl.qml
+ plugins/nl/qml5/Keyboard_nl_email.qml
+ plugins/nl/qml5/Keyboard_nl_url.qml
+ plugins/nl/qml5/Keyboard_nl_url_search.qml
+ plugins/nl/qml6/Keyboard_nl.qml
+ plugins/nl/qml6/Keyboard_nl_email.qml
+ plugins/nl/qml6/Keyboard_nl_url.qml
+ plugins/nl/qml6/Keyboard_nl_url_search.qml
+ plugins/pinyin/qml5/Keyboard_zh-hans.qml
+ plugins/pinyin/qml5/Keyboard_zh-hans_email.qml
+ plugins/pinyin/qml5/Keyboard_zh-hans_url.qml
+ plugins/pinyin/qml5/Keyboard_zh-hans_url_search.qml
+ plugins/pinyin/qml6/Keyboard_zh-hans.qml
+ plugins/pinyin/qml6/Keyboard_zh-hans_email.qml
+ plugins/pinyin/qml6/Keyboard_zh-hans_url.qml
+ plugins/pinyin/qml6/Keyboard_zh-hans_url_search.qml
+ plugins/pinyin/src/chineselanguagefeatures.cpp
+ plugins/pinyin/src/chineselanguagefeatures.h
+ plugins/pinyin/src/pinyinadapter.cpp
+ plugins/pinyin/src/pinyinadapter.h
+ plugins/pl/qml5/Keyboard_pl.qml
+ plugins/pl/qml5/Keyboard_pl_email.qml
+ plugins/pl/qml5/Keyboard_pl_url.qml
+ plugins/pl/qml5/Keyboard_pl_url_search.qml
+ plugins/pl/qml6/Keyboard_pl.qml
+ plugins/pl/qml6/Keyboard_pl_email.qml
+ plugins/pl/qml6/Keyboard_pl_url.qml
+ plugins/pl/qml6/Keyboard_pl_url_search.qml
+ plugins/pt/qml5/Keyboard_pt.qml
+ plugins/pt/qml5/Keyboard_pt_email.qml
+ plugins/pt/qml5/Keyboard_pt_url.qml
+ plugins/pt/qml5/Keyboard_pt_url_search.qml
+ plugins/pt/qml6/Keyboard_pt.qml
+ plugins/pt/qml6/Keyboard_pt_email.qml
+ plugins/pt/qml6/Keyboard_pt_url.qml
+ plugins/pt/qml6/Keyboard_pt_url_search.qml
+ plugins/ro/qml5/Keyboard_ro.qml
+ plugins/ro/qml5/Keyboard_ro_email.qml
+ plugins/ro/qml5/Keyboard_ro_url.qml
+ plugins/ro/qml5/Keyboard_ro_url_search.qml
+ plugins/ro/qml6/Keyboard_ro.qml
+ plugins/ro/qml6/Keyboard_ro_email.qml
+ plugins/ro/qml6/Keyboard_ro_url.qml
+ plugins/ro/qml6/Keyboard_ro_url_search.qml
+ plugins/ru/qml5/Keyboard_ru.qml
+ plugins/ru/qml5/Keyboard_ru_email.qml
+ plugins/ru/qml5/Keyboard_ru_url.qml
+ plugins/ru/qml5/Keyboard_ru_url_search.qml
+ plugins/ru/qml6/Keyboard_ru.qml
+ plugins/ru/qml6/Keyboard_ru_email.qml
+ plugins/ru/qml6/Keyboard_ru_url.qml
+ plugins/ru/qml6/Keyboard_ru_url_search.qml
+ plugins/sl/qml5/Keyboard_sl.qml
+ plugins/sl/qml5/Keyboard_sl_email.qml
+ plugins/sl/qml5/Keyboard_sl_url.qml
+ plugins/sl/qml5/Keyboard_sl_url_search.qml
+ plugins/sl/qml6/Keyboard_sl.qml
+ plugins/sl/qml6/Keyboard_sl_email.qml
+ plugins/sl/qml6/Keyboard_sl_url.qml
+ plugins/sl/qml6/Keyboard_sl_url_search.qml
+ plugins/sr/qml5/Keyboard_sr.qml
+ plugins/sr/qml5/Keyboard_sr_email.qml
+ plugins/sr/qml5/Keyboard_sr_url.qml
+ plugins/sr/qml5/Keyboard_sr_url_search.qml
+ plugins/sr/qml6/Keyboard_sr.qml
+ plugins/sr/qml6/Keyboard_sr_email.qml
+ plugins/sr/qml6/Keyboard_sr_url.qml
+ plugins/sr/qml6/Keyboard_sr_url_search.qml
+ plugins/sv/qml5/Keyboard_sv.qml
+ plugins/sv/qml5/Keyboard_sv_email.qml
+ plugins/sv/qml5/Keyboard_sv_url.qml
+ plugins/sv/qml5/Keyboard_sv_url_search.qml
+ plugins/sv/qml6/Keyboard_sv.qml
+ plugins/sv/qml6/Keyboard_sv_email.qml
+ plugins/sv/qml6/Keyboard_sv_url.qml
+ plugins/sv/qml6/Keyboard_sv_url_search.qml
+ plugins/th/qml5/Keyboard_th.qml
+ plugins/th/qml5/Keyboard_th_email.qml
+ plugins/th/qml5/Keyboard_th_url.qml
+ plugins/th/qml5/Keyboard_th_url_search.qml
+ plugins/th/qml6/Keyboard_th.qml
+ plugins/th/qml6/Keyboard_th_email.qml
+ plugins/th/qml6/Keyboard_th_url.qml
+ plugins/th/qml6/Keyboard_th_url_search.qml
+ plugins/th/src/thailanguagefeatures.cpp
+ plugins/th/src/thailanguagefeatures.h
+ plugins/tr/qml5/Keyboard_tr.qml
+ plugins/tr/qml5/Keyboard_tr_email.qml
+ plugins/tr/qml5/Keyboard_tr_url.qml
+ plugins/tr/qml5/Keyboard_tr_url_search.qml
+ plugins/tr/qml6/Keyboard_tr.qml
+ plugins/tr/qml6/Keyboard_tr_email.qml
+ plugins/tr/qml6/Keyboard_tr_url.qml
+ plugins/tr/qml6/Keyboard_tr_url_search.qml
+ plugins/uk/qml5/Keyboard_uk.qml
+ plugins/uk/qml5/Keyboard_uk_email.qml
+ plugins/uk/qml5/Keyboard_uk_url.qml
+ plugins/uk/qml5/Keyboard_uk_url_search.qml
+ plugins/uk/qml6/Keyboard_uk.qml
+ plugins/uk/qml6/Keyboard_uk_email.qml
+ plugins/uk/qml6/Keyboard_uk_url.qml
+ plugins/uk/qml6/Keyboard_uk_url_search.qml
+ qml5/KeyboardContainer.qml
+ qml5/WordRibbon.qml
+ qml5/keys/ActionKey.qml
+ qml5/keys/BackspaceKey.qml
+ qml5/keys/CharKey.qml
+ qml5/keys/CursorKey.qml
+ qml5/keys/DomainKey.qml
+ qml5/keys/ExtendedKeysSelector.qml
+ qml5/keys/FlickCharKey.qml
+ qml5/keys/KeyPad.qml
+ qml5/keys/KeyPopover.qml
+ qml5/keys/LanguageKey.qml
+ qml5/keys/LanguageMenu.qml
+ qml5/keys/OneTwoKey.qml
+ qml5/keys/ReturnKey.qml
+ qml5/keys/ShiftKey.qml
+ qml5/keys/SmallSpaceKey.qml
+ qml5/keys/SpaceKey.qml
+ qml5/keys/Spacer.qml
+ qml5/keys/SymbolShiftKey.qml
+ qml5/keys/UrlKey.qml
+ qml5/languages/Keyboard_numbers.qml
+ qml5/languages/Keyboard_symbols.qml
+ qml5/languages/Keyboard_telephone.qml
+ qml6/KeyboardContainer.qml
+ qml6/WordRibbon.qml
+ qml6/keys/ActionKey.qml
+ qml6/keys/BackspaceKey.qml
+ qml6/keys/CharKey.qml
+ qml6/keys/CursorKey.qml
+ qml6/keys/DomainKey.qml
+ qml6/keys/ExtendedKeysSelector.qml
+ qml6/keys/FlickCharKey.qml
+ qml6/keys/KeyPad.qml
+ qml6/keys/KeyPopover.qml
+ qml6/keys/LanguageKey.qml
+ qml6/keys/LanguageMenu.qml
+ qml6/keys/OneTwoKey.qml
+ qml6/keys/ReturnKey.qml
+ qml6/keys/ShiftKey.qml
+ qml6/keys/SmallSpaceKey.qml
+ qml6/keys/SpaceKey.qml
+ qml6/keys/Spacer.qml
+ qml6/keys/SymbolShiftKey.qml
+ qml6/keys/UrlKey.qml
+ qml6/languages/Keyboard_numbers.qml
+ qml6/languages/Keyboard_symbols.qml
+ qml6/languages/Keyboard_telephone.qml
+ src/plugin/greeterstatus.cpp
+ src/plugin/greeterstatus.h
+ src/plugin/inputmethod_p.h
+ tests/testlayout/qml/Keyboard_testlayout.qml
+ tests/unittests/common/mockscreen.cpp
+ tests/unittests/common/mockscreen.h
+ tests/unittests/ut_keyboardsettings/qgsettings.h
+Copyright: 2013, Canonical Ltd.
+  2013-2016, Canonical Ltd.
+  2014, Canonical Ltd.
+  2015, Canonical Ltd.
+  2016, Canonical Ltd.
 License: LGPL-3
 
-Files: *
-Copyright: 2013 Canonical Ltd
+Files: benchmark/main.cpp
+ plugins/westernsupport/spellchecker.h
+ src/lib/logic/keyboardloader.cpp
+ src/lib/logic/keyboardloader.h
+ src/lib/logic/layout.cpp
+ src/lib/logic/layout.h
+ src/lib/logic/layouthelper.cpp
+ src/lib/logic/layouthelper.h
+ src/lib/logic/layoutupdater.h
+ src/lib/logic/wordengine.cpp
+ src/lib/logic/wordengine.h
+ src/lib/models/area.cpp
+ src/lib/models/area.h
+ src/lib/models/key.cpp
+ src/lib/models/key.h
+ src/lib/models/keyarea.cpp
+ src/lib/models/keyarea.h
+ src/lib/models/keyboard.h
+ src/lib/models/keydescription.h
+ src/lib/models/text.cpp
+ src/lib/models/text.h
+ src/lib/models/wordcandidate.cpp
+ src/lib/models/wordcandidate.h
+ src/lib/models/wordribbon.cpp
+ src/lib/models/wordribbon.h
+ src/plugin/editor.cpp
+ src/plugin/editor.h
+ src/plugin/inputmethod.cpp
+ src/plugin/inputmethod.h
+ src/plugin/plugin.cpp
+ src/plugin/plugin.h
+ src/view/abstracttexteditor.cpp
+ src/view/abstracttexteditor.h
+ src/view/setup.cpp
+ src/view/setup.h
+ tests/unittests/common/inputmethodhostprobe.cpp
+ tests/unittests/common/inputmethodhostprobe.h
+ tests/unittests/common/utils-gui.cpp
+ tests/unittests/common/utils.cpp
+ tests/unittests/common/utils.h
+ tests/unittests/ut_preedit-string/ut_preedit-string.cpp
+ tests/unittests/ut_repeat-backspace/ut_repeat-backspace.cpp
+Copyright: 2011, Nokia Corporation and/or its subsidiary(-ies).
+License: BSD-3-clause
+
+Files: po/*.po
+ po/lomiri-keyboard.pot
+Copyright: 2013-2016, Canonical Ltd.
+  2014, Rosetta Contributors and Canonical Ltd.
+  2015, Rosetta Contributors and Canonical Ltd.
+  2016, Rosetta Contributors and Canonical Ltd.
 License: LGPL-3
 
-Files: benchmark/*
-       src/lib/logic/hitlogic.*
-       src/lib/logic/keyareaconverter.*
-       src/lib/logic/keyboardloader.*
-       src/lib/logic/layout.*
-       src/lib/logic/layouthelper.*
-       src/lib/logic/spellchecker.*
-       src/lib/logic/state-machines/*
-       src/lib/logic/wordengine.*
-       src/lib/models/*
-       src/lib/parser/*
-       src/plugin/*
-       src/view/*
-       src/viewer/*
-       tests/unittests/common/inputmethodhostprobe.*
-       tests/unittests/common/utils.*
-       tests/unittests/common/utils-gui.cpp
-       tests/unittests/ut_language-layout-switching/*
-       tests/unittests/ut_preedit-string/*
-       tests/unittests/ut_repeat-backspace/*
-Copyright: 2011 Nokia Corporation
+Files: plugins/bn-avro/qml5/keys/key_constants.js
+ plugins/bn-avro/qml5/keys/languages.js
+ plugins/bn-avro/qml6/keys/key_constants.js
+ plugins/bn-avro/qml6/keys/languages.js
+ plugins/bn/qml5/keys/key_constants.js
+ plugins/bn/qml5/keys/languages.js
+ plugins/bn/qml6/keys/key_constants.js
+ plugins/bn/qml6/keys/languages.js
+ plugins/fa/qml5/keys/key_constants.js
+ plugins/fa/qml6/keys/key_constants.js
+ plugins/ja/qml5/keys/modifier.js
+ plugins/ja/qml6/keys/modifier.js
+ plugins/ko/qml5/keys/key_constants.js
+ plugins/ko/qml5/keys/languages.js
+ plugins/ko/qml6/keys/key_constants.js
+ plugins/ko/qml6/keys/languages.js
+ qml5/constants.js
+ qml5/keys/FlickArea.qml
+ qml5/keys/FlickPop.qml
+ qml5/keys/FlickPopKey.qml
+ qml5/keys/Magnifier.qml
+ qml5/keys/PressArea.qml
+ qml5/keys/key_constants.js
+ qml5/keys/languages.js
+ qml6/constants.js
+ qml6/keys/FlickArea.qml
+ qml6/keys/FlickPop.qml
+ qml6/keys/FlickPopKey.qml
+ qml6/keys/Magnifier.qml
+ qml6/keys/PressArea.qml
+ qml6/keys/key_constants.js
+ qml6/keys/languages.js
+Copyright: 2012, Canonical Ltd.
+  2013, Canonical Ltd.
+  2015, Canonical Ltd.
+  2016, Canonical Ltd.
+License: GPL-3
+
+Files: plugins/bn-avro/qml5/Keyboard_bn-avro.qml
+ plugins/bn-avro/qml5/Keyboard_bn-avro_email.qml
+ plugins/bn-avro/qml5/Keyboard_bn-avro_url.qml
+ plugins/bn-avro/qml5/Keyboard_bn-avro_url_search.qml
+ plugins/bn-avro/qml5/Keyboard_symbols_bn.qml
+ plugins/bn-avro/qml6/Keyboard_bn-avro.qml
+ plugins/bn-avro/qml6/Keyboard_bn-avro_email.qml
+ plugins/bn-avro/qml6/Keyboard_bn-avro_url.qml
+ plugins/bn-avro/qml6/Keyboard_bn-avro_url_search.qml
+ plugins/bn-avro/qml6/Keyboard_symbols_bn.qml
+ plugins/bn-probhat/qml5/Keyboard_bn-probhat.qml
+ plugins/bn-probhat/qml5/Keyboard_bn-probhat_email.qml
+ plugins/bn-probhat/qml5/Keyboard_bn-probhat_url.qml
+ plugins/bn-probhat/qml5/Keyboard_bn-probhat_url_search.qml
+ plugins/bn-probhat/qml5/Keyboard_symbols_bn.qml
+ plugins/bn-probhat/qml6/Keyboard_bn-probhat.qml
+ plugins/bn-probhat/qml6/Keyboard_bn-probhat_email.qml
+ plugins/bn-probhat/qml6/Keyboard_bn-probhat_url.qml
+ plugins/bn-probhat/qml6/Keyboard_bn-probhat_url_search.qml
+ plugins/bn-probhat/qml6/Keyboard_symbols_bn.qml
+ plugins/bn/qml5/Keyboard_bn.qml
+ plugins/bn/qml5/Keyboard_bn_email.qml
+ plugins/bn/qml5/Keyboard_bn_url.qml
+ plugins/bn/qml5/Keyboard_bn_url_search.qml
+ plugins/bn/qml5/Keyboard_symbols_bn.qml
+ plugins/bn/qml5/keys/SymbolShiftKey.qml
+ plugins/bn/qml6/Keyboard_bn.qml
+ plugins/bn/qml6/Keyboard_bn_email.qml
+ plugins/bn/qml6/Keyboard_bn_url.qml
+ plugins/bn/qml6/Keyboard_bn_url_search.qml
+ plugins/bn/qml6/Keyboard_symbols_bn.qml
+ plugins/bn/qml6/keys/SymbolShiftKey.qml
+Copyright: 2013, Canonical Ltd.
+  2021, Abdullah AL Shohag
+License: LGPL-3
+
+Files: plugins/westernsupport/westernlanguagefeatures.cpp
+ plugins/westernsupport/westernlanguagefeatures.h
+ qml5/Keyboard.qml
+ qml6/Keyboard.qml
+ src/lib/logic/abstractlanguagefeatures.h
+ src/lib/logic/abstractwordengine.cpp
+ src/lib/logic/abstractwordengine.h
+ src/lib/logic/eventhandler.cpp
+ src/lib/logic/eventhandler.h
+ src/lib/models/layout.cpp
+ src/lib/models/layout.h
+ src/plugin/updatenotifier.cpp
+ src/plugin/updatenotifier.h
+ tests/unittests/ut_editor/wordengineprobe.cpp
+ tests/unittests/ut_editor/wordengineprobe.h
+ tests/unittests/ut_editor/ut_editor.cpp
+ tests/unittests/ut_preedit-string/wordengineprobe.cpp
+ tests/unittests/ut_preedit-string/wordengineprobe.h
+ tests/unittests/ut_repeat-backspace/wordengineprobe.cpp
+ tests/unittests/ut_repeat-backspace/wordengineprobe.h
+ tests/unittests/ut_word-candidates/ut_word-candidates.cpp
+ tests/unittests/ut_word-candidates/wordengineprobe.cpp
+ tests/unittests/ut_word-candidates/wordengineprobe.h
+ tools/templates/header-qobject.tmpl
+ tools/templates/header.tmpl
+ tools/templates/implementation-qobject.tmpl
+ tools/templates/implementation.tmpl
+ tools/templates/test-main.tmpl
+ tools/update-langfile.pl
+Copyright: 2012, Openismus GmbH
 License: BSD-3-clause
 
-Files: qml/Keyboard.qml
-       qml/maliit-keyboard.qml
-       qml/maliit-keyboard-extended.qml
-       qml/maliit-magnifier.qml
-       src/lib/logic/abstractlanguagefeatures.*
-       src/lib/logic/abstractwordengine.*
-       src/lib/logic/eventhandler.*
-       src/lib/logic/languagefeatures.*
-       src/lib/models/layout.*
-       src/lib/parser/alltagtypes.*
-       src/lib/parser/tagbindingcontainer.*
-       src/lib/parser/tagextended.*
-       src/lib/parser/tagmodifiers.*
-       src/lib/parser/tagrowcontainer.*
-       src/plugin/maliitcontext.*
-       src/plugin/updatenotifier.*
-       tests/unittests/common/wordengineprobe.*
-       tests/unittests/ut_editor/*
-       tests/unittests/ut_language-layout-loading/*
-       tests/unittests/ut_word-candidates/*
-       tools/*
-Copyright: 2012 Openismus GmbH
+Files: plugins/westernsupport/spellpredictworker.cpp
+ plugins/westernsupport/spellpredictworker.h
+ src/lib/logic/abstractlanguageplugin.cpp
+ src/lib/logic/abstractlanguageplugin.h
+ src/plugin/keyboardgeometry.cpp
+ src/plugin/keyboardgeometry.h
+ src/plugin/keyboardsettings.cpp
+ src/plugin/keyboardsettings.h
+ tests/unittests/ut_keyboardgeometry/ut_keyboardgeometry.cpp
+ tests/unittests/ut_keyboardsettings/fake_qgsettings.cpp
+ tests/unittests/ut_keyboardsettings/ut_keyboardsettings.cpp
+ tests/unittests/ut_languagefeatures/ut_languagefeatures.cpp
+ tests/unittests/ut_text/ut_text.cpp
+Copyright: 2013, Canonical Ltd.
+  2014, Canonical Ltd.
 License: BSD-3-clause
 
-Files: src/lib/models/styleattributes.*
-       src/view/abstractfeedback.*
-       src/view/nullfeedback.*
-       src/view/soundfeedback.*
-Copyright: 2012 One Laptop per Child Association
+Files: tests/autopilot/lomiri_keyboard/__init__.py
+ tests/autopilot/lomiri_keyboard/emulators/__init__.py
+ tests/autopilot/lomiri_keyboard/emulators/key.py
+ tests/autopilot/lomiri_keyboard/emulators/keyboard.py
+ tests/autopilot/lomiri_keyboard/emulators/keypad.py
+ tests/autopilot/lomiri_keyboard/tests/__init__.py
+ tests/autopilot/lomiri_keyboard/tests/test_keyboard.py
+ tests/autopilot/setup.py
+Copyright: 2013, 2015, Canonical
+  2013, Canonical
+License: GPL-3+
+
+Files: plugins/be/qml5/Keyboard_be.qml
+ plugins/be/qml5/Keyboard_be_email.qml
+ plugins/be/qml5/Keyboard_be_url.qml
+ plugins/be/qml5/Keyboard_be_url_search.qml
+ plugins/be/qml6/Keyboard_be.qml
+ plugins/be/qml6/Keyboard_be_email.qml
+ plugins/be/qml6/Keyboard_be_url.qml
+ plugins/be/qml6/Keyboard_be_url_search.qml
+Copyright: 2013, Canonical Ltd.
+  2021, Antikruk
+License: LGPL-3
+
+Files: plugins/mk/qml5/Keyboard_mk.qml
+ plugins/mk/qml5/Keyboard_mk_email.qml
+ plugins/mk/qml5/Keyboard_mk_url.qml
+ plugins/mk/qml5/Keyboard_mk_url_search.qml
+ plugins/mk/qml6/Keyboard_mk.qml
+ plugins/mk/qml6/Keyboard_mk_email.qml
+ plugins/mk/qml6/Keyboard_mk_url.qml
+ plugins/mk/qml6/Keyboard_mk_url_search.qml
+Copyright: 2013, Canonical Ltd.
+  2021, Boris Mihailov
+License: LGPL-3
+
+Files: plugins/bn-avro/src/libengine/Database.cpp
+ plugins/bn-avro/src/libengine/Database.h
+ plugins/bn-avro/src/libengine/PhoneticSuggestion.cpp
+ plugins/bn-avro/src/libengine/PhoneticSuggestion.h
+ plugins/bn-avro/src/libengine/phoneticparser.cpp
+ plugins/bn-avro/src/libengine/phoneticparser.h
+ plugins/bn-avro/src/libengine/regexparser.cpp
+ plugins/bn-avro/src/libengine/regexparser.h
+Copyright: 2015-2016, Muhammad Mominul Huque <mominul2082@gmail.com>
+  2015-2018, Muhammad Mominul Huque <mominul2082@gmail.com>
+  2017, Muhammad Mominul Huque <mominul2082@gmail.com>
+  2017-2018, Muhammad Mominul Huque <mominul2082@gmail.com>
+License: MPL-2.0
+
+Files: plugins/bn-avro/src/AvroPhonetic
+ plugins/bn-avro/src/avrolanguagefeatures.cpp
+ plugins/bn-avro/src/avrolanguagefeatures.h
+ plugins/bn-avro/src/avrophonetic.cpp
+ plugins/bn-avro/src/avrophonetic.h
+ plugins/bn-avro/src/avroplugin.cpp
+ plugins/bn-avro/src/avroplugin.h
+Copyright: 2021, Abdullah AL Shohag
+  2023, Abdullah AL Shohag
+License: LGPL-3
+
+Files: plugins/bn-avro/src/libengine/AutoCorrect.cpp
+ plugins/bn-avro/src/libengine/AutoCorrect.h
+ plugins/bn-avro/src/libengine/BengaliChars.h
+ plugins/bn-avro/src/libengine/FileSystem.cpp
+ plugins/bn-avro/src/libengine/FileSystem.h
+ plugins/bn-avro/src/libengine/Log.h
+Copyright: 2015, Muhammad Mominul Huque <mominul2082@gmail.com>
+  2015-2016, Muhammad Mominul Huque <mominul2082@gmail.com>
+  2015-2018, Muhammad Mominul Huque <mominul2082@gmail.com>
+  2016, Muhammad Mominul Huque <mominul2082@gmail.com>
+License: GPL-3+
+
+Files: src/lib/logic/style.cpp
+ src/lib/logic/style.h
+Copyright: 2011, Nokia Corporation and/or its subsidiary(-ies).
+  2012, One Laptop per Child Association
 License: BSD-3-clause
 
-Files: qml/Popper.qml
-Copyright: Jakub Pavelek <jpavelek@live.com>
+Files: plugins/westernsupport/spellchecker.cpp
+ src/lib/logic/layoutupdater.cpp
+Copyright: 2011, Nokia Corporation and/or its subsidiary(-ies).
+  2012, Openismus GmbH
 License: BSD-3-clause
 
-Files: src/lib/logic/style.*
-Copyright: 2011 Nokia Corporation
-           2012 One Laptop per Child Association
+Files: src/lib/models/styleattributes.cpp
+ src/lib/models/styleattributes.h
+Copyright: 2012, One Laptop per Child Association
 License: BSD-3-clause
 
-Files: src/lib/logic/layoutupdater.*
-       src/lib/logic/spellchecker.*
-       src/view/renderer.*
-Copyright: 2011 Nokia Corporation
-           2012 Openismus GmbH
-License: BSD-3-clause
+Files: plugins/ko/qml5/keys/parser.js
+ plugins/ko/qml6/keys/parser.js
+Copyright: 2014, Henry Carlson
+License: LGPL-2.1+
 
-Files: data/styles/*/sounds/typewriter.wav
-Copyright: 2005 ddohler (http://www.freesound.org/people/ddohler/)
-License: CC-BY-3.0
+Files: plugins/th/qml5/keys/ThCharKey.qml
+ plugins/th/qml6/keys/ThCharKey.qml
+Copyright: 2013, Canonical Ltd.
+  2020, UBports Foundation
+License: LGPL-3
 
 Files: plugins/bn/src/free_ebooks/*.txt
 Copyright: Wikisource Contributors (https://bn.wikisource.org/)
 License: CC-BY-SA-4.0
 
-Files: plugins/bn-avro/src/libengine/AutoCorrect.*
-       plugins/bn-avro/src/libengine/FileSystem.*
-       plugins/bn-avro/src/libengine/BengaliChars.h
-       plugins/bn-avro/src/libengine/qlevenshtein.hpp
-       plugins/bn-avro/src/libengine/Log.h
-       plugins/bn-avro/src/data/*.json
-Copyright: 2015-2018 Muhammad Mominul Huque <mominul2082@gmail.com>
-License: GPL-3.0+
+Files: data/styles/*/sounds/typewriter.wav
+Copyright: 2005, ddohler (http://www.freesound.org/people/ddohler/)
+License: CC-BY-3.0
 
-Files: plugins/bn-avro/src/libengine/Database.*
-       plugins/bn-avro/src/libengine/regexparser.*
-       plugins/bn-avro/src/libengine/phoneticparser.*
-       plugins/bn-avro/src/libengine/PhoneticSuggestion.*
-Copyright: 2015-2018 Muhammad Mominul Huque <mominul2082@gmail.com>
-License: MPL-2.0 or GPL-3.0
+Files: src/plugin/emojidata.tpl
+Copyright: 2026 UBports Foundation.
+License: Unicode-DFS-2016
+ UNICODE, INC. LICENSE AGREEMENT - DATA FILES AND SOFTWARE
+ See Terms of Use for definitions of Unicode Inc.'s Data Files and Software.
+ .
+ Unicode Data Files include all data files under the directories http://www.unicode.org/Public/, http://www.unicode.org/reports/, http://www.unicode.org/cldr/data/, http://source.icu-project.org/repos/icu/, http://www.unicode.org/ivd/data/, and http://www.unicode.org/utility/trac/browser/.
+ .
+ Unicode Data Files do not include PDF online code charts under the directory http://www.unicode.org/Public/.
+ .
+ Software includes any source code published in the Unicode Standard or under the directories http://www.unicode.org/Public/, http://www.unicode.org/reports/, http://www.unicode.org/cldr/data/, http://source.icu-project.org/repos/icu/, and http://www.unicode.org/utility/trac/browser/.
+ .
+ NOTICE TO USER: Carefully read the following legal agreement. BY DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING UNICODE INC.'S DATA FILES ("DATA FILES"), AND/OR SOFTWARE ("SOFTWARE"), YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+ .
+ COPYRIGHT AND PERMISSION NOTICE
+ .
+ Permission is hereby granted, free of charge, to any person obtaining a copy of the Unicode data files and any associated documentation (the "Data Files") or Unicode software and any associated documentation (the "Software") to deal in the Data Files or Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, and/or sell copies of the Data Files or Software, and to permit persons to whom the Data Files or Software are furnished to do so, provided that either
+ .
+     (a) this copyright and permission notice appear with all copies of the Data Files or Software, or
+     (b) this copyright and permission notice appear in associated Documentation.
+ .
+ THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD PARTY RIGHTS. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES, OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA FILES OR SOFTWARE.
+ .
+ Except as contained in this notice, the name of a copyright holder shall not be used in advertising or otherwise to promote the sale, use or other dealings in these Data Files or Software without prior written authorization of the copyright holder.
 
-Files: plugins/ka/src/*.txt
-Copyright: Wikipedia Contributors (https://ka.wikipedia.org/)
-License: CC-BY-SA-4.0
 
+Files: tools/gen-emoji.scm
+Copyright: 2026 UBports Foundation.
+License:  Unicode-3.0
+ UNICODE LICENSE V3
+ .
+ COPYRIGHT AND PERMISSION NOTICE
+ .
+ NOTICE TO USER: Carefully read the following legal agreement. BY DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+ .
+ Permission is hereby granted, free of charge, to any person obtaining a copy of data files and any associated documentation (the "Data Files") or software and any associated documentation (the "Software") to deal in the Data Files or Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, and/or sell copies of the Data Files or Software, and to permit persons to whom the Data Files or Software are furnished to do so, provided that either (a) this copyright and permission notice appear with all copies of the Data Files or Software, or (b) this copyright and permission notice appear in associated Documentation.
+ .
+ THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD PARTY RIGHTS.
+ .
+ IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES, OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA FILES OR SOFTWARE.
+ .
+ Except as contained in this notice, the name of a copyright holder shall not be used in advertising or otherwise to promote the sale, use or other dealings in these Data Files or Software without prior written authorization of the copyright holder.
+
+Files: debian/*
+Copyright: 2013-2016, Canonical Ltd
+  2024, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
 License: LGPL-3
- This library is free software; you can redistribute it and/or
- modify it under the terms of the GNU Lesser General Public
- License Version 3.0 as published by the Free Software Foundation.
- .
- This library is distributed in the hope that it will be useful,
- but WITHOUT ANY WARRANTY; without even the implied warranty of
- MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
- Lesser General Public License for more details.
- .
- On Debian/Ubuntu systems, the full text of the LGPL v3 can be found in
- `/usr/share/common-licenses/LGPL-3'
 
 License: BSD-3-clause
  Redistribution and use in source and binary forms, with or without
- modification, are permitted provided that the following conditions
- are met:
+ modification, are permitted provided that the following conditions are
+ met:
  .
- Redistributions of source code must retain the above copyright notice,
- this list of conditions and the following disclaimer.
+ 1. Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
  .
- Redistributions in binary form must reproduce the above copyright notice,
- this list of conditions and the following disclaimer in the documentation
- and/or other materials provided with the distribution.
+ 2. Redistributions in binary form must reproduce the above copyright
+ notice, this list of conditions and the following disclaimer in the
+ documentation and/or other materials provided with the distribution.
  .
- Neither the name of the copyright holders and contributors may
- be used to endorse or promote products derived from this software without
- specific prior written permission.
+ 3. Neither the name of the copyright holder nor the names of its
+ contributors may be used to endorse or promote products derived from
+ this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS
+ IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+ TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+ PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+ TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 License: CC-BY-3.0
- Creative Commons Attribution 3.0 Unported License
+ Creative Commons Legal Code
+ .
+ Attribution 3.0 Unported
+ .
+     CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
+     LEGAL SERVICES. DISTRIBUTION OF THIS LICENSE DOES NOT CREATE AN
+     ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
+     INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
+     REGARDING THE INFORMATION PROVIDED, AND DISCLAIMS LIABILITY FOR
+     DAMAGES RESULTING FROM ITS USE.
+ .
+ License
  .
  THE WORK (AS DEFINED BELOW) IS PROVIDED UNDER THE TERMS OF THIS CREATIVE
  COMMONS PUBLIC LICENSE ("CCPL" OR "LICENSE"). THE WORK IS PROTECTED BY
@@ -146,10 +1590,359 @@ License: CC-BY-3.0
  CONTAINED HERE IN CONSIDERATION OF YOUR ACCEPTANCE OF SUCH TERMS AND
  CONDITIONS.
  .
- You should have received a copy of the license along with this
- work.  If not, see <http://creativecommons.org/licenses/by/3.0/>.
+ 1. Definitions
+ .
+  a. "Adaptation" means a work based upon the Work, or upon the Work and
+     other pre-existing works, such as a translation, adaptation,
+     derivative work, arrangement of music or other alterations of a
+     literary or artistic work, or phonogram or performance and includes
+     cinematographic adaptations or any other form in which the Work may be
+     recast, transformed, or adapted including in any form recognizably
+     derived from the original, except that a work that constitutes a
+     Collection will not be considered an Adaptation for the purpose of
+     this License. For the avoidance of doubt, where the Work is a musical
+     work, performance or phonogram, the synchronization of the Work in
+     timed-relation with a moving image ("synching") will be considered an
+     Adaptation for the purpose of this License.
+  b. "Collection" means a collection of literary or artistic works, such as
+     encyclopedias and anthologies, or performances, phonograms or
+     broadcasts, or other works or subject matter other than works listed
+     in Section 1(f) below, which, by reason of the selection and
+     arrangement of their contents, constitute intellectual creations, in
+     which the Work is included in its entirety in unmodified form along
+     with one or more other contributions, each constituting separate and
+     independent works in themselves, which together are assembled into a
+     collective whole. A work that constitutes a Collection will not be
+     considered an Adaptation (as defined above) for the purposes of this
+     License.
+  c. "Distribute" means to make available to the public the original and
+     copies of the Work or Adaptation, as appropriate, through sale or
+     other transfer of ownership.
+  d. "Licensor" means the individual, individuals, entity or entities that
+     offer(s) the Work under the terms of this License.
+  e. "Original Author" means, in the case of a literary or artistic work,
+     the individual, individuals, entity or entities who created the Work
+     or if no individual or entity can be identified, the publisher; and in
+     addition (i) in the case of a performance the actors, singers,
+     musicians, dancers, and other persons who act, sing, deliver, declaim,
+     play in, interpret or otherwise perform literary or artistic works or
+     expressions of folklore; (ii) in the case of a phonogram the producer
+     being the person or legal entity who first fixes the sounds of a
+     performance or other sounds; and, (iii) in the case of broadcasts, the
+     organization that transmits the broadcast.
+  f. "Work" means the literary and/or artistic work offered under the terms
+     of this License including without limitation any production in the
+     literary, scientific and artistic domain, whatever may be the mode or
+     form of its expression including digital form, such as a book,
+     pamphlet and other writing; a lecture, address, sermon or other work
+     of the same nature; a dramatic or dramatico-musical work; a
+     choreographic work or entertainment in dumb show; a musical
+     composition with or without words; a cinematographic work to which are
+     assimilated works expressed by a process analogous to cinematography;
+     a work of drawing, painting, architecture, sculpture, engraving or
+     lithography; a photographic work to which are assimilated works
+     expressed by a process analogous to photography; a work of applied
+     art; an illustration, map, plan, sketch or three-dimensional work
+     relative to geography, topography, architecture or science; a
+     performance; a broadcast; a phonogram; a compilation of data to the
+     extent it is protected as a copyrightable work; or a work performed by
+     a variety or circus performer to the extent it is not otherwise
+     considered a literary or artistic work.
+  g. "You" means an individual or entity exercising rights under this
+     License who has not previously violated the terms of this License with
+     respect to the Work, or who has received express permission from the
+     Licensor to exercise rights under this License despite a previous
+     violation.
+  h. "Publicly Perform" means to perform public recitations of the Work and
+     to communicate to the public those public recitations, by any means or
+     process, including by wire or wireless means or public digital
+     performances; to make available to the public Works in such a way that
+     members of the public may access these Works from a place and at a
+     place individually chosen by them; to perform the Work to the public
+     by any means or process and the communication to the public of the
+     performances of the Work, including by public digital performance; to
+     broadcast and rebroadcast the Work by any means including signs,
+     sounds or images.
+  i. "Reproduce" means to make copies of the Work by any means including
+     without limitation by sound or visual recordings and the right of
+     fixation and reproducing fixations of the Work, including storage of a
+     protected performance or phonogram in digital form or other electronic
+     medium.
+ .
+ 2. Fair Dealing Rights. Nothing in this License is intended to reduce,
+ limit, or restrict any uses free from copyright or rights arising from
+ limitations or exceptions that are provided for in connection with the
+ copyright protection under copyright law or other applicable laws.
+ .
+ 3. License Grant. Subject to the terms and conditions of this License,
+ Licensor hereby grants You a worldwide, royalty-free, non-exclusive,
+ perpetual (for the duration of the applicable copyright) license to
+ exercise the rights in the Work as stated below:
+ .
+  a. to Reproduce the Work, to incorporate the Work into one or more
+     Collections, and to Reproduce the Work as incorporated in the
+     Collections;
+  b. to create and Reproduce Adaptations provided that any such Adaptation,
+     including any translation in any medium, takes reasonable steps to
+     clearly label, demarcate or otherwise identify that changes were made
+     to the original Work. For example, a translation could be marked "The
+     original work was translated from English to Spanish," or a
+     modification could indicate "The original work has been modified.";
+  c. to Distribute and Publicly Perform the Work including as incorporated
+     in Collections; and,
+  d. to Distribute and Publicly Perform Adaptations.
+  e. For the avoidance of doubt:
+ .
+      i. Non-waivable Compulsory License Schemes. In those jurisdictions in
+         which the right to collect royalties through any statutory or
+         compulsory licensing scheme cannot be waived, the Licensor
+         reserves the exclusive right to collect such royalties for any
+         exercise by You of the rights granted under this License;
+     ii. Waivable Compulsory License Schemes. In those jurisdictions in
+         which the right to collect royalties through any statutory or
+         compulsory licensing scheme can be waived, the Licensor waives the
+         exclusive right to collect such royalties for any exercise by You
+         of the rights granted under this License; and,
+    iii. Voluntary License Schemes. The Licensor waives the right to
+         collect royalties, whether individually or, in the event that the
+         Licensor is a member of a collecting society that administers
+         voluntary licensing schemes, via that society, from any exercise
+         by You of the rights granted under this License.
+ .
+ The above rights may be exercised in all media and formats whether now
+ known or hereafter devised. The above rights include the right to make
+ such modifications as are technically necessary to exercise the rights in
+ other media and formats. Subject to Section 8(f), all rights not expressly
+ granted by Licensor are hereby reserved.
+ .
+ 4. Restrictions. The license granted in Section 3 above is expressly made
+ subject to and limited by the following restrictions:
+ .
+  a. You may Distribute or Publicly Perform the Work only under the terms
+     of this License. You must include a copy of, or the Uniform Resource
+     Identifier (URI) for, this License with every copy of the Work You
+     Distribute or Publicly Perform. You may not offer or impose any terms
+     on the Work that restrict the terms of this License or the ability of
+     the recipient of the Work to exercise the rights granted to that
+     recipient under the terms of the License. You may not sublicense the
+     Work. You must keep intact all notices that refer to this License and
+     to the disclaimer of warranties with every copy of the Work You
+     Distribute or Publicly Perform. When You Distribute or Publicly
+     Perform the Work, You may not impose any effective technological
+     measures on the Work that restrict the ability of a recipient of the
+     Work from You to exercise the rights granted to that recipient under
+     the terms of the License. This Section 4(a) applies to the Work as
+     incorporated in a Collection, but this does not require the Collection
+     apart from the Work itself to be made subject to the terms of this
+     License. If You create a Collection, upon notice from any Licensor You
+     must, to the extent practicable, remove from the Collection any credit
+     as required by Section 4(b), as requested. If You create an
+     Adaptation, upon notice from any Licensor You must, to the extent
+     practicable, remove from the Adaptation any credit as required by
+     Section 4(b), as requested.
+  b. If You Distribute, or Publicly Perform the Work or any Adaptations or
+     Collections, You must, unless a request has been made pursuant to
+     Section 4(a), keep intact all copyright notices for the Work and
+     provide, reasonable to the medium or means You are utilizing: (i) the
+     name of the Original Author (or pseudonym, if applicable) if supplied,
+     and/or if the Original Author and/or Licensor designate another party
+     or parties (e.g., a sponsor institute, publishing entity, journal) for
+     attribution ("Attribution Parties") in Licensor's copyright notice,
+     terms of service or by other reasonable means, the name of such party
+     or parties; (ii) the title of the Work if supplied; (iii) to the
+     extent reasonably practicable, the URI, if any, that Licensor
+     specifies to be associated with the Work, unless such URI does not
+     refer to the copyright notice or licensing information for the Work;
+     and (iv) , consistent with Section 3(b), in the case of an Adaptation,
+     a credit identifying the use of the Work in the Adaptation (e.g.,
+     "French translation of the Work by Original Author," or "Screenplay
+     based on original Work by Original Author"). The credit required by
+     this Section 4 (b) may be implemented in any reasonable manner;
+     provided, however, that in the case of a Adaptation or Collection, at
+     a minimum such credit will appear, if a credit for all contributing
+     authors of the Adaptation or Collection appears, then as part of these
+     credits and in a manner at least as prominent as the credits for the
+     other contributing authors. For the avoidance of doubt, You may only
+     use the credit required by this Section for the purpose of attribution
+     in the manner set out above and, by exercising Your rights under this
+     License, You may not implicitly or explicitly assert or imply any
+     connection with, sponsorship or endorsement by the Original Author,
+     Licensor and/or Attribution Parties, as appropriate, of You or Your
+     use of the Work, without the separate, express prior written
+     permission of the Original Author, Licensor and/or Attribution
+     Parties.
+  c. Except as otherwise agreed in writing by the Licensor or as may be
+     otherwise permitted by applicable law, if You Reproduce, Distribute or
+     Publicly Perform the Work either by itself or as part of any
+     Adaptations or Collections, You must not distort, mutilate, modify or
+     take other derogatory action in relation to the Work which would be
+     prejudicial to the Original Author's honor or reputation. Licensor
+     agrees that in those jurisdictions (e.g. Japan), in which any exercise
+     of the right granted in Section 3(b) of this License (the right to
+     make Adaptations) would be deemed to be a distortion, mutilation,
+     modification or other derogatory action prejudicial to the Original
+     Author's honor and reputation, the Licensor will waive or not assert,
+     as appropriate, this Section, to the fullest extent permitted by the
+     applicable national law, to enable You to reasonably exercise Your
+     right under Section 3(b) of this License (right to make Adaptations)
+     but not otherwise.
+ .
+ 5. Representations, Warranties and Disclaimer
+ .
+ UNLESS OTHERWISE MUTUALLY AGREED TO BY THE PARTIES IN WRITING, LICENSOR
+ OFFERS THE WORK AS-IS AND MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY
+ KIND CONCERNING THE WORK, EXPRESS, IMPLIED, STATUTORY OR OTHERWISE,
+ INCLUDING, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTIBILITY,
+ FITNESS FOR A PARTICULAR PURPOSE, NONINFRINGEMENT, OR THE ABSENCE OF
+ LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE OF ABSENCE OF ERRORS,
+ WHETHER OR NOT DISCOVERABLE. SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION
+ OF IMPLIED WARRANTIES, SO SUCH EXCLUSION MAY NOT APPLY TO YOU.
+ .
+ 6. Limitation on Liability. EXCEPT TO THE EXTENT REQUIRED BY APPLICABLE
+ LAW, IN NO EVENT WILL LICENSOR BE LIABLE TO YOU ON ANY LEGAL THEORY FOR
+ ANY SPECIAL, INCIDENTAL, CONSEQUENTIAL, PUNITIVE OR EXEMPLARY DAMAGES
+ ARISING OUT OF THIS LICENSE OR THE USE OF THE WORK, EVEN IF LICENSOR HAS
+ BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+ .
+ 7. Termination
+ .
+  a. This License and the rights granted hereunder will terminate
+     automatically upon any breach by You of the terms of this License.
+     Individuals or entities who have received Adaptations or Collections
+     from You under this License, however, will not have their licenses
+     terminated provided such individuals or entities remain in full
+     compliance with those licenses. Sections 1, 2, 5, 6, 7, and 8 will
+     survive any termination of this License.
+  b. Subject to the above terms and conditions, the license granted here is
+     perpetual (for the duration of the applicable copyright in the Work).
+     Notwithstanding the above, Licensor reserves the right to release the
+     Work under different license terms or to stop distributing the Work at
+     any time; provided, however that any such election will not serve to
+     withdraw this License (or any other license that has been, or is
+     required to be, granted under the terms of this License), and this
+     License will continue in full force and effect unless terminated as
+     stated above.
+ .
+ 8. Miscellaneous
+ .
+  a. Each time You Distribute or Publicly Perform the Work or a Collection,
+     the Licensor offers to the recipient a license to the Work on the same
+     terms and conditions as the license granted to You under this License.
+  b. Each time You Distribute or Publicly Perform an Adaptation, Licensor
+     offers to the recipient a license to the original Work on the same
+     terms and conditions as the license granted to You under this License.
+  c. If any provision of this License is invalid or unenforceable under
+     applicable law, it shall not affect the validity or enforceability of
+     the remainder of the terms of this License, and without further action
+     by the parties to this agreement, such provision shall be reformed to
+     the minimum extent necessary to make such provision valid and
+     enforceable.
+  d. No term or provision of this License shall be deemed waived and no
+     breach consented to unless such waiver or consent shall be in writing
+     and signed by the party to be charged with such waiver or consent.
+  e. This License constitutes the entire agreement between the parties with
+     respect to the Work licensed here. There are no understandings,
+     agreements or representations with respect to the Work not specified
+     here. Licensor shall not be bound by any additional provisions that
+     may appear in any communication from You. This License may not be
+     modified without the mutual written agreement of the Licensor and You.
+  f. The rights granted under, and the subject matter referenced, in this
+     License were drafted utilizing the terminology of the Berne Convention
+     for the Protection of Literary and Artistic Works (as amended on
+     September 28, 1979), the Rome Convention of 1961, the WIPO Copyright
+     Treaty of 1996, the WIPO Performances and Phonograms Treaty of 1996
+     and the Universal Copyright Convention (as revised on July 24, 1971).
+     These rights and subject matter take effect in the relevant
+     jurisdiction in which the License terms are sought to be enforced
+     according to the corresponding provisions of the implementation of
+     those treaty provisions in the applicable national law. If the
+     standard suite of rights granted under applicable copyright law
+     includes additional rights not granted under this License, such
+     additional rights are deemed to be included in the License; this
+     License is not intended to restrict the license of any rights under
+     applicable law.
+ .
+ .
+ Creative Commons Notice
+ .
+     Creative Commons is not a party to this License, and makes no warranty
+     whatsoever in connection with the Work. Creative Commons will not be
+     liable to You or any party on any legal theory for any damages
+     whatsoever, including without limitation any general, special,
+     incidental or consequential damages arising in connection to this
+     license. Notwithstanding the foregoing two (2) sentences, if Creative
+     Commons has expressly identified itself as the Licensor hereunder, it
+     shall have all rights and obligations of Licensor.
+ .
+     Except for the limited purpose of indicating to the public that the
+     Work is licensed under the CCPL, Creative Commons does not authorize
+     the use by either party of the trademark "Creative Commons" or any
+     related trademark or logo of Creative Commons without the prior
+     written consent of Creative Commons. Any permitted use will be in
+     compliance with Creative Commons' then-current trademark usage
+     guidelines, as may be published on its website or otherwise made
+     available upon request from time to time. For the avoidance of doubt,
+     this trademark restriction does not form part of this License.
+ .
+     Creative Commons may be contacted at https://creativecommons.org/.
 
 License: CC-BY-SA-4.0
+ Attribution-ShareAlike 4.0 International
+ .
+ =======================================================================
+ .
+ Creative Commons Corporation ("Creative Commons") is not a law firm and
+ does not provide legal services or legal advice. Distribution of
+ Creative Commons public licenses does not create a lawyer-client or
+ other relationship. Creative Commons makes its licenses and related
+ information available on an "as-is" basis. Creative Commons gives no
+ warranties regarding its licenses, any material licensed under their
+ terms and conditions, or any related information. Creative Commons
+ disclaims all liability for damages resulting from their use to the
+ fullest extent possible.
+ .
+ Using Creative Commons Public Licenses
+ .
+ Creative Commons public licenses provide a standard set of terms and
+ conditions that creators and other rights holders may use to share
+ original works of authorship and other material subject to copyright
+ and certain other rights specified in the public license below. The
+ following considerations are for informational purposes only, are not
+ exhaustive, and do not form part of our licenses.
+ .
+      Considerations for licensors: Our public licenses are
+      intended for use by those authorized to give the public
+      permission to use material in ways otherwise restricted by
+      copyright and certain other rights. Our licenses are
+      irrevocable. Licensors should read and understand the terms
+      and conditions of the license they choose before applying it.
+      Licensors should also secure all rights necessary before
+      applying our licenses so that the public can reuse the
+      material as expected. Licensors should clearly mark any
+      material not subject to the license. This includes other CC-
+      licensed material, or material used under an exception or
+      limitation to copyright. More considerations for licensors:
+        wiki.creativecommons.org/Considerations_for_licensors
+ .
+      Considerations for the public: By using one of our public
+      licenses, a licensor grants the public permission to use the
+      licensed material under specified terms and conditions. If
+      the licensor's permission is not necessary for any reason--for
+      example, because of any applicable exception or limitation to
+      copyright--then that use is not regulated by the license. Our
+      licenses grant only permissions under copyright and certain
+      other rights that a licensor has authority to grant. Use of
+      the licensed material may still be restricted for other
+      reasons, including because others have copyright or other
+      rights in the material. A licensor may make special requests,
+      such as asking that all changes be marked or described.
+      Although not required by our licenses, you are encouraged to
+      respect those requests where reasonable. More_considerations
+      for the public:
+         wiki.creativecommons.org/Considerations_for_licensees
+ .
+ =======================================================================
+ .
  Creative Commons Attribution-ShareAlike 4.0 International Public
  License
  .
@@ -163,10 +1956,383 @@ License: CC-BY-SA-4.0
  making the Licensed Material available under these terms and
  conditions.
  .
- You should have received a copy of the license along with this
- work.  If not, see <https://creativecommons.org/licenses/by-sa/4.0>.
+ .
+ Section 1 -- Definitions.
+ .
+   a. Adapted Material means material subject to Copyright and Similar
+      Rights that is derived from or based upon the Licensed Material
+      and in which the Licensed Material is translated, altered,
+      arranged, transformed, or otherwise modified in a manner requiring
+      permission under the Copyright and Similar Rights held by the
+      Licensor. For purposes of this Public License, where the Licensed
+      Material is a musical work, performance, or sound recording,
+      Adapted Material is always produced where the Licensed Material is
+      synched in timed relation with a moving image.
+ .
+   b. Adapter's License means the license You apply to Your Copyright
+      and Similar Rights in Your contributions to Adapted Material in
+      accordance with the terms and conditions of this Public License.
+ .
+   c. BY-SA Compatible License means a license listed at
+      creativecommons.org/compatiblelicenses, approved by Creative
+      Commons as essentially the equivalent of this Public License.
+ .
+   d. Copyright and Similar Rights means copyright and/or similar rights
+      closely related to copyright including, without limitation,
+      performance, broadcast, sound recording, and Sui Generis Database
+      Rights, without regard to how the rights are labeled or
+      categorized. For purposes of this Public License, the rights
+      specified in Section 2(b)(1)-(2) are not Copyright and Similar
+      Rights.
+ .
+   e. Effective Technological Measures means those measures that, in the
+      absence of proper authority, may not be circumvented under laws
+      fulfilling obligations under Article 11 of the WIPO Copyright
+      Treaty adopted on December 20, 1996, and/or similar international
+      agreements.
+ .
+   f. Exceptions and Limitations means fair use, fair dealing, and/or
+      any other exception or limitation to Copyright and Similar Rights
+      that applies to Your use of the Licensed Material.
+ .
+   g. License Elements means the license attributes listed in the name
+      of a Creative Commons Public License. The License Elements of this
+      Public License are Attribution and ShareAlike.
+ .
+   h. Licensed Material means the artistic or literary work, database,
+      or other material to which the Licensor applied this Public
+      License.
+ .
+   i. Licensed Rights means the rights granted to You subject to the
+      terms and conditions of this Public License, which are limited to
+      all Copyright and Similar Rights that apply to Your use of the
+      Licensed Material and that the Licensor has authority to license.
+ .
+   j. Licensor means the individual(s) or entity(ies) granting rights
+      under this Public License.
+ .
+   k. Share means to provide material to the public by any means or
+      process that requires permission under the Licensed Rights, such
+      as reproduction, public display, public performance, distribution,
+      dissemination, communication, or importation, and to make material
+      available to the public including in ways that members of the
+      public may access the material from a place and at a time
+      individually chosen by them.
+ .
+   l. Sui Generis Database Rights means rights other than copyright
+      resulting from Directive 96/9/EC of the European Parliament and of
+      the Council of 11 March 1996 on the legal protection of databases,
+      as amended and/or succeeded, as well as other essentially
+      equivalent rights anywhere in the world.
+ .
+   m. You means the individual or entity exercising the Licensed Rights
+      under this Public License. Your has a corresponding meaning.
+ .
+ .
+ Section 2 -- Scope.
+ .
+   a. License grant.
+ .
+        1. Subject to the terms and conditions of this Public License,
+           the Licensor hereby grants You a worldwide, royalty-free,
+           non-sublicensable, non-exclusive, irrevocable license to
+           exercise the Licensed Rights in the Licensed Material to:
+ .
+             a. reproduce and Share the Licensed Material, in whole or
+                in part; and
+ .
+             b. produce, reproduce, and Share Adapted Material.
+ .
+        2. Exceptions and Limitations. For the avoidance of doubt, where
+           Exceptions and Limitations apply to Your use, this Public
+           License does not apply, and You do not need to comply with
+           its terms and conditions.
+ .
+        3. Term. The term of this Public License is specified in Section
+           6(a).
+ .
+        4. Media and formats; technical modifications allowed. The
+           Licensor authorizes You to exercise the Licensed Rights in
+           all media and formats whether now known or hereafter created,
+           and to make technical modifications necessary to do so. The
+           Licensor waives and/or agrees not to assert any right or
+           authority to forbid You from making technical modifications
+           necessary to exercise the Licensed Rights, including
+           technical modifications necessary to circumvent Effective
+           Technological Measures. For purposes of this Public License,
+           simply making modifications authorized by this Section 2(a)
+           (4) never produces Adapted Material.
+ .
+        5. Downstream recipients.
+ .
+             a. Offer from the Licensor -- Licensed Material. Every
+                recipient of the Licensed Material automatically
+                receives an offer from the Licensor to exercise the
+                Licensed Rights under the terms and conditions of this
+                Public License.
+ .
+             b. Additional offer from the Licensor -- Adapted Material.
+                Every recipient of Adapted Material from You
+                automatically receives an offer from the Licensor to
+                exercise the Licensed Rights in the Adapted Material
+                under the conditions of the Adapter's License You apply.
+ .
+             c. No downstream restrictions. You may not offer or impose
+                any additional or different terms or conditions on, or
+                apply any Effective Technological Measures to, the
+                Licensed Material if doing so restricts exercise of the
+                Licensed Rights by any recipient of the Licensed
+                Material.
+ .
+        6. No endorsement. Nothing in this Public License constitutes or
+           may be construed as permission to assert or imply that You
+           are, or that Your use of the Licensed Material is, connected
+           with, or sponsored, endorsed, or granted official status by,
+           the Licensor or others designated to receive attribution as
+           provided in Section 3(a)(1)(A)(i).
+ .
+   b. Other rights.
+ .
+        1. Moral rights, such as the right of integrity, are not
+           licensed under this Public License, nor are publicity,
+           privacy, and/or other similar personality rights; however, to
+           the extent possible, the Licensor waives and/or agrees not to
+           assert any such rights held by the Licensor to the limited
+           extent necessary to allow You to exercise the Licensed
+           Rights, but not otherwise.
+ .
+        2. Patent and trademark rights are not licensed under this
+           Public License.
+ .
+        3. To the extent possible, the Licensor waives any right to
+           collect royalties from You for the exercise of the Licensed
+           Rights, whether directly or through a collecting society
+           under any voluntary or waivable statutory or compulsory
+           licensing scheme. In all other cases the Licensor expressly
+           reserves any right to collect such royalties.
+ .
+ .
+ Section 3 -- License Conditions.
+ .
+ Your exercise of the Licensed Rights is expressly made subject to the
+ following conditions.
+ .
+   a. Attribution.
+ .
+        1. If You Share the Licensed Material (including in modified
+           form), You must:
+ .
+             a. retain the following if it is supplied by the Licensor
+                with the Licensed Material:
+ .
+                  i. identification of the creator(s) of the Licensed
+                     Material and any others designated to receive
+                     attribution, in any reasonable manner requested by
+                     the Licensor (including by pseudonym if
+                     designated);
+ .
+                 ii. a copyright notice;
+ .
+                iii. a notice that refers to this Public License;
+ .
+                 iv. a notice that refers to the disclaimer of
+                     warranties;
+ .
+                  v. a URI or hyperlink to the Licensed Material to the
+                     extent reasonably practicable;
+ .
+             b. indicate if You modified the Licensed Material and
+                retain an indication of any previous modifications; and
+ .
+             c. indicate the Licensed Material is licensed under this
+                Public License, and include the text of, or the URI or
+                hyperlink to, this Public License.
+ .
+        2. You may satisfy the conditions in Section 3(a)(1) in any
+           reasonable manner based on the medium, means, and context in
+           which You Share the Licensed Material. For example, it may be
+           reasonable to satisfy the conditions by providing a URI or
+           hyperlink to a resource that includes the required
+           information.
+ .
+        3. If requested by the Licensor, You must remove any of the
+           information required by Section 3(a)(1)(A) to the extent
+           reasonably practicable.
+ .
+   b. ShareAlike.
+ .
+      In addition to the conditions in Section 3(a), if You Share
+      Adapted Material You produce, the following conditions also apply.
+ .
+        1. The Adapter's License You apply must be a Creative Commons
+           license with the same License Elements, this version or
+           later, or a BY-SA Compatible License.
+ .
+        2. You must include the text of, or the URI or hyperlink to, the
+           Adapter's License You apply. You may satisfy this condition
+           in any reasonable manner based on the medium, means, and
+           context in which You Share Adapted Material.
+ .
+        3. You may not offer or impose any additional or different terms
+           or conditions on, or apply any Effective Technological
+           Measures to, Adapted Material that restrict exercise of the
+           rights granted under the Adapter's License You apply.
+ .
+ .
+ Section 4 -- Sui Generis Database Rights.
+ .
+ Where the Licensed Rights include Sui Generis Database Rights that
+ apply to Your use of the Licensed Material:
+ .
+   a. for the avoidance of doubt, Section 2(a)(1) grants You the right
+      to extract, reuse, reproduce, and Share all or a substantial
+      portion of the contents of the database;
+ .
+   b. if You include all or a substantial portion of the database
+      contents in a database in which You have Sui Generis Database
+      Rights, then the database in which You have Sui Generis Database
+      Rights (but not its individual contents) is Adapted Material,
+ .
+      including for purposes of Section 3(b); and
+   c. You must comply with the conditions in Section 3(a) if You Share
+      all or a substantial portion of the contents of the database.
+ .
+ For the avoidance of doubt, this Section 4 supplements and does not
+ replace Your obligations under this Public License where the Licensed
+ Rights include other Copyright and Similar Rights.
+ .
+ .
+ Section 5 -- Disclaimer of Warranties and Limitation of Liability.
+ .
+   a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE
+      EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS
+      AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF
+      ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS,
+      IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION,
+      WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR
+      PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS,
+      ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT
+      KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT
+      ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU.
+ .
+   b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE
+      TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION,
+      NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT,
+      INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES,
+      COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR
+      USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN
+      ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR
+      DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR
+      IN PART, THIS LIMITATION MAY NOT APPLY TO YOU.
+ .
+   c. The disclaimer of warranties and limitation of liability provided
+      above shall be interpreted in a manner that, to the extent
+      possible, most closely approximates an absolute disclaimer and
+      waiver of all liability.
+ .
+ .
+ Section 6 -- Term and Termination.
+ .
+   a. This Public License applies for the term of the Copyright and
+      Similar Rights licensed here. However, if You fail to comply with
+      this Public License, then Your rights under this Public License
+      terminate automatically.
+ .
+   b. Where Your right to use the Licensed Material has terminated under
+      Section 6(a), it reinstates:
+ .
+        1. automatically as of the date the violation is cured, provided
+           it is cured within 30 days of Your discovery of the
+           violation; or
+ .
+        2. upon express reinstatement by the Licensor.
+ .
+      For the avoidance of doubt, this Section 6(b) does not affect any
+      right the Licensor may have to seek remedies for Your violations
+      of this Public License.
+ .
+   c. For the avoidance of doubt, the Licensor may also offer the
+      Licensed Material under separate terms or conditions or stop
+      distributing the Licensed Material at any time; however, doing so
+      will not terminate this Public License.
+ .
+   d. Sections 1, 5, 6, 7, and 8 survive termination of this Public
+      License.
+ .
+ .
+ Section 7 -- Other Terms and Conditions.
+ .
+   a. The Licensor shall not be bound by any additional or different
+      terms or conditions communicated by You unless expressly agreed.
+ .
+   b. Any arrangements, understandings, or agreements regarding the
+      Licensed Material not stated herein are separate from and
+      independent of the terms and conditions of this Public License.
+ .
+ .
+ Section 8 -- Interpretation.
+ .
+   a. For the avoidance of doubt, this Public License does not, and
+      shall not be interpreted to, reduce, limit, restrict, or impose
+      conditions on any use of the Licensed Material that could lawfully
+      be made without permission under this Public License.
+ .
+   b. To the extent possible, if any provision of this Public License is
+      deemed unenforceable, it shall be automatically reformed to the
+      minimum extent necessary to make it enforceable. If the provision
+      cannot be reformed, it shall be severed from this Public License
+      without affecting the enforceability of the remaining terms and
+      conditions.
+ .
+   c. No term or condition of this Public License will be waived and no
+      failure to comply consented to unless expressly agreed to by the
+      Licensor.
+ .
+   d. Nothing in this Public License constitutes or may be interpreted
+      as a limitation upon, or waiver of, any privileges and immunities
+      that apply to the Licensor or You, including from the legal
+      processes of any jurisdiction or authority.
+ .
+ .
+ =======================================================================
+ .
+ Creative Commons is not a party to its public
+ licenses. Notwithstanding, Creative Commons may elect to apply one of
+ its public licenses to material it publishes and in those instances
+ will be considered the “Licensor.” The text of the Creative Commons
+ public licenses is dedicated to the public domain under the CC0 Public
+ Domain Dedication. Except for the limited purpose of indicating that
+ material is shared under a Creative Commons public license or as
+ otherwise permitted by the Creative Commons policies published at
+ creativecommons.org/policies, Creative Commons does not authorize the
+ use of the trademark "Creative Commons" or any other trademark or logo
+ of Creative Commons without its prior written consent including,
+ without limitation, in connection with any unauthorized modifications
+ to any of its public licenses or any other arrangements,
+ understandings, or agreements concerning use of licensed material. For
+ the avoidance of doubt, this paragraph does not form part of the
+ public licenses.
+ .
+ Creative Commons may be contacted at creativecommons.org.
 
-License: GPL-3.0+
+License: GPL-3
+ This program is free software: you can redistribute it and/or modify it
+ under the terms of the GNU General Public License Version 3.0 as
+ published by the Free Software Foundation.
+ .
+ This package is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ General Public License for more details.
+ .
+ You should have received a copy of the GNU Lesser General Public License
+ along with this library; if not, write to the Free Software Foundation,
+ Inc., 31 Milk Streetreet, # 960789, Boston, MA 02196  USA
+ .
+ On Debian/Ubuntu systems, the full text of the GPL v3 can be found in
+ `/usr/share/common-licenses/GPL-3'
+
+License: GPL-3+
  This program is free software: you can redistribute it and/or modify
  it under the terms of the GNU General Public License as published by
  the Free Software Foundation, either version 3 of the License, or
@@ -177,8 +2343,47 @@ License: GPL-3.0+
  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  GNU General Public License for more details.
  .
- You should have received a copy of the GNU General Public License
- along with this program. If not, see <https://www.gnu.org/licenses/>.
+ You should have received a copy of the GNU Lesser General Public License along
+ with this library; if not, write to the Free Software Foundation, Inc., 51
+ Franklin Street, # 960789, Boston, MA 02196  USA
+ .
+ On Debian/Ubuntu systems, the full text of the GPL v3 can be found in
+ `/usr/share/common-licenses/GPL-3'
+
+License: LGPL-2.1+
+ This library is free software; you can redistribute it and/or modify it under
+ the terms of the GNU Lesser General Public License as published by the Free
+ Software Foundation; either version 2.1 of the License, or (at your option) any
+ later version.
+ .
+ This library is distributed in the hope that it will be useful, but WITHOUT
+ ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+ FOR A PARTICULAR PURPOSE.  See the GNU Lesser General Public License for more
+ details.
+ .
+ You should have received a copy of the GNU Lesser General Public License along
+ with this library; if not, write to the Free Software Foundation, Inc., 51
+ Franklin Street, # 960789, Boston, MA 02196  USA
+ .
+ On Debian systems, the complete text of the GNU Lesser General Public License
+ version 2.1 can be found in `/usr/share/common-licenses/LGPL-2.1`.
+
+License: LGPL-3
+ This library is free software; you can redistribute it and/or modify it
+ under the terms of the GNU Lesser General Public License Version 3.0 as
+ published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU Lesser
+ General Public License for more details.
+ .
+ You should have received a copy of the GNU Lesser General Public License
+ along with this library; if not, write to the Free Software Foundation,
+ Inc., 31 Milk Streetreet, # 960789, Boston, MA 02196  USA
+ .
+ On Debian/Ubuntu systems, the full text of the LGPL v3 can be found in
+ `/usr/share/common-licenses/LGPL-3'
 
 License: MPL-2.0
  This Source Code Form is subject to the terms of the Mozilla Public

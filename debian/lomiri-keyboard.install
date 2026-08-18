@@ -1,5 +1,5 @@
 debian/server.conf etc/xdg/maliit.org/
+debian/systemd/maliit-server.service /usr/lib/systemd/user/
 usr/lib/*/maliit/plugins/liblomiri-keyboard-plugin.so
 usr/lib/lomiri-keyboard/libwesternsupport.a
 usr/share/locale/*/LC_MESSAGES/lomiri-keyboard.mo
-debian/systemd/maliit-server.service /usr/lib/systemd/user/
