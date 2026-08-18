@@ -1,6 +1,189 @@
+2026-08-18 Mike Gabriel
+
+        * Release 1.2.0 (HEAD -> main, tag: 1.2.0)
+
+2026-08-13 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (f217ef2e)
+
+2026-08-12 Maciej Sopyło
+
+        * Merge branch 'personal/kugiigi1/fix_layoutsizing' into 'main'
+          (82deb0cb)
+
+2026-08-02 kugiigi
+
+        * Recalculate height when keypad becomes visible This fixes wrong key
+          height when the main layout and symbols have different
+          number of rows. Also disregard touchpoint events if not
+          visible to fix bounce movement when switching. (4c5ab301)
+
+2026-07-31 Kugi Eusebio
+
+        * Disregard touchpoint events if not visible This fixes bounce
+          movement when switching between symbols and main layout if
+          they have different number of rows (d54177a3)
+        * Recalculate height when keypad becomes visible This fixes wrong key
+          height when the main layout and symbols have different
+          number of rows (7a3a166d)
+
+2026-08-12 Maciej Sopyło
+
+        * Merge branch 'personal/kugiigi1/fix_shiftSymbols' into 'main'
+          (89fe6843)
+
+2026-08-02 kugiigi
+
+        * Execute afterKeypadLoaded() when keypad is visible (91520748)
+
+2026-07-29 Kugi Eusebio
+
+        * Don't check visibility since afterKeypadLoaded already does
+          (d411439a)
+
+2026-07-28 Kugi Eusebio
+
+        * Execute afterKeypadLoaded() when keypad is visible since the
+          component isn't loaded every time anymore (dcf1da74)
+
+2026-07-29 Maciej Sopyło
+
+        * Merge branch 'xenial_-_commitcursor' into 'main' (bc453f2a)
+
+2021-07-27 Kugi Eusebio
+
+        * Commit when moving cursor/selection and switch to selection mode on
+          Select all (7e31f3f9)
+
+2026-07-06 Mike Gabriel
+
+        * Merge branch 'personal/klhio/fix-keyboard-overflow' into 'main'
+          (c0880dff)
+
+2026-07-06 Maciej Sopyło
+
+        * KeyboardContainer: handle delayedAutoCaps only for the visible
+          layout (72779235)
+        * keys/KeyPad: recalculate keyWidth on visibility change (7846b6a2)
+
+2026-07-03 Maciej Sopyło
+
+        * Merge branch 'prepare-flick' into 'main' (cfa6cd3b)
+
+2026-07-01 Rahammetoela Toekiman
+
+        * swap order to allow the japanese layout to correctly use the global
+          flick keys (90a406a2)
+
+2026-06-29 Rahammetoela Toekiman
+
+        * make flick keys, cursorkey and domainkey accessible to all plugins
+          (c549a30d)
+
+2026-07-01 Mike Gabriel
+
+        * Merge branch 'personal/kugiigi1/cleanup-extra-spaces' into 'main'
+          (4956c0ed)
+
+2026-07-01 kugiigi
+
+        * Cleanup extra spaces in most files (827ae826)
+
+2026-06-24 Mike Gabriel
+
+        * Merge branch 'personal/gberh/cmake+qt6' into 'main' (1004c4d4)
+
+2026-05-27 Guido Berhoerster
+
+        * Use Noto Color Emoji font for the emoji plugin with Qt 6 (af0797b3)
+        * Expose font properties for key and annotation on Qt 6 CharKey
+          (62008ac2)
+
+2026-05-26 Guido Berhoerster
+
+        * debian/control: Add build dependency on Qt 6 shader tools
+          (b7fe57c8)
+        * Port shader for Qt 6 and bake during build (76874a7c)
+        * Remove usage of non-existent UI.row_margin constant (732a125e)
+
+2026-04-24 Guido Berhoerster
+
+        * debian: Run Qt 6 tests (5db494d4)
+        * Enable tests when building against Qt 6 (1678fea0)
+
+2026-04-14 Henrik Schnor
+
+        * tests: revive the test ut_preedit-string (acc40572)
+
+2026-04-11 Henrik Schnor
+
+        * tests: add missing roles to ut_wordengine (41893e3b)
+
+2026-04-10 Henrik Schnor
+
+        * tests: add cmake build instructions (6c9356c0)
+        * tests: move wordengineprobe.{cpp,h} out of the common folder
+          (30f4d963)
+        * tests: include headers without "common" folder prefix (8df145ae)
+        * tests: replace QKeyEvent with KeyEventData struct (5d11e7f7)
+
+2026-03-17 Guido Berhoerster
+
+        * Allow QML files to read local files via XHR (d06837ab)
+
+2026-03-04 Guido Berhoerster
+
+        * Update signal handler syntax in Connections (3ca08257)
+
+2026-03-02 Guido Berhoerster
+
+        * Do not hardcode default language plugin in maliit keyboard plugin
+          (a4fb1b40)
+
+2026-02-24 Guido Berhoerster
+
+        * User targets to propagate include directories (61e83981)
+        * Remove dead code from liblomiri-keyboard-view (1b0f9c4c)
+        * Create new languageplugin internal static library (cd353719)
+        * Build internal libraries as PIC (9e2488ca)
+
+2026-02-20 Guido Berhoerster
+
+        * debian/changelog: Bump version to 1.2.0 (d059f5a7)
+        * Bump version to 1.2.0 (9dafbd38)
+
+2026-02-18 Guido Berhoerster
+
+        * Remove viewer which has never been part of the build (009a158f)
+
+2026-02-12 Guido Berhoerster
+
+        * Replace deprecated QStandardPaths::DataLocation (1688e200)
+
+2026-01-29 Guido Berhoerster
+
+        * Add missing include (f61c2880)
+        * Remove superfluous QDesktopWidget include (c1e4275f)
+        * Fix implicit conversion from int to QChar no longer possible in Qt
+          6 (92b95343)
+        * Port QRegExp to QRegularExpression (8f516fce)
+
+2026-01-26 Guido Berhoerster
+
+        * debian: Add shadow build against Qt 6 (61fa22aa)
+        * Enable building against Qt 6 using CMake (5fc6f941)
+
+2026-06-16 Guido Berhoerster
+
+        * Merge Georgian texts in order to simplify handling (e0e6d286)
+
+2026-01-26 Guido Berhoerster
+
+        * Fix missing backslash in qmake file (f8ce5a57)
+
 2026-06-19 Mike Gabriel
 
-        * Release 1.1.0 (HEAD -> main, tag: 1.1.0)
+        * Release 1.1.0 (a01d50b1) (tag: 1.1.0)
 
 2026-06-12 Ratchanan Srirattanamet
 
