@@ -15,8 +15,7 @@
  */
 
 import QtQuick
-import "../../keys"
-import "../../keys/key_constants.js" as UI
+import keys
 
 KeyPad {
     anchors.fill: parent
