@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 10:53+0000\n"
-"PO-Revision-Date: 2026-08-21 09:43+0000\n"
+"PO-Revision-Date: 2026-09-06 12:19+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/ta/>\n"
@@ -17,20 +17,20 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.9.1.dev0\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
 msgid "Select All"
-msgstr "அனைத்தும் தேர்வுசெய்"
+msgstr "அனைத்தும் தேர்ந்தெடு"
 
 #: ../qml/ActionsToolbar.qml:57
 msgid "Redo"
-msgstr "மறுபடி செய்"
+msgstr "மீண்டும் செய்"
 
 #: ../qml/ActionsToolbar.qml:58
 msgid "Undo"
-msgstr "செய்தசெயல் நீக்கு"
+msgstr "செயல் தவிர்"
 
 #: ../qml/ActionsToolbar.qml:73
 msgid "Paste"
@@ -46,23 +46,23 @@ msgstr "வெட்டு"
 
 #: ../qml/Keyboard.qml:371
 msgid "Swipe to move selection"
-msgstr "தேர்வை நகர்த்த தேய்க்கவும்"
+msgstr "தேர்வை நகர்த்த துடை"
 
 #: ../qml/Keyboard.qml:371
 msgid "Double-tap to exit selection mode"
-msgstr "தேர்வு செயல்முறையிலிருந்து வெளியேற இருமுறைத் தட்டு"
+msgstr "தேர்வு முறை வெளியேற இருமுறைத் தட்டு"
 
 #: ../qml/Keyboard.qml:372
 msgid "Swipe to move cursor"
-msgstr "திரைச்சுட்டியை நகர்த்த தேய்க்கவும்"
+msgstr "சுட்டியை நகர்த்த துடை"
 
 #: ../qml/Keyboard.qml:372
 msgid "Double-tap to enter selection mode"
-msgstr "தேர்வு செயல்முறைக்குள் உட்புக இருமுறைத் தட்டு"
+msgstr "தேர்வு முறை நுழைய இருமுறைத் தட்டு"
 
 #: ../qml/keys/LanguageMenu.qml:106
 msgid "Settings"
-msgstr "அமைப்புகள்"
+msgstr "அமைவுகள்"
 
 #: ../qml/keys/languages.js:19
 msgid "Arabic"
@@ -126,7 +126,7 @@ msgstr "சிறு உணர்வுப்படம்"
 
 #: ../qml/keys/languages.js:32
 msgid "Greek"
-msgstr "கிரேக்கர்"
+msgstr "கிரேக்கம்"
 
 #: ../qml/keys/languages.js:33
 msgid "English"
@@ -186,7 +186,7 @@ msgstr "எபிரேயம்"
 
 #: ../qml/keys/languages.js:44
 msgid "Croatian"
-msgstr "குரோசியம்"
+msgstr "குரோசியன்"
 
 #: ../qml/keys/languages.js:45
 msgid "Hungarian"
@@ -194,19 +194,19 @@ msgstr "அங்கேரியன்"
 
 #: ../qml/keys/languages.js:46
 msgid "Icelandic"
-msgstr "ஐஸ்லான்டிக்"
+msgstr "ஐஸ்லாண்டிக்"
 
 #: ../qml/keys/languages.js:47
 msgid "Italian"
-msgstr "இத்தாலியன்"
+msgstr "இத்தாலி"
 
 #: ../qml/keys/languages.js:48
 msgid "Japanese"
-msgstr "சப்பானியம்"
+msgstr "ஜப்பானி"
 
 #: ../qml/keys/languages.js:49
 msgid "Lithuanian"
-msgstr "லுத்துவானியன்"
+msgstr "லுத்துயேனியன்"
 
 #: ../qml/keys/languages.js:50
 msgid "Latvian"
@@ -262,7 +262,7 @@ msgstr "தாய்"
 
 #: ../qml/keys/languages.js:63
 msgid "Turkish"
-msgstr "துர்கிஷ்"
+msgstr "துருக்கி"
 
 #: ../qml/keys/languages.js:64
 msgid "Ukrainian"
