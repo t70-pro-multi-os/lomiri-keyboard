@@ -12,17 +12,6 @@ PRE_TARGETDEPS += $${TOP_BUILDDIR}/$${LOMIRI_KEYBOARD_VIEW_LIB} $${TOP_BUILDDIR}
 INCLUDEPATH += ../lib ../view
 DEFINES += MALIIT_DEFAULT_PROFILE=\\\"$$MALIIT_DEFAULT_PROFILE\\\"
 
-emoji_data.target = emojidata.xml
-emoji_data.commands = guile --no-auto-compile ../../tools/gen-emoji.scm
-QMAKE_EXTRA_TARGETS += emoji_data
-QMAKE_CLEAN += emojidata.xml
-
-emoji_autogen.target = emojidata.h
-emoji_autogen.commands = xml2ag emojidata.xml
-emoji_autogen.depends = emoji_data
-QMAKE_EXTRA_TARGETS += emoji_autogen
-QMAKE_CLEAN += emojidata.h
-
 contains(QT_MAJOR_VERSION, 4) {
     QT = core gui dbus
 } else {
@@ -54,7 +43,6 @@ SOURCES += \
     emojimodel.cpp \
 #    updatenotifier.cpp \
 
-target.depends = emoji_autogen
 target.path += $${MALIIT_PLUGINS_DIR}
 INSTALLS += target
 
