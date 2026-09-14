@@ -1,0 +1,69 @@
+SET UTF-8
+
+MAP 14
+MAP aàáảãạăằắẳẵặâầấẩẫậ
+MAP AÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬ
+MAP eèéẻẽẹêềếểễệ
+MAP EÈÉẺẼẸÊỀẾỂỄỆ
+MAP iìíỉĩị
+MAP IÌÍÌĨỊ
+MAP oòóỏõọôồốổỗộơờớởỡợ
+MAP OÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢ
+MAP uùúủũụưừứửữự
+MAP UÙÚỦŨỤƯỪỨỬỮỰ
+MAP yỳýỷỹỵ
+MAP YỲÝỶỸỴ
+MAP dđ
+MAP DĐ
+KEY qwertyuiop|asdfghjkl|zxcvbnm
+TRY aàáảãạăằắẳẵặâầấẩẫậbcdđeèéẻẽẹêềếểễệghiìíỉĩịklmnoòóỏõọôồốổỗộơờớởỡợpqrstuùúủũụưừứửữựvxyỳýỷỹỵz
+
+REP 49
+REP af à
+REP as á
+REP ar ả
+REP ax ã
+REP aj ạ
+REP ow ơ
+REP oof ồ
+REP oos ố
+REP oor ổ
+REP oox ỗ
+REP ooj ộ
+REP owf ờ
+REP ows ớ
+REP owr ở
+REP owx ỡ
+REP owj ợ
+REP aaf ầ
+REP aas ấ
+REP aar ẩ
+REP aax ẫ
+REP aaj ậ
+REP awf ằ
+REP aws ắ
+REP awr ẳ
+REP awx ẵ
+REP awj ặ
+REP eef ề
+REP ees ế
+REP eer ể
+REP eex ễ
+REP eej ệ
+REP uwf ừ
+REP uws ứ
+REP uwr ử
+REP uwx ữ
+REP uwj ự
+REP dd đ
+REP Dd Đ
+REP DD Đ
+REP f huyền
+REP s sắc
+REP r hỏi
+REP x ngã
+REP j nặng
+REP k c
+REP c k
+REP k t
+REP t k

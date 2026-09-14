@@ -754,3 +754,13 @@ Description: Lomiri on-screen keyboard data files - Ukrainian
  Lomiri Keyboard based on Maliit-Keyboard
  .
  Data files for the Lomiri virtual keyboard - Ukrainian
+
+Package: lomiri-keyboard-vietnamese
+Architecture: any
+Depends:
+ hunspell-vi,
+ lomiri-keyboard (= ${binary:Version}),
+ ${misc:Depends},
+ ${shlibs:Depends},
+Description: Lomiri on-screen keyboard data files - Vietnamese
+ Data files for the Lomiri virtual keyboard - Vietnamese

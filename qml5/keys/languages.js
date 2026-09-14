@@ -62,7 +62,8 @@ function languageIdToName(languageId)
     if (languageId == "sv")         return i18n.tr("Swedish");
     if (languageId == "th")         return i18n.tr("Thai");
     if (languageId == "tr")         return i18n.tr("Turkish");
-    if (languageId == "uk")         return i18n.tr("Ukrainian");
+    if (languageId == "uk")             return i18n.tr("Ukrainian");
+    if (languageId == "vi")             return i18n.tr("Vietnamese");
     if (languageId == "zh-hans")         return i18n.tr("Chinese\n(Pinyin)");
     if (languageId == "zh-hant")         return i18n.tr("Chinese\n(Chewing)");
 
