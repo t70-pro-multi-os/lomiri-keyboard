@@ -4,7 +4,7 @@ TOP_SRCDIR = ../../..
 include($${TOP_SRCDIR}/config.pri)
 include(../common-check.pri)
 
-CONFIG += testcase
+CONFIG += testcase no_testcase_installs
 TARGET = ut_preedit-string
 QT = core testlib gui
 
@@ -17,6 +17,3 @@ HEADERS += \
 SOURCES += \
     wordengineprobe.cpp \
     ut_preedit-string.cpp \
-
-target.path = $$INSTALL_BIN
-INSTALLS += target

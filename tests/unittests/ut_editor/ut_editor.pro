@@ -4,7 +4,7 @@ TOP_SRCDIR = $$PWD/../../..
 include($${TOP_SRCDIR}/config.pri)
 include(../common-check.pri)
 
-CONFIG += testcase
+CONFIG += testcase no_testcase_installs
 TARGET = ut_editor
 
 QT = core gui testlib
@@ -19,6 +19,3 @@ HEADERS += \
 SOURCES += \
     wordengineprobe.cpp \
     ut_editor.cpp \
-
-target.path = $$INSTALL_BIN
-INSTALLS += target

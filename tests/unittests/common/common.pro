@@ -2,7 +2,7 @@ include(../../../src/config-plugin.pri)
 
 TARGET = tests-common
 TEMPLATE = lib
-CONFIG += staticlib
+CONFIG += staticlib no_testcase_installs
 
 SOURCES += \
            utils.cpp \
@@ -20,7 +20,6 @@ contains(QT_MAJOR_VERSION, 4) {
 } else {
     QT = core gui widgets
 }
-INSTALLS += target
 INCLUDEPATH += ../../../src/lib ../../src/
 LIBS += $${TOP_BUILDDIR}/$${LOMIRI_KEYBOARD_PLUGIN_LIB} $${TOP_BUILDDIR}/$${LOMIRI_KEYBOARD_VIEW_LIB} $${TOP_BUILDDIR}/$${LOMIRI_KEYBOARD_LIB}
 PRE_TARGETDEPS += $${TOP_BUILDDIR}/$${LOMIRI_KEYBOARD_PLUGIN_LIB} $${TOP_BUILDDIR}/$${LOMIRI_KEYBOARD_VIEW_LIB} $${TOP_BUILDDIR}/$${LOMIRI_KEYBOARD_LIB}
