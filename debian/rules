@@ -33,14 +33,6 @@ override_dh_auto_test:
 override_dh_auto_install:
 	dh_auto_install --buildsystem=qmake
 
-execute_before_dh_install:
-	# install autopilot tests
-	cd tests/autopilot; \
-	python3 setup.py install --root=$(CURDIR)/debian/tmp --install-layout=deb; \
-	cd $(CURDIR)
-	# Don't install the other tests
-	rm debian/tmp/usr/bin/ut_*
-
 override_dh_auto_clean:
 	dh_auto_clean --builddirectory=build-qt6 --buildsystem=cmake
 	dh_auto_clean --buildsystem=qmake
