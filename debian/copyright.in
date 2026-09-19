@@ -674,7 +674,6 @@ Files: AUTHORS
  src/view/view.pro
  src/word-prediction.pri
  tests/CMakeLists.txt
- tests/autopilot/lomiri-keyboard-tester.desktop
  tests/manual/disableOSKsettings.sh
  tests/qmltests/api-test/api-test.pro
  tests/qmltests/api-test/api_tests.qml
@@ -1443,19 +1442,6 @@ Files: po/af.po
  po/zh_HK.po
 Copyright: 2016, Rosetta Contributors and Canonical Ltd 2016
 License: UNKNOWN
- FIXME
-
-Files: tests/autopilot/lomiri_keyboard/__init__.py
- tests/autopilot/lomiri_keyboard/emulators/__init__.py
- tests/autopilot/lomiri_keyboard/emulators/key.py
- tests/autopilot/lomiri_keyboard/emulators/keyboard.py
- tests/autopilot/lomiri_keyboard/emulators/keypad.py
- tests/autopilot/lomiri_keyboard/tests/__init__.py
- tests/autopilot/lomiri_keyboard/tests/test_keyboard.py
- tests/autopilot/setup.py
-Copyright: 2013, 2015, Canonical
-  2013, Canonical
-License: GPL-3+
  FIXME
 
 Files: plugins/be/qml5/Keyboard_be.qml
