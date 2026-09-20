@@ -4,7 +4,7 @@ TOP_SRCDIR = $$PWD/../../..
 include($${TOP_SRCDIR}/config.pri)
 include(../common-check.pri)
 
-CONFIG += testcase
+CONFIG += testcase no_testcase_installs
 TARGET = ut_word-candidates
 QT = core testlib gui
 
@@ -23,6 +23,3 @@ SOURCES += \
     ut_word-candidates.cpp \
 
 include(../../../src/word-prediction.pri)
-
-target.path = $$INSTALL_BIN
-INSTALLS += target

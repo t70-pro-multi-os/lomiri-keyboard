@@ -20,7 +20,6 @@ TARGET          = $$qtLibraryTarget(testlayoutplugin)
 EXAMPLE_FILES = testlayoutplugin.json
 
 # generate database for presage:
-PLUGIN_INSTALL_PATH = $${LOMIRI_KEYBOARD_TEST_DIR}/testlayout/
 
 lang_db_testlayout.commands += \
   rm -f $$PWD/database_testlayout.db && \
@@ -29,13 +28,7 @@ lang_db_testlayout.commands += \
   text2ngram -n 3 -l -f sqlite -o $$PWD/database_testlayout.db $$PWD/empty.txt
 lang_db_testlayout.files += $$PWD/database_testlayout.db
 
-lang_db_testlayout_install.files += $$PWD/database_testlayout.db
-lang_db_testlayout_install.path = $$PLUGIN_INSTALL_PATH
-
-QMAKE_EXTRA_TARGETS += lang_db_testlayout lang_db_testlayout_install
-
-target.path = $$PLUGIN_INSTALL_PATH
-INSTALLS += target lang_db_testlayout_install
+QMAKE_EXTRA_TARGETS += lang_db_testlayout
 
 OTHER_FILES += \
     testlayoutplugin.json \

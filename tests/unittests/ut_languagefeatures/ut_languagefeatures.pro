@@ -4,7 +4,7 @@ TOP_SRCDIR = $$PWD/../../..
 include($${TOP_SRCDIR}/config.pri)
 include(../common-check.pri)
 
-CONFIG += testcase
+CONFIG += testcase no_testcase_installs
 TARGET = ut_languagefeatures
 QT = core testlib
 
@@ -21,9 +21,6 @@ INCLUDEPATH    += \
 SOURCES += \
 #    $${TOP_SRCDIR}/src/lib/logic/westernlanguagefeatures.cpp \
     ut_languagefeatures.cpp
-
-target.path = $$INSTALL_BIN
-INSTALLS += target
 
 LIBS += -L$$TOP_BUILDDIR/plugins/plugins -lwesternsupport
 

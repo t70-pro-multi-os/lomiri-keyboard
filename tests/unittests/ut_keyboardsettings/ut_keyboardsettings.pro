@@ -4,7 +4,7 @@ TOP_SRCDIR = $$PWD/../../..
 include($${TOP_SRCDIR}/config.pri)
 include(../common-check.pri)
 
-CONFIG += testcase
+CONFIG += testcase no_testcase_installs
 TARGET = ut_keyboardsettings
 QT = core testlib
 
@@ -16,6 +16,3 @@ SOURCES += \
     ut_keyboardsettings.cpp \
     $${TOP_SRCDIR}/src/plugin/keyboardsettings.cpp \
     fake_qgsettings.cpp
-
-target.path = $$INSTALL_BIN
-INSTALLS += target

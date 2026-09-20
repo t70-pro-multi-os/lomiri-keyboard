@@ -4,7 +4,7 @@ TOP_SRCDIR = $$PWD/../../..
 include($${TOP_SRCDIR}/config.pri)
 include(../common-check.pri)
 
-CONFIG += testcase
+CONFIG += testcase no_testcase_installs
 TARGET = ut_text
 QT = core testlib
 
@@ -16,6 +16,3 @@ HEADERS += \
 
 SOURCES += \
     ut_text.cpp
-
-target.path = $$INSTALL_BIN
-INSTALLS += target

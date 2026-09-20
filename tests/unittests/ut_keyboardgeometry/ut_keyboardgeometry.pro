@@ -4,7 +4,7 @@ TOP_SRCDIR = $$PWD/../../..
 include($${TOP_SRCDIR}/config.pri)
 include(../common-check.pri)
 
-CONFIG += testcase
+CONFIG += testcase no_testcase_installs
 TARGET = ut_keyboardgeometry
 QT = core testlib
 
@@ -14,6 +14,3 @@ HEADERS += \
 SOURCES += \
     ut_keyboardgeometry.cpp \
     $${TOP_SRCDIR}/src/plugin/keyboardgeometry.cpp
-
-target.path = $$INSTALL_BIN
-INSTALLS += target

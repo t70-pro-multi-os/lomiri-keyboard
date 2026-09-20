@@ -4,7 +4,7 @@ TOP_SRCDIR = $$PWD/../../..
 include($${TOP_SRCDIR}/config.pri)
 include(../common-check.pri)
 
-CONFIG += testcase
+CONFIG += testcase no_testcase_installs
 TARGET = ut_repeat-backspace
 QT = core testlib gui
 
@@ -20,6 +20,3 @@ HEADERS += \
 SOURCES += \
     wordengineprobe.cpp \
     ut_repeat-backspace.cpp \
-
-target.path = $$INSTALL_BIN
-INSTALLS += target
