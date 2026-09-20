@@ -55,7 +55,6 @@ LOMIRI_KEYBOARD_DATA_DIR = "$${MALIIT_PLUGINS_DATA_DIR}/lomiri-keyboard"
 # on Debian-like multiarch LIBDIR.
 LOMIRI_KEYBOARD_LIB_DIR = "$${PREFIX}/lib/lomiri-keyboard"
 LOMIRI_KEYBOARD_PLUGIN_DIR = "$${LOMIRI_KEYBOARD_LIB_DIR}/plugins"
-LOMIRI_KEYBOARD_TEST_DIR = "/usr/share/maliit/tests/lomiri-keyboard"
 LOMIRI_KEYBOARD_HEADERS_DIR = "$${PREFIX}/include/lomiri-keyboard"
 
 PINYIN_DATA_DIR = "$$system(pkg-config --variable pkgdatadir libpinyin)/data"
