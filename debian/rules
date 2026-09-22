@@ -14,6 +14,7 @@ override_dh_auto_configure:
 	# Qt 6 shadow build to ensure it keeps working
 	dh_auto_configure --builddirectory=build-qt6 --buildsystem=cmake
 	dh_auto_configure --buildsystem=qmake -- -recursive \
+		LIBDIR=/usr/lib/$(DEB_HOST_MULTIARCH) \
 		MALIIT_DEFAULT_PROFILE=lomiri \
 		CONFIG+=debug \
 		CONFIG+=nodoc \
