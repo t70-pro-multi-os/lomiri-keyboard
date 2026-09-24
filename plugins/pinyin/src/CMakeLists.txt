@@ -11,7 +11,7 @@ qt_add_plugin(${PLUGIN_TARGET} SHARED
 )
 
 target_compile_definitions(${PLUGIN_TARGET} PRIVATE
-    PINYIN_DATA_DIR=\"${PINYIN_DATA_DIR}\"
+    PINYIN_DATA_DIR=\"${PINYIN_DATA_DIR}/data\"
 )
 
 target_link_libraries(${PLUGIN_TARGET} PRIVATE
