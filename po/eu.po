@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 10:53+0000\n"
-"PO-Revision-Date: 2026-09-30 16:51+0000\n"
+"PO-Revision-Date: 2026-10-02 22:02+0000\n"
 "Last-Translator: aimar orbe <aimar.orbe@ehu.eus>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/eu/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.dev0\n"
+"X-Generator: Weblate 2026.10\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
@@ -81,7 +81,6 @@ msgid "Bulgarian"
 msgstr "Bulgariera"
 
 #: ../qml/keys/languages.js:23
-#, fuzzy
 msgid "Bengali"
 msgstr "Bengalera"
 
@@ -90,12 +89,16 @@ msgid ""
 "Bengali\n"
 "(Avro)"
 msgstr ""
+"Bengalera\n"
+"(Avro)"
 
 #: ../qml/keys/languages.js:25
 msgid ""
 "Bengali\n"
 "(Probhat)"
 msgstr ""
+"Bengalera\n"
+"(Probhat)"
 
 #: ../qml/keys/languages.js:26
 msgid "Bosnian"
@@ -119,11 +122,11 @@ msgstr "Alemana"
 
 #: ../qml/keys/languages.js:31
 msgid "Emoji"
-msgstr ""
+msgstr "Emoji"
 
 #: ../qml/keys/languages.js:32
 msgid "Greek"
-msgstr ""
+msgstr "Greziera"
 
 #: ../qml/keys/languages.js:33
 msgid "English"
@@ -142,10 +145,12 @@ msgid ""
 "English\n"
 "(Colemak)"
 msgstr ""
+"Ingelesa\n"
+"(Colemak)"
 
 #: ../qml/keys/languages.js:36
 msgid "Esperanto"
-msgstr ""
+msgstr "Esperantoa"
 
 #: ../qml/keys/languages.js:37
 msgid "Spanish"
@@ -153,7 +158,7 @@ msgstr "Gaztelania"
 
 #: ../qml/keys/languages.js:38
 msgid "Persian"
-msgstr ""
+msgstr "Persiera"
 
 #: ../qml/keys/languages.js:39
 msgid "Finnish"
@@ -173,7 +178,7 @@ msgstr ""
 
 #: ../qml/keys/languages.js:42
 msgid "Scottish Gaelic"
-msgstr ""
+msgstr "Eskoziako gaelera"
 
 #: ../qml/keys/languages.js:43
 msgid "Hebrew"
@@ -189,7 +194,7 @@ msgstr "Hungariera"
 
 #: ../qml/keys/languages.js:46
 msgid "Icelandic"
-msgstr ""
+msgstr "Islandiera"
 
 #: ../qml/keys/languages.js:47
 msgid "Italian"
@@ -201,7 +206,7 @@ msgstr "Japoniera"
 
 #: ../qml/keys/languages.js:49
 msgid "Lithuanian"
-msgstr ""
+msgstr "Lituaniera"
 
 #: ../qml/keys/languages.js:50
 msgid "Latvian"
@@ -209,11 +214,11 @@ msgstr "Letoniera"
 
 #: ../qml/keys/languages.js:51
 msgid "Macedonian"
-msgstr ""
+msgstr "Mazedoniera"
 
 #: ../qml/keys/languages.js:52
 msgid "Korean"
-msgstr ""
+msgstr "Koreera"
 
 #: ../qml/keys/languages.js:53
 msgid "Dutch"
@@ -221,7 +226,7 @@ msgstr "Nederlandera"
 
 #: ../qml/keys/languages.js:54
 msgid "Norwegian"
-msgstr ""
+msgstr "Norvegiera"
 
 #: ../qml/keys/languages.js:55
 msgid "Polish"
@@ -233,7 +238,7 @@ msgstr "Portugesa"
 
 #: ../qml/keys/languages.js:57
 msgid "Romanian"
-msgstr ""
+msgstr "Errumaniera"
 
 #: ../qml/keys/languages.js:58
 msgid "Russian"
@@ -241,7 +246,7 @@ msgstr "Errusiera"
 
 #: ../qml/keys/languages.js:59
 msgid "Slovenian"
-msgstr ""
+msgstr "Esloveniera"
 
 #: ../qml/keys/languages.js:60
 msgid "Serbian"
@@ -253,15 +258,15 @@ msgstr "Suediera"
 
 #: ../qml/keys/languages.js:62
 msgid "Thai"
-msgstr ""
+msgstr "Thailandiera"
 
 #: ../qml/keys/languages.js:63
 msgid "Turkish"
-msgstr ""
+msgstr "Turkiera"
 
 #: ../qml/keys/languages.js:64
 msgid "Ukrainian"
-msgstr ""
+msgstr "Ukrainera"
 
 #: ../qml/keys/languages.js:65
 msgid ""
