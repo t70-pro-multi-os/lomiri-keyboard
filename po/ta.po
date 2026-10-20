@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: lomiri-keyboard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-27 10:53+0000\n"
-"PO-Revision-Date: 2026-09-30 16:51+0000\n"
-"Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
+"PO-Revision-Date: 2026-10-22 21:52+0000\n"
+"Last-Translator: Alagirisamy Rengaraj "
+"<ahalyachinnasamy1967@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "keyboard/ta/>\n"
 "Language: ta\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.dev0\n"
+"X-Generator: Weblate 2026.11.dev0\n"
 "X-Launchpad-Export-Date: 2017-04-07 06:31+0000\n"
 
 #: ../qml/ActionsToolbar.qml:56
@@ -30,15 +31,15 @@ msgstr "மீண்டும்செய்"
 
 #: ../qml/ActionsToolbar.qml:58
 msgid "Undo"
-msgstr "செயல்தவிர்"
+msgstr "செயல்நீக்கு"
 
 #: ../qml/ActionsToolbar.qml:73
 msgid "Paste"
-msgstr "ஒட்டு"
+msgstr "ஒட்டவும்"
 
 #: ../qml/ActionsToolbar.qml:74
 msgid "Copy"
-msgstr "நகலெடு"
+msgstr "நகலெடுக்கவும்"
 
 #: ../qml/ActionsToolbar.qml:75
 msgid "Cut"
