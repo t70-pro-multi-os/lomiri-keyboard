@@ -333,6 +333,16 @@ public:
                         q, SIGNAL(opacityChanged(double)));
     }
 
+    void registerLayoutSettings()
+    {
+        QObject::connect(&m_settings, SIGNAL(commandKeysChanged(bool)),
+                        q, SIGNAL(commandKeysChanged(bool)));
+        QObject::connect(&m_settings, SIGNAL(heightScaleChanged(double)),
+                        q, SIGNAL(heightScaleChanged(double)));
+        QObject::connect(&m_settings, SIGNAL(splitKeyboardChanged(bool)),
+                        q, SIGNAL(splitKeyboardChanged(bool)));
+    }
+
     void registerTheme()
     {
         QObject::connect(&m_settings, SIGNAL(themeChanged(QString)),

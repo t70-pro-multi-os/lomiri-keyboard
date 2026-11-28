@@ -1161,7 +1161,15 @@ void AbstractTextEditor::sendKeySequence(const QString &action, const QKeySequen
         const int modifiers = actionSequence[i] & AllModifiers;
         QString text("");
         if (modifiers == Qt::NoModifier || modifiers == Qt::ShiftModifier) {
-            text = QString(QChar(key));
+            // Special keys (Qt::Key_Escape and up) carry no character, apart
+            // from the ones that type one; QChar(key) would cut the key code
+            // to 16 bits and send a control character.
+            if (key < Qt::Key_Escape)
+                text = QString(QChar(key));
+            else if (key == Qt::Key_Tab)
+                text = QStringLiteral("\t");
+            else if (key == Qt::Key_Return || key == Qt::Key_Enter)
+                text = QStringLiteral("\r");
         }
         sendKeyPressAndReleaseEvents(key, static_cast<Qt::KeyboardModifiers>(modifiers), text);
     }

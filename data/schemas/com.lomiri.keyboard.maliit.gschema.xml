@@ -82,6 +82,22 @@
       <range min="0.5" max="1.0"/>
       <default>1.0</default>
     </key>
+    <key name="command-keys" type="b">
+      <summary>Command keys</summary>
+      <description>Show a row of PC keys above the keys: Esc, Tab, Ctrl, Alt, Fn (F1 to F12), Home, End, Page Up, Page Down and the arrows</description>
+      <default>true</default>
+    </key>
+    <key name="height-scale" type="d">
+      <summary>Keyboard height</summary>
+      <description>Scales the height of the keys</description>
+      <range min="0.6" max="1.5"/>
+      <default>1.0</default>
+    </key>
+    <key name="split-keyboard" type="b">
+      <summary>Split keyboard</summary>
+      <description>On a tablet in landscape, split the keys into a left and a right half</description>
+      <default>false</default>
+    </key>
     <key name="theme" type="s">
       <summary>OSK Theme</summary>
       <description>Specifies the theme of the on-screen keyboard</description>

@@ -127,6 +127,7 @@ InputMethod::InputMethod(MAbstractInputMethodHost *host)
     d->registerStayHidden();
     d->registerPluginPaths();
     d->registerOpacity();
+    d->registerLayoutSettings();
     d->registerTheme();
 
     //fire signal so all listeners know what active language is
@@ -675,6 +676,24 @@ double InputMethod::opacity() const
 {
     Q_D(const InputMethod);
     return d->m_settings.opacity();
+}
+
+bool InputMethod::commandKeys() const
+{
+    Q_D(const InputMethod);
+    return d->m_settings.commandKeys();
+}
+
+double InputMethod::heightScale() const
+{
+    Q_D(const InputMethod);
+    return d->m_settings.heightScale();
+}
+
+bool InputMethod::splitKeyboard() const
+{
+    Q_D(const InputMethod);
+    return d->m_settings.splitKeyboard();
 }
 
 const QString InputMethod::theme() const

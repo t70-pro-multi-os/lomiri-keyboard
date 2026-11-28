@@ -62,6 +62,9 @@ public:
     QStringList pluginPaths() const;
     double opacity() const;
     QString theme() const;
+    bool commandKeys() const;
+    double heightScale() const;
+    bool splitKeyboard() const;
 
 Q_SIGNALS:
     void activeLanguageChanged(QString);
@@ -81,6 +84,9 @@ Q_SIGNALS:
     void pluginPathsChanged(QStringList);
     void opacityChanged(double);
     void themeChanged(QString);
+    void commandKeysChanged(bool);
+    void heightScaleChanged(double);
+    void splitKeyboardChanged(bool);
 
 private:
     Q_SLOT void settingUpdated(const QString &key);

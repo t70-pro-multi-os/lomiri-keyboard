@@ -65,6 +65,9 @@ class InputMethod
 
     Q_PROPERTY(double opacity READ opacity NOTIFY opacityChanged)
     Q_PROPERTY(QString theme READ theme NOTIFY themeChanged)
+    Q_PROPERTY(bool commandKeys READ commandKeys NOTIFY commandKeysChanged)
+    Q_PROPERTY(double heightScale READ heightScale NOTIFY heightScaleChanged)
+    Q_PROPERTY(bool splitKeyboard READ splitKeyboard NOTIFY splitKeyboardChanged)
     Q_PROPERTY(QString surroundingLeft READ surroundingLeft)
     Q_PROPERTY(QString surroundingRight READ surroundingRight)
 
@@ -140,6 +143,9 @@ public:
     int cursorPosition() const;
     void setCursorPosition(const int pos);
     double opacity() const;
+    bool commandKeys() const;
+    double heightScale() const;
+    bool splitKeyboard() const;
     const QString theme() const;
 
     QObject* actionKeyOverride() const;
@@ -177,6 +183,9 @@ Q_SIGNALS:
     void preeditChanged(QString preedit);
     void cursorPositionChanged(int cursor_position);
     void opacityChanged(double opacity);
+    void commandKeysChanged(bool commandKeys);
+    void heightScaleChanged(double heightScale);
+    void splitKeyboardChanged(bool splitKeyboard);
     void themeChanged(QString theme);
 
 private:

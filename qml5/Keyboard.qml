@@ -58,6 +58,15 @@ Item {
     property variant input_method: maliit_input_method
     property variant event_handler: maliit_event_handler
 
+    // Command keys row (CommandKeys.qml): Ctrl and Alt are 0 (off), 1 (for
+    // the next key) or 2 (locked).
+    property int ctrlModifier: 0
+    property int altModifier: 0
+    readonly property bool modifierHeld: ctrlModifier > 0 || altModifier > 0
+    // Split layout: the gap between the two halves of the keys.
+    readonly property real splitGap: maliit_input_method.splitKeyboard && landscape && tablet
+                                     ? width * 0.3 : 0
+
     onXChanged: fullScreenItem.reportKeyboardVisibleRect();
     onYChanged: fullScreenItem.reportKeyboardVisibleRect();
     onWidthChanged: fullScreenItem.reportKeyboardVisibleRect();
@@ -94,7 +103,8 @@ Item {
                 }
             }
 
-            return fullScreenItem.height * multiplier + wordRibbon.height + borderTop.height
+            return fullScreenItem.height * multiplier * maliit_input_method.heightScale
+                   + wordRibbon.height + borderTop.height + commandKeys.height
         }
 
         property int keypadHeight: height;
@@ -228,10 +238,22 @@ Item {
                         height: wordRibbon.visible ? 0 : units.gu(UI.top_margin)
                     }
 
+                    CommandKeys {
+                        id: commandKeys
+                        objectName: "commandKeys"
+
+                        anchors.top: borderTop.bottom
+                        width: parent.width
+                        visible: maliit_input_method.commandKeys
+                                 && canvas.layoutId !== "number" && canvas.layoutId !== "telephone"
+                        height: visible ? (fullScreenItem.tablet ? units.gu(UI.tabletWordribbonHeight)
+                                                                 : units.gu(UI.phoneWordribbonHeight)) : 0
+                    }
+
                     KeyboardContainer {
                         id: keypad
 
-                        anchors.top: borderTop.bottom
+                        anchors.top: commandKeys.bottom
                         anchors.bottom: background.bottom
                         anchors.bottomMargin: units.gu(UI.bottom_margin)
                         width: parent.width
@@ -539,6 +561,43 @@ Item {
         if (maliit_input_method.useAudioFeedback) {
             audioFeedback.play()
         }
+    }
+
+    // A key from the command keys row, or a character key while Ctrl or Alt
+    // is held: commit what is being composed, then send the key with its
+    // modifiers ("Esc", "Ctrl+C", "Alt+Left", ...) as a key event.
+    function sendCommandKey(name) {
+        if (maliit_input_method.preedit !== "")
+            event_handler.onKeyReleased("", "commit");
+        var sequence = (ctrlModifier > 0 ? "Ctrl+" : "") + (altModifier > 0 ? "Alt+" : "") + name;
+        event_handler.onKeyReleased(sequence, "keycombo");
+        if (ctrlModifier === 1)
+            ctrlModifier = 0;
+        if (altModifier === 1)
+            altModifier = 0;
+    }
+
+    // The key name for a character typed while Ctrl or Alt is held. Shortcuts
+    // name the Latin key, so the Korean two-set layout's letters map to the
+    // keys they sit on (ㅊ is C, ㅍ is V, ...).
+    readonly property var dubeolsik: ({
+        "ㅂ": "Q", "ㅈ": "W", "ㄷ": "E", "ㄱ": "R", "ㅅ": "T", "ㅛ": "Y", "ㅕ": "U", "ㅑ": "I", "ㅐ": "O", "ㅔ": "P",
+        "ㅁ": "A", "ㄴ": "S", "ㅇ": "D", "ㄹ": "F", "ㅎ": "G", "ㅗ": "H", "ㅓ": "J", "ㅏ": "K", "ㅣ": "L",
+        "ㅋ": "Z", "ㅌ": "X", "ㅊ": "C", "ㅍ": "V", "ㅠ": "B", "ㅜ": "N", "ㅡ": "M",
+        "ㅃ": "Q", "ㅉ": "W", "ㄸ": "E", "ㄲ": "R", "ㅆ": "T", "ㅒ": "O", "ㅖ": "P"
+    })
+    function commandKeyForCharacter(character) {
+        if (character.length !== 1)
+            return "";
+        if (dubeolsik[character] !== undefined)
+            return dubeolsik[character];
+        if (character === " ")
+            return "Space";
+        if (character === "+")
+            return "Plus";
+        if (character === ",")
+            return "Comma";
+        return character.toUpperCase();
     }
 
     function exitSwipeMode() {

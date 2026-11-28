@@ -1,5 +1,6 @@
 usr/share/glib-2.0/schemas/
 usr/share/maliit/plugins/lomiri-keyboard/ActionsToolbar.qml
+usr/share/maliit/plugins/lomiri-keyboard/CommandKeys.qml
 usr/share/maliit/plugins/lomiri-keyboard/FloatingActions.qml
 usr/share/maliit/plugins/lomiri-keyboard/Keyboard.qml
 usr/share/maliit/plugins/lomiri-keyboard/KeyboardContainer.qml

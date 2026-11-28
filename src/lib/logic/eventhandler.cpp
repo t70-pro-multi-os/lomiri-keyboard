@@ -108,6 +108,14 @@ void EventHandler::onKeyReleased(QString label, QString action)
         key.setCommandSequence(label);
         key.setAction(Key::ActionKeySequence);
     }
+    else if (action == "keycombo") {
+        // A key with its modifiers, e.g. "Esc", "Tab", "Ctrl+C", "Alt+Left",
+        // from the command keys row. No label: the editor must not read it
+        // as one of its named actions ("Tab" there means Ctrl+T, new tab).
+        key.setCommandSequence(label);
+        key.setLabel(QString());
+        key.setAction(Key::ActionKeySequence);
+    }
     else
         key.setAction(Key::ActionInsert);
 

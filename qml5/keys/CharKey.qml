@@ -29,6 +29,20 @@ Item {
     width: leftSide || rightSide ? panel.keyWidth * 2 : panel.keyWidth
     height: panel.keyHeight
 
+    transform: Translate {
+        x: {
+            var gap = fullScreenItem.splitGap;
+            if (gap <= 0 || !key.parent)
+                return 0;
+            var middle = key.parent.width / 2;
+            if (key.x + key.width <= middle + 1)
+                return -gap / 2;
+            if (key.x >= middle - 1)
+                return gap / 2;
+            return 0;
+        }
+    }
+
     /* to be set in keyboard layouts */
     property string label: ""
     property string shifted: ""
@@ -323,6 +337,18 @@ Item {
             } else if(!keyMouseArea.swipedOut) {
                 // Read this prior to altering autocaps
                 const keyToSend = valueToSubmit;
+
+                // Ctrl or Alt held on the command keys row: the key goes out
+                // as a shortcut (Ctrl+C), not as text.
+                if (fullScreenItem.modifierHeld && (action === "" || action === "space")) {
+                    const name = fullScreenItem.commandKeyForCharacter(action === "space" ? " " : keyToSend);
+                    if (name !== "") {
+                        if (magnifier.currentlyAssignedKey == key)
+                            magnifier.shown = false;
+                        fullScreenItem.sendCommandKey(name);
+                        return;
+                    }
+                }
                 if (magnifier.currentlyAssignedKey == key) {
                     magnifier.shown = false;
                 }

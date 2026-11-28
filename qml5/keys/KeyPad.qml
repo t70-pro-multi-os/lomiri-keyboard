@@ -36,6 +36,10 @@ Item {
     }
 
     onWidthChanged: calculateKeyWidth()
+    Connections {
+        target: fullScreenItem
+        onSplitGapChanged: calculateKeyWidth()
+    }
     onHeightChanged: calculateKeyHeight();
     onVisibleChanged:
     {
@@ -74,7 +78,8 @@ Item {
             }
         }
 
-        var maxSpaceForKeys = panel.width / maxNrOfKeys;
+        // A split layout keeps a gap between its halves.
+        var maxSpaceForKeys = (panel.width - fullScreenItem.splitGap) / maxNrOfKeys;
 
         panel.keyWidth = maxSpaceForKeys;
     }

@@ -52,6 +52,9 @@ const QLatin1String DISABLE_HEIGHT_KEY = QLatin1String("disableHeight");
 const QLatin1String PLUGIN_PATHS_KEY = QLatin1String("pluginPaths");
 const QLatin1String OPACITY_KEY = QLatin1String("opacity");
 const QLatin1String THEME_KEY = QLatin1String("theme");
+const QLatin1String COMMAND_KEYS_KEY = QLatin1String("commandKeys");
+const QLatin1String HEIGHT_SCALE_KEY = QLatin1String("heightScale");
+const QLatin1String SPLIT_KEYBOARD_KEY = QLatin1String("splitKeyboard");
 
 /*!
  * \brief KeyboardSettings::KeyboardSettings class to load the settings, and
@@ -250,6 +253,33 @@ QString KeyboardSettings::theme() const
 }
 
 /*!
+ * \brief KeyboardSettings::commandKeys returns true if the row of PC keys
+ * (Esc, Tab, Ctrl, Alt, the arrows, ...) is shown above the keys
+ */
+bool KeyboardSettings::commandKeys() const
+{
+    return m_settings->get(COMMAND_KEYS_KEY).toBool();
+}
+
+/*!
+ * \brief KeyboardSettings::heightScale returns the factor the height of the
+ * keys is scaled by
+ */
+double KeyboardSettings::heightScale() const
+{
+    return m_settings->get(HEIGHT_SCALE_KEY).toDouble();
+}
+
+/*!
+ * \brief KeyboardSettings::splitKeyboard returns true if the keys are split
+ * into two halves on a tablet in landscape
+ */
+bool KeyboardSettings::splitKeyboard() const
+{
+    return m_settings->get(SPLIT_KEYBOARD_KEY).toBool();
+}
+
+/*!
  * \brief KeyboardSettings::settingUpdated slot to handle changes in the settings backend
  * A specialized signal is emitted for the affected setting
  * \param key
@@ -306,6 +336,15 @@ void KeyboardSettings::settingUpdated(const QString &key)
         return;
     } else if (key == THEME_KEY) {
         Q_EMIT themeChanged(theme());
+        return;
+    } else if (key == COMMAND_KEYS_KEY) {
+        Q_EMIT commandKeysChanged(commandKeys());
+        return;
+    } else if (key == HEIGHT_SCALE_KEY) {
+        Q_EMIT heightScaleChanged(heightScale());
+        return;
+    } else if (key == SPLIT_KEYBOARD_KEY) {
+        Q_EMIT splitKeyboardChanged(splitKeyboard());
         return;
     }
 
