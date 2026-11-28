@@ -1,3 +1,10 @@
+lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro1) unstable; urgency=medium
+
+  * T70 Pro build on the archive's commit (7a18f357): prediction databases
+    from dictionary modules in /usr/share/lomiri-keyboard/dictionaries.
+
+ -- t70 build <build@localhost>  Sat, 28 Nov 2026 15:17:57 +0900
+
 lomiri-keyboard (1.2.0) unstable; urgency=medium
 
   * Upstream-provided Debian package for lomiri-keyboard. See upstream
