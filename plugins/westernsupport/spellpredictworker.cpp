@@ -105,6 +105,12 @@ void SpellPredictWorker::setLanguage(QString locale, QString pluginPath)
 
     QString dbFileName = "database_"+baseLocale+".db";
     QString fullPath(pluginPath + QDir::separator() + dbFileName);
+
+    // A dictionary module, a package of its own, can give a language a
+    // fuller prediction database than the one built with the plugin.
+    const QString modulePath = QStringLiteral("/usr/share/lomiri-keyboard/dictionaries/") + dbFileName;
+    if (QFile::exists(modulePath))
+        fullPath = modulePath;
     qDebug() << "DB path:" << fullPath.toLatin1().data();
 
     //fallback method when there is a difference between locale and the plugin path ( e.g locale=fr, pluginpath end with fr-ch )
