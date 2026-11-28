@@ -49,15 +49,15 @@ KeyPad {
             anchors.horizontalCenter: parent.horizontalCenter;
             spacing: 0
 
-             HCharKey { label: "ㅁ"; shifted: "ㅁ"; leftSide: true; }
-            HCharKey { label: "ㄴ"; shifted: "ㄴ"; }
-            HCharKey { label: "ㅇ"; shifted: "ㅇ"; }
-            HCharKey { label: "ㄹ"; shifted: "ㄹ"; }
-            HCharKey { label: "ㅎ"; shifted: "ㅎ"; }
-            HCharKey { label: "ㅗ"; shifted: "ㅗ"; }
-            HCharKey { label: "ㅓ"; shifted: "ㅓ"; }
-            HCharKey { label: "ㅏ"; shifted: "ㅏ"; }
-            HCharKey { label: "ㅣ"; shifted: "ㅣ"; rightSide: true; }
+             HCharKey { label: "ㅁ"; shifted: "ㅁ"; extended: ["@", "©"]; extendedShifted: ["@", "©"]; leftSide: true; }
+            HCharKey { label: "ㄴ"; shifted: "ㄴ"; extended: ["#", "№"]; extendedShifted: ["#", "№"]; }
+            HCharKey { label: "ㅇ"; shifted: "ㅇ"; extended: ["$", "₩", "€", "£", "¥"]; extendedShifted: ["$", "₩", "€", "£", "¥"]; }
+            HCharKey { label: "ㄹ"; shifted: "ㄹ"; extended: ["_", "%", "‰"]; extendedShifted: ["_", "%", "‰"]; }
+            HCharKey { label: "ㅎ"; shifted: "ㅎ"; extended: ["&"]; extendedShifted: ["&"]; }
+            HCharKey { label: "ㅗ"; shifted: "ㅗ"; extended: ["-", "–", "—", "·"]; extendedShifted: ["-", "–", "—", "·"]; }
+            HCharKey { label: "ㅓ"; shifted: "ㅓ"; extended: ["+", "±", "="]; extendedShifted: ["+", "±", "="]; }
+            HCharKey { label: "ㅏ"; shifted: "ㅏ"; extended: ["(", "[", "{", "<"]; extendedShifted: ["(", "[", "{", "<"]; }
+            HCharKey { label: "ㅣ"; shifted: "ㅣ"; extended: [")", "]", "}", ">"]; extendedShifted: [")", "]", "}", ">"]; rightSide: true; }
         }
 
         Row {
@@ -65,13 +65,13 @@ KeyPad {
             spacing: 0
 
             ShiftKey {}
-            HCharKey { label: "ㅋ"; shifted: "ㅋ"; }
-            HCharKey { label: "ㅌ"; shifted: "ㅌ"; }
-            HCharKey { label: "ㅊ"; shifted: "ㅊ"; }
-            HCharKey { label: "ㅍ"; shifted: "ㅍ"; }
-            HCharKey { label: "ㅠ"; shifted: "ㅠ"; }
-            HCharKey { label: "ㅜ"; shifted: "ㅜ"; }
-            HCharKey { label: "ㅡ"; shifted: "ㅡ"; }
+            HCharKey { label: "ㅋ"; shifted: "ㅋ"; extended: ["*", "†", "★"]; extendedShifted: ["*", "†", "★"]; }
+            HCharKey { label: "ㅌ"; shifted: "ㅌ"; extended: ["\"", "“", "”", "«", "»"]; extendedShifted: ["\"", "“", "”", "«", "»"]; }
+            HCharKey { label: "ㅊ"; shifted: "ㅊ"; extended: ["'", "‘", "’", "`"]; extendedShifted: ["'", "‘", "’", "`"]; }
+            HCharKey { label: "ㅍ"; shifted: "ㅍ"; extended: [":"]; extendedShifted: [":"]; }
+            HCharKey { label: "ㅠ"; shifted: "ㅠ"; extended: [";"]; extendedShifted: [";"]; }
+            HCharKey { label: "ㅜ"; shifted: "ㅜ"; extended: ["!", "¡"]; extendedShifted: ["!", "¡"]; }
+            HCharKey { label: "ㅡ"; shifted: "ㅡ"; extended: ["?", "¿", "/", "\\", "|", "~", "^"]; extendedShifted: ["?", "¿", "/", "\\", "|", "~", "^"]; }
             HBackspaceKey {}
         }
 
