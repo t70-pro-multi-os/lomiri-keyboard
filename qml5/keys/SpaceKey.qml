@@ -32,8 +32,25 @@ ActionKey {
 
     overridePressArea: true
 
+    // Split layout: the gap in the middle of the screen, in this key's
+    // coordinates (x of its centre and its width).
+    readonly property real splitGap: fullScreenItem.splitGap
+    readonly property real gapCenter: splitGap > 0 && panel ? panel.width / 2 - x : -1
+
+    Rectangle {
+        visible: parent.splitGap > 0
+        x: parent.gapCenter - parent.splitGap / 2
+        width: parent.splitGap
+        y: 0
+        height: parent.height
+        color: fullScreenItem.theme.backgroundColor
+        z: 1
+    }
+
     Label {
         anchors.centerIn: parent
+        anchors.horizontalCenterOffset: parent.splitGap > 0
+            ? (parent.gapCenter - parent.splitGap / 2) / 2 - parent.width / 2 : 0
         anchors.verticalCenterOffset: -parent.rowMargin / 2 - units.gu(0.15)
         font.family: UI.fontFamily
         font.weight: Font.Light

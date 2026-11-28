@@ -65,7 +65,7 @@ Item {
     readonly property bool modifierHeld: ctrlModifier > 0 || altModifier > 0
     // Split layout: the gap between the two halves of the keys.
     readonly property real splitGap: maliit_input_method.splitKeyboard && landscape && tablet
-                                     ? width * 0.3 : 0
+                                     ? width * 0.25 : 0
 
     onXChanged: fullScreenItem.reportKeyboardVisibleRect();
     onYChanged: fullScreenItem.reportKeyboardVisibleRect();

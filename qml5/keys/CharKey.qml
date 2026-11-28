@@ -32,14 +32,26 @@ Item {
     transform: Translate {
         x: {
             var gap = fullScreenItem.splitGap;
-            if (gap <= 0 || !key.parent)
+            var row = key.parent;
+            // key.x: evaluated again once the row has laid the keys out.
+            if (gap <= 0 || !row || key.x < -1e9)
                 return 0;
-            var middle = key.parent.width / 2;
-            if (key.x + key.width <= middle + 1)
-                return -gap / 2;
-            if (key.x >= middle - 1)
-                return gap / 2;
-            return 0;
+            // Rows of keys (a Row: layoutDirection, no columns) split by the
+            // key's place in the row, the first half (rounded up) to the
+            // left. Keys anchored in an Item (the bottom row) stay where they
+            // are; the space bar there leaves the gap itself (SpaceKey).
+            if (typeof row.layoutDirection === "undefined" || typeof row.columns !== "undefined")
+                return 0;
+            var keys = [];
+            for (var i = 0; i < row.children.length; i++) {
+                var child = row.children[i];
+                if (child.visible && child.width > 0)
+                    keys.push(child);
+            }
+            var index = keys.indexOf(key);
+            if (index < 0)
+                return 0;
+            return index < Math.ceil(keys.length / 2) ? -gap / 2 : gap / 2;
         }
     }
 
