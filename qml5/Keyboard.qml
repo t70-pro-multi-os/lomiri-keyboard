@@ -106,9 +106,11 @@ Item {
                 }
             }
 
-            // The digits row makes the keys' area taller, by less than a
-            // row so that the letter keys only get a little shorter.
-            var numberRowScale = keypad.numberRowEnabled ? 1.15 : 1.0
+            // The digits row makes the keys' area taller in portrait, by
+            // less than a row so that the letter keys only get a little
+            // shorter. In landscape, where the keyboard already takes most
+            // of a tablet's height, the rows share the same area.
+            var numberRowScale = keypad.numberRowEnabled && !fullScreenItem.landscape ? 1.15 : 1.0
             return fullScreenItem.height * multiplier * maliit_input_method.heightScale * numberRowScale
                    + wordRibbon.height + borderTop.height + commandKeys.height
         }

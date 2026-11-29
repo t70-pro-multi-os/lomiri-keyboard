@@ -226,7 +226,9 @@ Item {
                 font.pixelSize: fontSize / 3
                 font.weight: Font.Light
                 color: fullScreenItem.theme.annotationFontColor
-                visible: !panel.hideKeyLabels
+                // With the digits row shown, the letters' long-press digits
+                // (q 1, w 2, ...) are not hinted twice.
+                visible: !panel.hideKeyLabels && !(panel.numberRowShown && /^[0-9]$/.test(text))
             }
 
         }
