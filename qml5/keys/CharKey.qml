@@ -85,6 +85,8 @@ Item {
     property alias horizontalSwipe: keyMouseArea.horizontalSwipe
     property alias enabled: keyMouseArea.enabled
     property alias pressTimeout: pressTimer.interval
+    // Where the finger is on the key while it is down.
+    property alias touchX: keyMouseArea.mouseX
     property int annotationXOffset: 0
     property int annotationYOffset: 0
 

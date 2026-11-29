@@ -33,7 +33,16 @@ ActionKey {
 
     overridePressArea: true;
 
+    // A slide to the left selects words to delete (BackspaceSwipe).
+    BackspaceSwipe { id: swipe }
+    onTouchXChanged: {
+        if (currentlyPressed)
+            swipe.moved(touchX);
+    }
+
     onReleased: {
+        if (swipe.released())
+            return;
         if (isPreedit) {
             if (preedit.length > 1){ /* at least 2 length */
                 syllable_preedit = preedit.substring(0,preedit.length - 1);
@@ -59,6 +68,7 @@ ActionKey {
     }
 
     onPressed: {
+        swipe.pressed(touchX);
         if (maliit_input_method.useAudioFeedback)
             audioFeedback.play();
 

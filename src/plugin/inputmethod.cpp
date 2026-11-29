@@ -702,6 +702,12 @@ bool InputMethod::spaceSwipeCursor() const
     return d->m_settings.spaceSwipeCursor();
 }
 
+bool InputMethod::backspaceSwipeDelete() const
+{
+    Q_D(const InputMethod);
+    return d->m_settings.backspaceSwipeDelete();
+}
+
 const QString InputMethod::theme() const
 {
     Q_D(const InputMethod);

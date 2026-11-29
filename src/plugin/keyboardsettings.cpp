@@ -56,6 +56,7 @@ const QLatin1String COMMAND_KEYS_KEY = QLatin1String("commandKeys");
 const QLatin1String HEIGHT_SCALE_KEY = QLatin1String("heightScale");
 const QLatin1String SPLIT_KEYBOARD_KEY = QLatin1String("splitKeyboard");
 const QLatin1String SPACE_SWIPE_CURSOR_KEY = QLatin1String("spaceSwipeCursor");
+const QLatin1String BACKSPACE_SWIPE_DELETE_KEY = QLatin1String("backspaceSwipeDelete");
 
 /*!
  * \brief KeyboardSettings::KeyboardSettings class to load the settings, and
@@ -289,6 +290,14 @@ bool KeyboardSettings::spaceSwipeCursor() const
 }
 
 /*!
+ * \brief KeyboardSettings::backspaceSwipeDelete returns true if sliding left from backspace selects words to delete
+ */
+bool KeyboardSettings::backspaceSwipeDelete() const
+{
+    return m_settings->get(BACKSPACE_SWIPE_DELETE_KEY).toBool();
+}
+
+/*!
  * \brief KeyboardSettings::settingUpdated slot to handle changes in the settings backend
  * A specialized signal is emitted for the affected setting
  * \param key
@@ -357,6 +366,9 @@ void KeyboardSettings::settingUpdated(const QString &key)
         return;
     } else if (key == SPACE_SWIPE_CURSOR_KEY) {
         Q_EMIT spaceSwipeCursorChanged(spaceSwipeCursor());
+        return;
+    } else if (key == BACKSPACE_SWIPE_DELETE_KEY) {
+        Q_EMIT backspaceSwipeDeleteChanged(backspaceSwipeDelete());
         return;
     }
 

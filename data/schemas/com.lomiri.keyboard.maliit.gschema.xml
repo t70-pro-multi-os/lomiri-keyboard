@@ -103,6 +103,11 @@
       <description>Sliding a finger left or right along the space bar moves the text cursor, a character for each step, instead of typing a space</description>
       <default>true</default>
     </key>
+    <key name="backspace-swipe-delete" type="b">
+      <summary>Slide backspace to delete words</summary>
+      <description>Sliding a finger left from the backspace key selects the words before the cursor, a word for each step, and deletes them when the finger lifts; sliding back unselects them</description>
+      <default>true</default>
+    </key>
     <key name="theme" type="s">
       <summary>OSK Theme</summary>
       <description>Specifies the theme of the on-screen keyboard</description>

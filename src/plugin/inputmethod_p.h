@@ -343,6 +343,8 @@ public:
                         q, SIGNAL(splitKeyboardChanged(bool)));
         QObject::connect(&m_settings, SIGNAL(spaceSwipeCursorChanged(bool)),
                         q, SIGNAL(spaceSwipeCursorChanged(bool)));
+        QObject::connect(&m_settings, SIGNAL(backspaceSwipeDeleteChanged(bool)),
+                        q, SIGNAL(backspaceSwipeDeleteChanged(bool)));
     }
 
     void registerTheme()

@@ -77,6 +77,20 @@ void EventHandler::onKeyPressed(QString label, QString action)
     Q_EMIT keyPressed(key);
 }
 
+// The finger left a key without releasing it on the key: for backspace the
+// editor stops repeating it (and deletes nothing more), as when a finger
+// slides off the key.
+void EventHandler::onKeyExited(QString label, QString action)
+{
+    Key key;
+    key.setLabel(label);
+
+    if (action == "backspace")
+        key.setAction(Key::ActionBackspace);
+
+    Q_EMIT keyExited(key);
+}
+
 void EventHandler::onKeyReleased(QString label, QString action)
 {
     Key key;

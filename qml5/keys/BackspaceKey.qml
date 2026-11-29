@@ -21,4 +21,29 @@ ActionKey {
     iconShifted: "erase";
     iconCapsLock: "erase";
     action: "backspace";
+
+    // Pressing starts the editor's backspace (deleted on release, repeated
+    // while held), as CharKey does for it; a slide to the left selects words
+    // to delete instead (BackspaceSwipe).
+    overridePressArea: true
+
+    BackspaceSwipe { id: swipe }
+
+    onPressed: {
+        if (maliit_input_method.useAudioFeedback)
+            audioFeedback.play();
+        if (maliit_input_method.useHapticFeedback)
+            pressEffect.start();
+        swipe.pressed(touchX);
+        event_handler.onKeyPressed("", action);
+    }
+    onTouchXChanged: {
+        if (currentlyPressed)
+            swipe.moved(touchX);
+    }
+    onReleased: {
+        if (swipe.released())
+            return;
+        event_handler.onKeyReleased("", action);
+    }
 }

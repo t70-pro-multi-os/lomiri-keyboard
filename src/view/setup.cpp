@@ -58,5 +58,8 @@ void connectEventHandlerToTextEditor(Logic::EventHandler *event_handler,
 
     QObject::connect(event_handler, SIGNAL(keyReleased(Key)),
                      editor,        SLOT(onKeyReleased(Key)));
+
+    QObject::connect(event_handler, SIGNAL(keyExited(Key)),
+                     editor,        SLOT(onKeyExited(Key)));
 }
 }} // namespace Setup, MaliitKeyboard
