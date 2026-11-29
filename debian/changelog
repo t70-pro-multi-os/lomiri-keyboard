@@ -1,3 +1,10 @@
+lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro7) unstable; urgency=medium
+
+  * Korean: fuzzy, untranslated and missing language names and selection
+    mode strings translated; a typo fixed.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 00:05:00 +0900
+
 lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro6) unstable; urgency=medium
 
   * PC keys row: follows the keyboard height setting, as the letter rows
