@@ -16,6 +16,7 @@
 
 import QtQuick 2.4
 import Lomiri.Components 1.3
+import "keys/"
 import "keys/key_constants.js" as UI
 
 Rectangle {
@@ -29,16 +30,44 @@ Rectangle {
         color: fullScreenItem.theme.backgroundColor
     }
 
+    // The toolbar (setting toolbar) takes the strip when there are no
+    // suggestions; with suggestions a button at the start brings it back
+    // until they change.
+    readonly property bool toolbarEnabled: maliit_input_method.toolbar
+    property bool toolbarRequested: false
+    readonly property int candidates: listView.count
+    onCandidatesChanged: toolbarRequested = false
+
+    ToolbarButton {
+        id: toolbarShow
+        objectName: "toolbarShow"
+        anchors.left: parent.left
+        height: parent.height
+        visible: wordRibbonCanvas.toolbarEnabled && wordRibbonCanvas.candidates > 0
+        iconName: "view-grid-symbolic"
+        onClicked: wordRibbonCanvas.toolbarRequested = true
+    }
+
     ListView {
         id: listView
         objectName: "wordListView"
-        anchors.fill: parent
+        anchors.top: parent.top
+        anchors.bottom: parent.bottom
+        anchors.left: toolbarShow.visible ? toolbarShow.right : parent.left
+        anchors.right: parent.right
+        clip: true
 
         model: maliit_wordribbon
 
         orientation: ListView.Horizontal
         delegate: wordCandidateDelegate
 
+    }
+
+    KeyboardToolbar {
+        anchors.fill: parent
+        visible: wordRibbonCanvas.toolbarEnabled
+                 && (wordRibbonCanvas.candidates === 0 || wordRibbonCanvas.toolbarRequested)
     }
 
     Component {

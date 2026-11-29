@@ -4,6 +4,7 @@ usr/share/maliit/plugins/lomiri-keyboard/CommandKeys.qml
 usr/share/maliit/plugins/lomiri-keyboard/FloatingActions.qml
 usr/share/maliit/plugins/lomiri-keyboard/Keyboard.qml
 usr/share/maliit/plugins/lomiri-keyboard/KeyboardContainer.qml
+usr/share/maliit/plugins/lomiri-keyboard/KeyboardToolbar.qml
 usr/share/maliit/plugins/lomiri-keyboard/NumberRow.qml
 usr/share/maliit/plugins/lomiri-keyboard/WordRibbon.qml
 usr/share/maliit/plugins/lomiri-keyboard/constants.js

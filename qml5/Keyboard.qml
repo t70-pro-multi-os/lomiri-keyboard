@@ -117,7 +117,9 @@ Item {
 
         visible: true
 
-        property bool wordribbon_visible: maliit_word_engine.enabled
+        // The strip also holds the toolbar (KeyboardToolbar), word
+        // suggestions or not.
+        property bool wordribbon_visible: maliit_word_engine.enabled || maliit_input_method.toolbar
         onWordribbon_visibleChanged: fullScreenItem.reportKeyboardVisibleRect();
 
         property bool languageMenuShown: false

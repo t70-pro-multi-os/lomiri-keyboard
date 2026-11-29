@@ -58,6 +58,7 @@ const QLatin1String SPLIT_KEYBOARD_KEY = QLatin1String("splitKeyboard");
 const QLatin1String SPACE_SWIPE_CURSOR_KEY = QLatin1String("spaceSwipeCursor");
 const QLatin1String BACKSPACE_SWIPE_DELETE_KEY = QLatin1String("backspaceSwipeDelete");
 const QLatin1String NUMBER_ROW_KEY = QLatin1String("numberRow");
+const QLatin1String TOOLBAR_KEY = QLatin1String("toolbar");
 
 /*!
  * \brief KeyboardSettings::KeyboardSettings class to load the settings, and
@@ -283,6 +284,15 @@ bool KeyboardSettings::splitKeyboard() const
 }
 
 /*!
+ * \brief KeyboardSettings::setSplitKeyboard sets whether the keys are split
+ * into two halves on a tablet in landscape
+ */
+void KeyboardSettings::setSplitKeyboard(bool split)
+{
+    m_settings->set(SPLIT_KEYBOARD_KEY, QVariant(split));
+}
+
+/*!
  * \brief KeyboardSettings::spaceSwipeCursor returns true if sliding along the space bar moves the text cursor
  */
 bool KeyboardSettings::spaceSwipeCursor() const
@@ -304,6 +314,14 @@ bool KeyboardSettings::backspaceSwipeDelete() const
 bool KeyboardSettings::numberRow() const
 {
     return m_settings->get(NUMBER_ROW_KEY).toBool();
+}
+
+/*!
+ * \brief KeyboardSettings::toolbar returns true if the toolbar is shown in the word suggestions strip
+ */
+bool KeyboardSettings::toolbar() const
+{
+    return m_settings->get(TOOLBAR_KEY).toBool();
 }
 
 /*!
@@ -381,6 +399,9 @@ void KeyboardSettings::settingUpdated(const QString &key)
         return;
     } else if (key == NUMBER_ROW_KEY) {
         Q_EMIT numberRowChanged(numberRow());
+        return;
+    } else if (key == TOOLBAR_KEY) {
+        Q_EMIT toolbarChanged(toolbar());
         return;
     }
 

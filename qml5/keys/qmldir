@@ -7,6 +7,7 @@ ReturnKey 1.0 ReturnKey.qml
 Spacer 1.0 Spacer.qml
 BackspaceKey 1.0 BackspaceKey.qml
 BackspaceSwipe 1.0 BackspaceSwipe.qml
+ToolbarButton 1.0 ToolbarButton.qml
 ExtendedKeysSelector 1.0 ExtendedKeysSelector.qml
 LanguageKey 1.0 LanguageKey.qml
 OneTwoKey 1.0 OneTwoKey.qml

@@ -67,10 +67,11 @@ class InputMethod
     Q_PROPERTY(QString theme READ theme NOTIFY themeChanged)
     Q_PROPERTY(bool commandKeys READ commandKeys NOTIFY commandKeysChanged)
     Q_PROPERTY(double heightScale READ heightScale NOTIFY heightScaleChanged)
-    Q_PROPERTY(bool splitKeyboard READ splitKeyboard NOTIFY splitKeyboardChanged)
+    Q_PROPERTY(bool splitKeyboard READ splitKeyboard WRITE setSplitKeyboard NOTIFY splitKeyboardChanged)
     Q_PROPERTY(bool spaceSwipeCursor READ spaceSwipeCursor NOTIFY spaceSwipeCursorChanged)
     Q_PROPERTY(bool backspaceSwipeDelete READ backspaceSwipeDelete NOTIFY backspaceSwipeDeleteChanged)
     Q_PROPERTY(bool numberRow READ numberRow NOTIFY numberRowChanged)
+    Q_PROPERTY(bool toolbar READ toolbar NOTIFY toolbarChanged)
     Q_PROPERTY(QString surroundingLeft READ surroundingLeft)
     Q_PROPERTY(QString surroundingRight READ surroundingRight)
 
@@ -149,9 +150,11 @@ public:
     bool commandKeys() const;
     double heightScale() const;
     bool splitKeyboard() const;
+    void setSplitKeyboard(bool split);
     bool spaceSwipeCursor() const;
     bool backspaceSwipeDelete() const;
     bool numberRow() const;
+    bool toolbar() const;
     const QString theme() const;
 
     QObject* actionKeyOverride() const;
@@ -195,6 +198,7 @@ Q_SIGNALS:
     void spaceSwipeCursorChanged(bool spaceSwipeCursor);
     void backspaceSwipeDeleteChanged(bool backspaceSwipeDelete);
     void numberRowChanged(bool numberRow);
+    void toolbarChanged(bool toolbar);
     void themeChanged(QString theme);
 
 private:

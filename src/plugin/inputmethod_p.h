@@ -347,6 +347,8 @@ public:
                         q, SIGNAL(backspaceSwipeDeleteChanged(bool)));
         QObject::connect(&m_settings, SIGNAL(numberRowChanged(bool)),
                         q, SIGNAL(numberRowChanged(bool)));
+        QObject::connect(&m_settings, SIGNAL(toolbarChanged(bool)),
+                        q, SIGNAL(toolbarChanged(bool)));
     }
 
     void registerTheme()

@@ -696,6 +696,13 @@ bool InputMethod::splitKeyboard() const
     return d->m_settings.splitKeyboard();
 }
 
+// The toolbar's split button (KeyboardToolbar.qml) switches the setting.
+void InputMethod::setSplitKeyboard(bool split)
+{
+    Q_D(InputMethod);
+    d->m_settings.setSplitKeyboard(split);
+}
+
 bool InputMethod::spaceSwipeCursor() const
 {
     Q_D(const InputMethod);
@@ -712,6 +719,12 @@ bool InputMethod::numberRow() const
 {
     Q_D(const InputMethod);
     return d->m_settings.numberRow();
+}
+
+bool InputMethod::toolbar() const
+{
+    Q_D(const InputMethod);
+    return d->m_settings.toolbar();
 }
 
 const QString InputMethod::theme() const

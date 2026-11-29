@@ -113,6 +113,11 @@
       <description>Show the digits 1 to 0 above the letters (letter layouts of languages written in Latin letters, and Korean); a long press on a digit gives the symbol of its key with Shift first</description>
       <default>true</default>
     </key>
+    <key name="toolbar" type="b">
+      <summary>Toolbar</summary>
+      <description>Show a toolbar in the word suggestions strip when there are no suggestions: keyboard settings, paste, the cursor pad, the split layout and hiding the keyboard</description>
+      <default>true</default>
+    </key>
     <key name="theme" type="s">
       <summary>OSK Theme</summary>
       <description>Specifies the theme of the on-screen keyboard</description>
