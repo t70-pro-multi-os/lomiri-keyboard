@@ -48,6 +48,9 @@ Item {
     // ... and it is shown, above the letters.
     readonly property bool numberRowShown: numberRowEnabled && state === "CHARACTERS"
 
+    // The layout may be split (KeyPad.splitAllowed).
+    readonly property bool splitAllowed: internal.activeKeypad === null || internal.activeKeypad.splitAllowed !== false
+
     // Android's keyboard arrangement for tablets (setting tablet-layout):
     // every letter layout (KeyPad.arrangeForTablet, which leaves a layout of
     // another shape as it is) and the symbols pages

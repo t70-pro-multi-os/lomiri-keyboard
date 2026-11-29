@@ -64,10 +64,11 @@ Item {
     property int altModifier: 0
     readonly property bool modifierHeld: ctrlModifier > 0 || altModifier > 0
     // Split layout: the gap between the two halves of the keys. Letter
-    // layouts only: the number and phone pads and the emoji grid stay whole.
+    // layouts only: the number and phone pads, the emoji grid and the
+    // Japanese kana pad (KeyPad.splitAllowed) stay whole.
     readonly property real splitGap: maliit_input_method.splitKeyboard && landscape && tablet
                                      && canvas.layoutId !== "number" && canvas.layoutId !== "telephone"
-                                     && maliit_input_method.activeLanguage !== "emoji"
+                                     && maliit_input_method.activeLanguage !== "emoji" && keypad.splitAllowed
                                      ? width * 0.25 : 0
 
     onXChanged: fullScreenItem.reportKeyboardVisibleRect();

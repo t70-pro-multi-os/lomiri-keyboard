@@ -22,6 +22,8 @@ import "keys/"
 KeyPad {
     // No digits row above: the kana pad is no letter rows (and has its own digits).
     numberRowAllowed: false
+    // Nor split: the pad's wide keys do not fit beside the gap.
+    splitAllowed: false
     anchors.fill: parent
 
     content: c1

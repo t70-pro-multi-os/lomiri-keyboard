@@ -34,6 +34,9 @@ Item {
     // digits' keys (Zhuyin) or that is no letter layout (the kana pad) says
     // false.
     property bool numberRowAllowed: typeof(content.numberOfRows) == 'undefined'
+    // The split layout may split this layout's rows (the Japanese kana pad's
+    // wide keys say no).
+    property bool splitAllowed: true
 
     Column {
         id: c1
@@ -95,7 +98,7 @@ Item {
         var shift = r3.children[0] && r3.children[0].action === "shift" ? r3.children[0] : null;
         if (!backspace || backspace.action !== "backspace")
             return;
-        var symbols = null, language = null, enter = null, space = null, url = null, chars = [];
+        var symbols = null, language = null, enter = null, space = null, others = [], chars = [];
         for (var i = 0; i < bottom.children.length; i++) {
             var k = bottom.children[i];
             if (k.gapCenter !== undefined)
@@ -106,10 +109,10 @@ Item {
                 language = k;
             else if (k.action === "return")
                 enter = k;
-            else if (k.label !== undefined && k.label.length > 1)
-                url = k;
-            else if (k.label !== undefined && k.label.length === 1)
+            else if (k.label !== undefined && k.label.length === 1 && !k.action)
                 chars.push(k);
+            else
+                others.push(k); // .com, Persian's zero-width non-joiner, ...
         }
         if (!symbols || !language || !enter || !space)
             return;
@@ -150,13 +153,17 @@ Item {
         var symbols2 = symbolsKeyComponent.createObject(bottom);
         symbols2.height = Qt.binding(full);
         symbols2.anchors.right = hide.left;
-        if (url)
-            url.anchors.right = symbols2.left;
+        // Keys of the bottom row other than letters and marks (.com, ...)
+        // stay there, in their order, between the space bar and ?123.
+        for (i = others.length - 1; i >= 0; i--) {
+            others[i].anchors.left = undefined;
+            others[i].anchors.right = i === others.length - 1 ? symbols2.left : others[i + 1].left;
+        }
         var emoji = emojiKeyComponent.createObject(bottom);
         emoji.height = Qt.binding(full);
         emoji.anchors.left = language.right;
         space.anchors.left = emoji.right;
-        space.anchors.right = url ? url.left : symbols2.left;
+        space.anchors.right = others.length > 0 ? others[0].left : symbols2.left;
         fitRows = true;
     }
 
