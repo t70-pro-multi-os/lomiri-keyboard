@@ -257,8 +257,11 @@ Item {
                         width: parent.width
                         visible: maliit_input_method.commandKeys
                                  && canvas.layoutId !== "number" && canvas.layoutId !== "telephone"
+                        // Scaled by the keyboard height setting as the
+                        // letter rows are (it stayed at its height).
                         height: visible ? (fullScreenItem.tablet ? units.gu(UI.tabletWordribbonHeight)
-                                                                 : units.gu(UI.phoneWordribbonHeight)) : 0
+                                                                 : units.gu(UI.phoneWordribbonHeight))
+                                          * maliit_input_method.heightScale : 0
                     }
 
                     KeyboardContainer {
@@ -266,7 +269,10 @@ Item {
 
                         anchors.top: commandKeys.bottom
                         anchors.bottom: background.bottom
-                        anchors.bottomMargin: units.gu(UI.bottom_margin)
+                        // Scaled with the keys, so that the keys' height and
+                        // the PC keys row's both follow the height setting
+                        // in the same ratio.
+                        anchors.bottomMargin: units.gu(UI.bottom_margin) * maliit_input_method.heightScale
                         width: parent.width
                         hideKeyLabels: fullScreenItem.cursorSwipe
 

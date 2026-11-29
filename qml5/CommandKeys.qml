@@ -83,12 +83,22 @@ Item {
                     border.width: fullScreenItem.theme.keyBorderEnabled ? units.dp(1) : 0
                     border.color: fullScreenItem.theme.actionKeyBorderColor
 
+                    // The label grows with the row's height (the keyboard
+                    // height setting); a longer one (Home, PgUp) shrinks
+                    // only as far as it must to fit the key's width.
                     Text {
-                        anchors.centerIn: parent
+                        objectName: "commandKeyLabel"
+                        anchors.fill: parent
+                        anchors.leftMargin: units.dp(3)
+                        anchors.rightMargin: units.dp(3)
+                        horizontalAlignment: Text.AlignHCenter
+                        verticalAlignment: Text.AlignVCenter
                         text: cell.spec.label
                         color: fullScreenItem.theme.fontColor
                         font.family: UI.fontFamily
-                        font.pixelSize: Math.min(parent.height * 0.45, parent.width * 0.3)
+                        font.pixelSize: parent.height * 0.45
+                        fontSizeMode: Text.HorizontalFit
+                        minimumPixelSize: units.dp(8)
                         font.weight: Font.Light
                     }
                     // A held modifier is underlined, a locked one boxed.
