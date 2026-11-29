@@ -1,3 +1,13 @@
+lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro5) unstable; urgency=medium
+
+  * Every keyboard language: symbols pages with its currency, script
+    punctuation and digits (Bengali and Persian on the shared pages),
+    the digits row and the tablet arrangement for every letter layout,
+    Gboard's long-press symbols on the letter keys.
+  * Scottish Gaelic: w's long press (unquoted ŵ).
+
+ -- t70 build <build@localhost>  Sun, 29 Nov 2026 18:00:00 +0900
+
 lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro4) unstable; urgency=medium
 
   * Tablet arrangement as Android's keyboard has it on tablets (backspace
