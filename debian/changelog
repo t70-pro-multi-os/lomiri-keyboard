@@ -1,3 +1,15 @@
+lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro3) unstable; urgency=medium
+
+  * Symbol key: switch the page on release (after ?123, ABC, the next
+    ?123 took no tap).
+  * Symbols pages as Gboard lays them out (?123, =\<), ₩ with Korean,
+    related symbols on long press, 가나다 back to Korean letters.
+  * Language key: a tap switches at once (the first one too), 한/영 on
+    the key with two languages; the language's own name on the space bar.
+  * Emoji from the enter key's long press and the toolbar.
+
+ -- t70 build <build@localhost>  Sun, 29 Nov 2026 14:00:00 +0900
+
 lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro2) unstable; urgency=medium
 
   * Korean 2-set layout: Gboard's long-press symbols on every key.
