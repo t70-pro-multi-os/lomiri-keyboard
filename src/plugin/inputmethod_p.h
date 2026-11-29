@@ -341,6 +341,8 @@ public:
                         q, SIGNAL(heightScaleChanged(double)));
         QObject::connect(&m_settings, SIGNAL(splitKeyboardChanged(bool)),
                         q, SIGNAL(splitKeyboardChanged(bool)));
+        QObject::connect(&m_settings, SIGNAL(spaceSwipeCursorChanged(bool)),
+                        q, SIGNAL(spaceSwipeCursorChanged(bool)));
     }
 
     void registerTheme()

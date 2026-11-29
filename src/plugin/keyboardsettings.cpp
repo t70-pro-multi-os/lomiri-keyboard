@@ -55,6 +55,7 @@ const QLatin1String THEME_KEY = QLatin1String("theme");
 const QLatin1String COMMAND_KEYS_KEY = QLatin1String("commandKeys");
 const QLatin1String HEIGHT_SCALE_KEY = QLatin1String("heightScale");
 const QLatin1String SPLIT_KEYBOARD_KEY = QLatin1String("splitKeyboard");
+const QLatin1String SPACE_SWIPE_CURSOR_KEY = QLatin1String("spaceSwipeCursor");
 
 /*!
  * \brief KeyboardSettings::KeyboardSettings class to load the settings, and
@@ -280,6 +281,14 @@ bool KeyboardSettings::splitKeyboard() const
 }
 
 /*!
+ * \brief KeyboardSettings::spaceSwipeCursor returns true if sliding along the space bar moves the text cursor
+ */
+bool KeyboardSettings::spaceSwipeCursor() const
+{
+    return m_settings->get(SPACE_SWIPE_CURSOR_KEY).toBool();
+}
+
+/*!
  * \brief KeyboardSettings::settingUpdated slot to handle changes in the settings backend
  * A specialized signal is emitted for the affected setting
  * \param key
@@ -345,6 +354,9 @@ void KeyboardSettings::settingUpdated(const QString &key)
         return;
     } else if (key == SPLIT_KEYBOARD_KEY) {
         Q_EMIT splitKeyboardChanged(splitKeyboard());
+        return;
+    } else if (key == SPACE_SWIPE_CURSOR_KEY) {
+        Q_EMIT spaceSwipeCursorChanged(spaceSwipeCursor());
         return;
     }
 

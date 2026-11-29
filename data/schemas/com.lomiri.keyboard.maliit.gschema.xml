@@ -98,6 +98,11 @@
       <description>On a tablet in landscape, split the keys into a left and a right half</description>
       <default>false</default>
     </key>
+    <key name="space-swipe-cursor" type="b">
+      <summary>Slide the space bar to move the cursor</summary>
+      <description>Sliding a finger left or right along the space bar moves the text cursor, a character for each step, instead of typing a space</description>
+      <default>true</default>
+    </key>
     <key name="theme" type="s">
       <summary>OSK Theme</summary>
       <description>Specifies the theme of the on-screen keyboard</description>

@@ -696,6 +696,12 @@ bool InputMethod::splitKeyboard() const
     return d->m_settings.splitKeyboard();
 }
 
+bool InputMethod::spaceSwipeCursor() const
+{
+    Q_D(const InputMethod);
+    return d->m_settings.spaceSwipeCursor();
+}
+
 const QString InputMethod::theme() const
 {
     Q_D(const InputMethod);

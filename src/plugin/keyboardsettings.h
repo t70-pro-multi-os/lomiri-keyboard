@@ -65,6 +65,7 @@ public:
     bool commandKeys() const;
     double heightScale() const;
     bool splitKeyboard() const;
+    bool spaceSwipeCursor() const;
 
 Q_SIGNALS:
     void activeLanguageChanged(QString);
@@ -87,6 +88,7 @@ Q_SIGNALS:
     void commandKeysChanged(bool);
     void heightScaleChanged(double);
     void splitKeyboardChanged(bool);
+    void spaceSwipeCursorChanged(bool);
 
 private:
     Q_SLOT void settingUpdated(const QString &key);

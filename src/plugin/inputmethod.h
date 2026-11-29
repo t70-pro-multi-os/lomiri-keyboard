@@ -68,6 +68,7 @@ class InputMethod
     Q_PROPERTY(bool commandKeys READ commandKeys NOTIFY commandKeysChanged)
     Q_PROPERTY(double heightScale READ heightScale NOTIFY heightScaleChanged)
     Q_PROPERTY(bool splitKeyboard READ splitKeyboard NOTIFY splitKeyboardChanged)
+    Q_PROPERTY(bool spaceSwipeCursor READ spaceSwipeCursor NOTIFY spaceSwipeCursorChanged)
     Q_PROPERTY(QString surroundingLeft READ surroundingLeft)
     Q_PROPERTY(QString surroundingRight READ surroundingRight)
 
@@ -146,6 +147,7 @@ public:
     bool commandKeys() const;
     double heightScale() const;
     bool splitKeyboard() const;
+    bool spaceSwipeCursor() const;
     const QString theme() const;
 
     QObject* actionKeyOverride() const;
@@ -186,6 +188,7 @@ Q_SIGNALS:
     void commandKeysChanged(bool commandKeys);
     void heightScaleChanged(double heightScale);
     void splitKeyboardChanged(bool splitKeyboard);
+    void spaceSwipeCursorChanged(bool spaceSwipeCursor);
     void themeChanged(QString theme);
 
 private:

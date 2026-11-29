@@ -21,6 +21,7 @@ import "key_constants.js" as UI
 import "languages.js" as Languages
 
 ActionKey {
+    id: spaceBar
     label: " ";
     shifted: " ";
 
@@ -61,11 +62,40 @@ ActionKey {
         visible: !panel.hideKeyLabels
     }
 
+    // Sliding along the space bar moves the cursor a character for each
+    // step, as on Android's keyboards (setting space-swipe-cursor); the key
+    // then types no space. Holding it without moving turns the keyboard into
+    // the cursor pad, as before.
+    property bool sliding: false
+    property real slideX: 0
+    readonly property real slideStart: units.gu(1.5)
+    readonly property real slideStep: units.gu(1.2)
+
+    function slideTo(x) {
+        if (!sliding) {
+            if (!maliit_input_method.spaceSwipeCursor || Math.abs(x - slideX) < slideStart)
+                return;
+            sliding = true;
+            fullScreenItem.commitPreedit();
+            slideX += x > slideX ? slideStart - slideStep : slideStep - slideStart;
+        }
+        while (x <= slideX - slideStep) {
+            fullScreenItem.sendLeftKey();
+            slideX -= slideStep;
+        }
+        while (x >= slideX + slideStep) {
+            fullScreenItem.sendRightKey();
+            slideX += slideStep;
+        }
+    }
+
     MouseArea {
         id: swipeArea
         anchors.fill: parent
 
         onPressAndHold: {
+            if (spaceBar.sliding)
+                return;
             fullScreenItem.prevSwipePositionX = mouseX
             fullScreenItem.prevSwipePositionY = mouseY
             fullScreenItem.cursorSwipe = true
@@ -75,23 +105,39 @@ ActionKey {
         onPressed: {
             fullScreenItem.keyFeedback();
             spaceKey.currentlyPressed = true
+            spaceBar.sliding = false
+            spaceBar.slideX = mouseX
             fullScreenItem.timerSwipe.stop()
         }
         onReleased: {
             if (fullScreenItem.cursorSwipe) {
                 fullScreenItem.timerSwipe.restart()
+            } else if (spaceBar.sliding) {
+                spaceBar.sliding = false
+                spaceBar.currentlyPressed = false
             } else {
                 spaceKey.currentlyPressed = false
+                if (fullScreenItem.modifierHeld) {
+                    // Ctrl or Alt held on the command keys row: Ctrl+Space.
+                    fullScreenItem.sendCommandKey("Space")
+                    return
+                }
                 event_handler.onKeyReleased("", "space")
                 if (switchBackFromSymbols && panel.state === "SYMBOLS") {
                     panel.state = "CHARACTERS"
                 }
             }
         }
+        onCanceled: {
+            spaceBar.sliding = false
+            spaceBar.currentlyPressed = false
+        }
 
         onMouseXChanged: {
             if (fullScreenItem.cursorSwipe) {
                 fullScreenItem.processSwipe(mouseX, mouseY);
+            } else if (pressed) {
+                spaceBar.slideTo(mouseX);
             }
         }
     }
