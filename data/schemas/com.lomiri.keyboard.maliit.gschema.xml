@@ -118,6 +118,11 @@
       <description>Show a toolbar in the word suggestions strip when there are no suggestions: keyboard settings, paste, the cursor pad, the split layout and hiding the keyboard</description>
       <default>true</default>
     </key>
+    <key name="tablet-layout" type="b">
+      <summary>Tablet layout</summary>
+      <description>On a tablet, arrange the keys as Android's keyboard does on tablets: backspace at the end of the first row, enter at the end of the second, Shift at both ends of the third with comma and full stop, and a symbols key and a hide-keyboard key at the right of the bottom row</description>
+      <default>true</default>
+    </key>
     <key name="theme" type="s">
       <summary>OSK Theme</summary>
       <description>Specifies the theme of the on-screen keyboard</description>

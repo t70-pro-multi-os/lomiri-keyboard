@@ -56,8 +56,9 @@ Item {
             // of keys has its middle key across the centre, and moving both
             // halves by half the gap left that key half inside it. The keys
             // at the ends of a row are twice as wide to the outside (leftSide,
-            // rightSide), which is not part of what is drawn.
-            var half = Math.ceil(keys.length / 2);
+            // rightSide), which is not part of what is drawn. A row whose
+            // keys have splitSide set (the tablet arrangement) splits there.
+            var half = key.splitHalf(keys);
             var center = row.parent.width / 2;
             if (index < half) {
                 var last = keys[half - 1];
@@ -68,6 +69,21 @@ Item {
             var firstLeft = row.x + first.x + (first.leftSide ? panel.keyWidth : 0);
             return center + gap / 2 - firstLeft;
         }
+    }
+
+    // Split layout: the half of its row the key goes to, -1 left, 1 right;
+    // 0 (all keys of the row) for the first half rounded up to the left.
+    property int splitSide: 0
+    function splitHalf(keys) {
+        var marked = false, left = 0;
+        for (var i = 0; i < keys.length; i++) {
+            if (keys[i].splitSide) {
+                marked = true;
+                if (keys[i].splitSide < 0)
+                    left++;
+            }
+        }
+        return marked ? left : Math.ceil(keys.length / 2);
     }
 
     /* to be set in keyboard layouts */

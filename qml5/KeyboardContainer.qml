@@ -49,6 +49,17 @@ Item {
     // ... and it is shown, above the letters.
     readonly property bool numberRowShown: numberRowEnabled && state === "CHARACTERS"
 
+    // Android's keyboard arrangement for tablets (setting tablet-layout):
+    // the same layouts (KeyPad.arrangeForTablet) and the symbols pages
+    // (Keyboard_symbols_tablet.qml). Switching it reloads the keys.
+    readonly property bool tabletArrangement: maliit_input_method.tabletLayout && fullScreenItem.tablet
+        && (canvas.layoutId === "freetext" || canvas.layoutId === "email" || canvas.layoutId === "url")
+        && numberRowLanguages.indexOf(maliit_input_method.activeLanguage) >= 0
+    onTabletArrangementChanged: {
+        characterKeypadLoader.active = false;
+        characterKeypadLoader.active = true;
+    }
+
     state: "CHARACTERS"
 
     function closeExtendedKeys()
@@ -117,7 +128,12 @@ Item {
         property Item activeKeypad: characterKeypadLoader.item
         property string characterKeypadSource: loadLayout(maliit_input_method.contentType,
                                                           maliit_input_method.activeLanguage)
-        property string symbolKeypadSource: activeKeypad ? activeKeypad.symbols : ""
+        property string symbolKeypadSource: {
+            var symbols = activeKeypad ? activeKeypad.symbols : "";
+            if (panel.tabletArrangement && symbols === "languages/Keyboard_symbols.qml")
+                return "languages/Keyboard_symbols_tablet.qml";
+            return symbols;
+        }
 
         onCharacterKeypadSourceChanged: {
             panel.state = "CHARACTERS";

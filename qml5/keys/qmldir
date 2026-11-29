@@ -8,6 +8,8 @@ Spacer 1.0 Spacer.qml
 BackspaceKey 1.0 BackspaceKey.qml
 BackspaceSwipe 1.0 BackspaceSwipe.qml
 ToolbarButton 1.0 ToolbarButton.qml
+HideKey 1.0 HideKey.qml
+EmojiKey 1.0 EmojiKey.qml
 ExtendedKeysSelector 1.0 ExtendedKeysSelector.qml
 LanguageKey 1.0 LanguageKey.qml
 OneTwoKey 1.0 OneTwoKey.qml

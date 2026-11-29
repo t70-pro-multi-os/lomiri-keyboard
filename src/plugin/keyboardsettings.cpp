@@ -59,6 +59,7 @@ const QLatin1String SPACE_SWIPE_CURSOR_KEY = QLatin1String("spaceSwipeCursor");
 const QLatin1String BACKSPACE_SWIPE_DELETE_KEY = QLatin1String("backspaceSwipeDelete");
 const QLatin1String NUMBER_ROW_KEY = QLatin1String("numberRow");
 const QLatin1String TOOLBAR_KEY = QLatin1String("toolbar");
+const QLatin1String TABLET_LAYOUT_KEY = QLatin1String("tabletLayout");
 
 /*!
  * \brief KeyboardSettings::KeyboardSettings class to load the settings, and
@@ -325,6 +326,14 @@ bool KeyboardSettings::toolbar() const
 }
 
 /*!
+ * \brief KeyboardSettings::tabletLayout returns true if the keys are arranged for a tablet
+ */
+bool KeyboardSettings::tabletLayout() const
+{
+    return m_settings->get(TABLET_LAYOUT_KEY).toBool();
+}
+
+/*!
  * \brief KeyboardSettings::settingUpdated slot to handle changes in the settings backend
  * A specialized signal is emitted for the affected setting
  * \param key
@@ -402,6 +411,9 @@ void KeyboardSettings::settingUpdated(const QString &key)
         return;
     } else if (key == TOOLBAR_KEY) {
         Q_EMIT toolbarChanged(toolbar());
+        return;
+    } else if (key == TABLET_LAYOUT_KEY) {
+        Q_EMIT tabletLayoutChanged(tabletLayout());
         return;
     }
 

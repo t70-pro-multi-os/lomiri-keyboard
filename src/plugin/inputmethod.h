@@ -72,6 +72,7 @@ class InputMethod
     Q_PROPERTY(bool backspaceSwipeDelete READ backspaceSwipeDelete NOTIFY backspaceSwipeDeleteChanged)
     Q_PROPERTY(bool numberRow READ numberRow NOTIFY numberRowChanged)
     Q_PROPERTY(bool toolbar READ toolbar NOTIFY toolbarChanged)
+    Q_PROPERTY(bool tabletLayout READ tabletLayout NOTIFY tabletLayoutChanged)
     Q_PROPERTY(QString surroundingLeft READ surroundingLeft)
     Q_PROPERTY(QString surroundingRight READ surroundingRight)
 
@@ -155,6 +156,7 @@ public:
     bool backspaceSwipeDelete() const;
     bool numberRow() const;
     bool toolbar() const;
+    bool tabletLayout() const;
     const QString theme() const;
 
     QObject* actionKeyOverride() const;
@@ -199,6 +201,7 @@ Q_SIGNALS:
     void backspaceSwipeDeleteChanged(bool backspaceSwipeDelete);
     void numberRowChanged(bool numberRow);
     void toolbarChanged(bool toolbar);
+    void tabletLayoutChanged(bool tabletLayout);
     void themeChanged(QString theme);
 
 private:

@@ -727,6 +727,12 @@ bool InputMethod::toolbar() const
     return d->m_settings.toolbar();
 }
 
+bool InputMethod::tabletLayout() const
+{
+    Q_D(const InputMethod);
+    return d->m_settings.tabletLayout();
+}
+
 const QString InputMethod::theme() const
 {
     Q_D(const InputMethod);

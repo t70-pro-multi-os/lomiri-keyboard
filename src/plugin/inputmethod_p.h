@@ -349,6 +349,8 @@ public:
                         q, SIGNAL(numberRowChanged(bool)));
         QObject::connect(&m_settings, SIGNAL(toolbarChanged(bool)),
                         q, SIGNAL(toolbarChanged(bool)));
+        QObject::connect(&m_settings, SIGNAL(tabletLayoutChanged(bool)),
+                        q, SIGNAL(tabletLayoutChanged(bool)));
     }
 
     void registerTheme()

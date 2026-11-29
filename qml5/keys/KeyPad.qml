@@ -24,6 +24,10 @@ Item {
     property var content: c1
     property string symbols: "languages/Keyboard_symbols.qml"
     property bool capsLock: false
+    // The key width makes every row fit, wider keys (Shift, Backspace,
+    // Enter) included, instead of the longest row's number of keys filling
+    // the width: the tablet arrangement, whose rows end in wider keys.
+    property bool fitRows: false
 
     Column {
         id: c1
@@ -31,8 +35,111 @@ Item {
 
     Component.onCompleted:
     {
+        arrangeForTablet();
         calculateKeyWidth();
         calculateKeyHeight();
+    }
+
+    // Keys the tablet arrangement adds.
+    Component { id: shiftKeyComponent; ShiftKey {} }
+    Component { id: symbolsKeyComponent; SymbolShiftKey {} }
+    Component { id: hideKeyComponent; HideKey {} }
+    Component { id: emojiKeyComponent; EmojiKey {} }
+    Component {
+        id: apostropheKeyComponent
+        CharKey { label: "'"; shifted: "\""; extended: ["\"", "‘", "’", "`"]; extendedShifted: ["'", "“", "”", "`"] }
+    }
+
+    // Android's keyboard arrangement for tablets (setting tablet-layout, a
+    // tablet, the letter layouts of languages written in Latin letters and
+    // Korean; KeyboardContainer.tabletArrangement), made from the layout's
+    // own keys, so every such layout gets it with its letters and long-press
+    // symbols:
+    //   q w e r t y u i o p ⌫
+    //   a s d f g h j k l ' ⏎        (no ' with Korean)
+    //   ⇧ z x c v b n m , . ⇧        (the layout's , . or @ . or / .)
+    //   ?123 🌐 ☺ [space] (.com) ?123 ▼
+    // Split, the halves part between t and y, g and h, b and n. A layout
+    // not made of three rows of keys and a bottom row like that is left as
+    // it is.
+    function arrangeForTablet() {
+        if (!panel.tabletArrangement || !keyPadRoot.parent
+                || keyPadRoot.parent.objectName !== "characterKeyPadLoader"
+                || typeof(content.numberOfRows) != 'undefined')
+            return;
+        var rows = content.children;
+        if (rows.length !== 4)
+            return;
+        var isRow = function(r) { return typeof(r.layoutDirection) != 'undefined' && typeof(r.columns) == 'undefined'; };
+        var r1 = rows[0], r2 = rows[1], r3 = rows[2], bottom = rows[3];
+        if (!isRow(r1) || !isRow(r2) || !isRow(r3) || isRow(bottom))
+            return;
+        var shift = r3.children[0], backspace = r3.children[r3.children.length - 1];
+        if (!shift || shift.action !== "shift" || !backspace || backspace.action !== "backspace")
+            return;
+        var symbols = null, language = null, enter = null, space = null, url = null, chars = [];
+        for (var i = 0; i < bottom.children.length; i++) {
+            var k = bottom.children[i];
+            if (k.gapCenter !== undefined)
+                space = k;
+            else if (k.action === "symbols")
+                symbols = k;
+            else if (k.action === "language")
+                language = k;
+            else if (k.action === "return")
+                enter = k;
+            else if (k.label !== undefined && k.label.length > 1)
+                url = k;
+            else if (k.label !== undefined && k.label.length === 1)
+                chars.push(k);
+        }
+        if (!symbols || !language || !enter || !space)
+            return;
+
+        var letters1 = r1.children.length, letters2 = r2.children.length;
+        var intoRow = function(key, row) {
+            key.anchors.left = undefined;
+            key.anchors.right = undefined;
+            key.height = Qt.binding(function() { return panel.keyHeight; });
+            key.parent = row;
+        };
+        var rowKeys = [r1, r2, r3];
+        for (var r = 0; r < rowKeys.length; r++) {
+            for (var j = 0; j < rowKeys[r].children.length; j++) {
+                rowKeys[r].children[j].leftSide = false;
+                rowKeys[r].children[j].rightSide = false;
+            }
+        }
+        backspace.parent = r1;
+        if (maliit_input_method.activeLanguage !== "ko")
+            apostropheKeyComponent.createObject(r2);
+        intoRow(enter, r2);
+        for (i = 0; i < chars.length; i++)
+            intoRow(chars[i], r3);
+        shiftKeyComponent.createObject(r3);
+        var sides = function(row, left) {
+            for (var n = 0; n < row.children.length; n++)
+                row.children[n].splitSide = n < left ? -1 : 1;
+        };
+        sides(r1, Math.ceil(letters1 / 2));
+        sides(r2, Math.ceil(letters2 / 2));
+        sides(r3, Math.ceil(r3.children.length / 2));
+
+        var full = function() { return bottom.height; };
+        var hide = hideKeyComponent.createObject(bottom);
+        hide.height = Qt.binding(full);
+        hide.anchors.right = bottom.right;
+        var symbols2 = symbolsKeyComponent.createObject(bottom);
+        symbols2.height = Qt.binding(full);
+        symbols2.anchors.right = hide.left;
+        if (url)
+            url.anchors.right = symbols2.left;
+        var emoji = emojiKeyComponent.createObject(bottom);
+        emoji.height = Qt.binding(full);
+        emoji.anchors.left = language.right;
+        space.anchors.left = emoji.right;
+        space.anchors.right = url ? url.left : symbols2.left;
+        fitRows = true;
     }
 
     onWidthChanged: calculateKeyWidth()
@@ -84,9 +191,16 @@ Item {
 
         var gap = fullScreenItem.splitGap;
         if (gap > 0 && typeof(content.maxNrOfKeys) == 'undefined') {
-            var splitWidth = splitKeyWidth((panel.width - gap) / 2);
+            var splitWidth = rowsKeyWidth((panel.width - gap) / 2, true);
             if (splitWidth > 0) {
                 panel.keyWidth = splitWidth;
+                return;
+            }
+        }
+        if (fitRows) {
+            var fitWidth = rowsKeyWidth(panel.width, false);
+            if (fitWidth > 0) {
+                panel.keyWidth = fitWidth;
                 return;
             }
         }
@@ -97,10 +211,10 @@ Item {
         panel.keyWidth = maxSpaceForKeys;
     }
 
-    // Split layout: the widest key with which each half of each row (split
-    // as CharKey splits it, the first half rounded up) fits in halfSpace,
-    // wider keys (Shift, Backspace) included.
-    function splitKeyWidth(halfSpace) {
+    // The widest key with which each row fits in space, wider keys (Shift,
+    // Backspace) included; split, each half of each row (split as CharKey
+    // splits it) in half the space the gap leaves.
+    function rowsKeyWidth(space, split) {
         var best = -1;
         for (var i = 0; i < numberOfRows() - 1; ++i) {
             var row = content.children[i];
@@ -111,8 +225,17 @@ Item {
                 if (row.children[j].visible)
                     items.push(row.children[j]);
             }
-            var half = Math.ceil(items.length / 2);
-            var parts = [items.slice(0, half), items.slice(half)];
+            var marked = false, half = 0;
+            for (j = 0; j < items.length; j++) {
+                if (items[j].splitSide) {
+                    marked = true;
+                    if (items[j].splitSide < 0)
+                        half++;
+                }
+            }
+            if (!marked)
+                half = Math.ceil(items.length / 2);
+            var parts = split ? [items.slice(0, half), items.slice(half)] : [items];
             for (var p = 0; p < parts.length; p++) {
                 var keys = 0;
                 var extra = 0;
@@ -131,7 +254,7 @@ Item {
                     }
                 }
                 if (keys > 0) {
-                    var width = (halfSpace - extra) / keys;
+                    var width = (space - extra) / keys;
                     if (best < 0 || width < best)
                         best = width;
                 }

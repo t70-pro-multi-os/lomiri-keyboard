@@ -70,6 +70,7 @@ public:
     bool backspaceSwipeDelete() const;
     bool numberRow() const;
     bool toolbar() const;
+    bool tabletLayout() const;
 
 Q_SIGNALS:
     void activeLanguageChanged(QString);
@@ -96,6 +97,7 @@ Q_SIGNALS:
     void backspaceSwipeDeleteChanged(bool);
     void numberRowChanged(bool);
     void toolbarChanged(bool);
+    void tabletLayoutChanged(bool);
 
 private:
     Q_SLOT void settingUpdated(const QString &key);
