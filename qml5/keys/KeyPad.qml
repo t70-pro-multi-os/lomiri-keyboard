@@ -15,6 +15,7 @@
  */
 
 import QtQuick 2.4
+import "locale_symbols.js" as Locale
 
 Item {
     id: keyPadRoot
@@ -28,6 +29,11 @@ Item {
     // Enter) included, instead of the longest row's number of keys filling
     // the width: the tablet arrangement, whose rows end in wider keys.
     property bool fitRows: false
+    // The digits row may go above this layout's keys (setting number-row):
+    // a layout of rows of keys; one whose first row already holds the
+    // digits' keys (Zhuyin) or that is no letter layout (the kana pad) says
+    // false.
+    property bool numberRowAllowed: typeof(content.numberOfRows) == 'undefined'
 
     Column {
         id: c1
@@ -51,31 +57,43 @@ Item {
     }
 
     // Android's keyboard arrangement for tablets (setting tablet-layout, a
-    // tablet, the letter layouts of languages written in Latin letters and
-    // Korean; KeyboardContainer.tabletArrangement), made from the layout's
-    // own keys, so every such layout gets it with its letters and long-press
-    // symbols:
+    // tablet; KeyboardContainer.tabletArrangement), made from the layout's
+    // own keys, so every letter layout gets it with its letters and
+    // long-press symbols, whatever its script:
     //   q w e r t y u i o p ⌫
-    //   a s d f g h j k l ' ⏎        (no ' with Korean)
-    //   ⇧ z x c v b n m , . ⇧        (the layout's , . or @ . or / .)
+    //   a s d f g h j k l ' ⏎        (' with Latin letters only)
+    //   ⇧ z x c v b n m , . ⇧        (the layout's , . or @ . or / .; the
+    //                                  Shift keys where the layout has one)
     //   ?123 🌐 ☺ [space] (.com) ?123 ▼
-    // Split, the halves part between t and y, g and h, b and n. A layout
-    // not made of three rows of keys and a bottom row like that is left as
-    // it is.
+    // Layouts with four rows of letters (Thai, Zhuyin) end the first row in
+    // backspace, the second in enter, the last one as above. Right-to-left
+    // scripts (Arabic, Persian, Hebrew) keep their keys' order and the
+    // action keys where Android's keyboard has them, at the right. Split,
+    // the halves part between t and y, g and h, b and n (the middle of each
+    // row). A layout not made of rows of keys above a bottom row, the last
+    // row ending in backspace, is left as it is.
     function arrangeForTablet() {
         if (!panel.tabletArrangement || !keyPadRoot.parent
                 || keyPadRoot.parent.objectName !== "characterKeyPadLoader"
                 || typeof(content.numberOfRows) != 'undefined')
             return;
         var rows = content.children;
-        if (rows.length !== 4)
+        if (rows.length < 4)
             return;
         var isRow = function(r) { return typeof(r.layoutDirection) != 'undefined' && typeof(r.columns) == 'undefined'; };
-        var r1 = rows[0], r2 = rows[1], r3 = rows[2], bottom = rows[3];
-        if (!isRow(r1) || !isRow(r2) || !isRow(r3) || isRow(bottom))
+        var letterRows = [];
+        for (var lr = 0; lr < rows.length - 1; lr++) {
+            if (!isRow(rows[lr]))
+                return;
+            letterRows.push(rows[lr]);
+        }
+        var r1 = letterRows[0], r2 = letterRows[1], r3 = letterRows[letterRows.length - 1];
+        var bottom = rows[rows.length - 1];
+        if (isRow(bottom))
             return;
-        var shift = r3.children[0], backspace = r3.children[r3.children.length - 1];
-        if (!shift || shift.action !== "shift" || !backspace || backspace.action !== "backspace")
+        var backspace = r3.children[r3.children.length - 1];
+        var shift = r3.children[0] && r3.children[0].action === "shift" ? r3.children[0] : null;
+        if (!backspace || backspace.action !== "backspace")
             return;
         var symbols = null, language = null, enter = null, space = null, url = null, chars = [];
         for (var i = 0; i < bottom.children.length; i++) {
@@ -103,20 +121,20 @@ Item {
             key.height = Qt.binding(function() { return panel.keyHeight; });
             key.parent = row;
         };
-        var rowKeys = [r1, r2, r3];
-        for (var r = 0; r < rowKeys.length; r++) {
-            for (var j = 0; j < rowKeys[r].children.length; j++) {
-                rowKeys[r].children[j].leftSide = false;
-                rowKeys[r].children[j].rightSide = false;
+        for (var r = 0; r < letterRows.length; r++) {
+            for (var j = 0; j < letterRows[r].children.length; j++) {
+                letterRows[r].children[j].leftSide = false;
+                letterRows[r].children[j].rightSide = false;
             }
         }
         backspace.parent = r1;
-        if (maliit_input_method.activeLanguage !== "ko")
+        if (Locale.isLatin(maliit_input_method.activeLanguage))
             apostropheKeyComponent.createObject(r2);
         intoRow(enter, r2);
         for (i = 0; i < chars.length; i++)
             intoRow(chars[i], r3);
-        shiftKeyComponent.createObject(r3);
+        if (shift)
+            shiftKeyComponent.createObject(r3);
         var sides = function(row, left) {
             for (var n = 0; n < row.children.length; n++)
                 row.children[n].splitSide = n < left ? -1 : 1;

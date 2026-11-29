@@ -36,25 +36,25 @@ Item {
 
     property Item lastKeyPressed // Used for determining double click validity in PressArea
 
-    // The digits row above the letters (setting number-row): letter layouts
-    // of the languages written in Latin letters, and Korean.
-    readonly property var numberRowLanguages: ["az", "bs", "ca", "cs", "da", "de", "en", "en-colemak",
-        "en@dv", "eo", "es", "fi", "fr", "fr-ch", "gd", "hr", "hu", "is", "it", "ko", "lt", "lv", "nb",
-        "nl", "pl", "pt", "ro", "sl", "sv", "tr", "vi"]
-    // The layout has it (the keyboard is that much taller, the symbols
-    // pages too, so that its height stays when switching to them) ...
+    // The digits row above the letters (setting number-row): every letter
+    // layout whose keypad allows it (KeyPad.numberRowAllowed; not the
+    // Japanese kana pad or Zhuyin, whose first row is the digits' keys, nor
+    // the emoji grid). The layout has it (the keyboard is that much taller,
+    // the symbols pages too, so that its height stays when switching to
+    // them) ...
     readonly property bool numberRowEnabled: maliit_input_method.numberRow
         && (canvas.layoutId === "freetext" || canvas.layoutId === "email" || canvas.layoutId === "url")
-        && numberRowLanguages.indexOf(maliit_input_method.activeLanguage) >= 0
+        && internal.activeKeypad !== null && internal.activeKeypad.numberRowAllowed === true
     // ... and it is shown, above the letters.
     readonly property bool numberRowShown: numberRowEnabled && state === "CHARACTERS"
 
     // Android's keyboard arrangement for tablets (setting tablet-layout):
-    // the same layouts (KeyPad.arrangeForTablet) and the symbols pages
+    // every letter layout (KeyPad.arrangeForTablet, which leaves a layout of
+    // another shape as it is) and the symbols pages
     // (Keyboard_symbols_tablet.qml). Switching it reloads the keys.
     readonly property bool tabletArrangement: maliit_input_method.tabletLayout && fullScreenItem.tablet
         && (canvas.layoutId === "freetext" || canvas.layoutId === "email" || canvas.layoutId === "url")
-        && numberRowLanguages.indexOf(maliit_input_method.activeLanguage) >= 0
+        && maliit_input_method.activeLanguage !== "emoji"
     onTabletArrangementChanged: {
         characterKeypadLoader.active = false;
         characterKeypadLoader.active = true;

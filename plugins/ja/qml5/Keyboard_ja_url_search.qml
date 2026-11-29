@@ -20,6 +20,8 @@ import keys 1.0
 import "keys/"
 
 KeyPad {
+    // No digits row above: the kana pad is no letter rows (and has its own digits).
+    numberRowAllowed: false
     anchors.fill: parent
 
     content: c1

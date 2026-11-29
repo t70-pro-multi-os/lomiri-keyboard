@@ -18,6 +18,8 @@ import QtQuick 2.0
 import keys 1.0
 
 KeyPad {
+    // No digits row above: the first row is the digits' keys (Zhuyin).
+    numberRowAllowed: false
     anchors.fill: parent
 
     content: c1

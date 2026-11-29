@@ -16,13 +16,18 @@
 
 import QtQuick 2.4
 import "keys/"
+import "keys/locale_symbols.js" as L
 
 // The digits 1 to 0 above the letters (setting number-row), as Android's
 // keyboards have them; a long press gives the symbol of the digit's key
 // with Shift on a PC keyboard first (1 !, 2 @, 3 #, ...), shown in the
-// key's corner. Keys of the layout's width, split like the layout's rows.
+// key's corner, or the script's own digit first where it has one (Arabic,
+// Persian, Bengali, Thai; locale_symbols.js). Keys of the layout's width,
+// split like the layout's rows.
 Row {
     id: numberRow
+
+    readonly property string lang: maliit_input_method.activeLanguage
 
     // A digit ends what is being composed: a Korean syllable or a word
     // goes out with the digit after it, as the Korean layout's own
@@ -35,14 +40,14 @@ Row {
         }
     }
 
-    CharKey { label: "1"; shifted: "1"; extended: ["!", "¹", "½", "⅓", "¼", "⅛"]; extendedShifted: extended; leftSide: true; allowPreeditHandler: true; preeditHandler: digitHandler }
-    CharKey { label: "2"; shifted: "2"; extended: ["@", "²", "⅔"]; extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
-    CharKey { label: "3"; shifted: "3"; extended: ["#", "³", "¾", "⅜"]; extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
-    CharKey { label: "4"; shifted: "4"; extended: ["$", "⁴", "₩", "€", "£", "¥"]; extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
-    CharKey { label: "5"; shifted: "5"; extended: ["%", "⅝", "‰"]; extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
-    CharKey { label: "6"; shifted: "6"; extended: ["^"]; extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
-    CharKey { label: "7"; shifted: "7"; extended: ["&", "⅞"]; extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
-    CharKey { label: "8"; shifted: "8"; extended: ["*", "∞"]; extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
-    CharKey { label: "9"; shifted: "9"; extended: ["("]; extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
-    CharKey { label: "0"; shifted: "0"; extended: [")", "ⁿ", "∅"]; extendedShifted: extended; rightSide: true; allowPreeditHandler: true; preeditHandler: digitHandler }
+    CharKey { label: "1"; shifted: "1"; extended: L.digitVariants(numberRow.lang, 1, ["!", "¹", "½", "⅓", "¼", "⅛"]); extendedShifted: extended; leftSide: true; allowPreeditHandler: true; preeditHandler: digitHandler }
+    CharKey { label: "2"; shifted: "2"; extended: L.digitVariants(numberRow.lang, 2, ["@", "²", "⅔"]); extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
+    CharKey { label: "3"; shifted: "3"; extended: L.digitVariants(numberRow.lang, 3, ["#", "³", "¾", "⅜"]); extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
+    CharKey { label: "4"; shifted: "4"; extended: L.digitVariants(numberRow.lang, 4, ["$", "⁴", "₩", "€", "£", "¥"]); extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
+    CharKey { label: "5"; shifted: "5"; extended: L.digitVariants(numberRow.lang, 5, ["%", "⅝", "‰"]); extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
+    CharKey { label: "6"; shifted: "6"; extended: L.digitVariants(numberRow.lang, 6, ["^"]); extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
+    CharKey { label: "7"; shifted: "7"; extended: L.digitVariants(numberRow.lang, 7, ["&", "⅞"]); extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
+    CharKey { label: "8"; shifted: "8"; extended: L.digitVariants(numberRow.lang, 8, ["*", "∞"]); extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
+    CharKey { label: "9"; shifted: "9"; extended: L.digitVariants(numberRow.lang, 9, ["("]); extendedShifted: extended; allowPreeditHandler: true; preeditHandler: digitHandler }
+    CharKey { label: "0"; shifted: "0"; extended: L.digitVariants(numberRow.lang, 0, [")", "ⁿ", "∅"]); extendedShifted: extended; rightSide: true; allowPreeditHandler: true; preeditHandler: digitHandler }
 }
