@@ -40,7 +40,8 @@ Item {
             // key's place in the row, the first half (rounded up) to the
             // left. Keys anchored in an Item (the bottom row) stay where they
             // are; the space bar there leaves the gap itself (SpaceKey).
-            if (typeof row.layoutDirection === "undefined" || typeof row.columns !== "undefined")
+            if (typeof row.layoutDirection === "undefined" || typeof row.columns !== "undefined"
+                    || !row.parent)
                 return 0;
             var keys = [];
             for (var i = 0; i < row.children.length; i++) {
@@ -51,7 +52,21 @@ Item {
             var index = keys.indexOf(key);
             if (index < 0)
                 return 0;
-            return index < Math.ceil(keys.length / 2) ? -gap / 2 : gap / 2;
+            // Each half moves up to the gap's edge: a row with an odd number
+            // of keys has its middle key across the centre, and moving both
+            // halves by half the gap left that key half inside it. The keys
+            // at the ends of a row are twice as wide to the outside (leftSide,
+            // rightSide), which is not part of what is drawn.
+            var half = Math.ceil(keys.length / 2);
+            var center = row.parent.width / 2;
+            if (index < half) {
+                var last = keys[half - 1];
+                var lastRight = row.x + last.x + last.width - (last.rightSide ? panel.keyWidth : 0);
+                return center - gap / 2 - lastRight;
+            }
+            var first = keys[half];
+            var firstLeft = row.x + first.x + (first.leftSide ? panel.keyWidth : 0);
+            return center + gap / 2 - firstLeft;
         }
     }
 
