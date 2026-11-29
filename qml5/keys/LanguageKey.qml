@@ -16,12 +16,44 @@
 
 import QtQuick 2.4
 
+import "languages.js" as Languages
+
+// The language key, as on Android's keyboards: a tap switches at once, to
+// the language used before if it is still enabled, otherwise to the next
+// enabled one (the first tap too: nothing was used before then); a long
+// press opens the language menu. With two languages it shows the switch
+// ("한/영", or the language it switches to), with more the globe. Emoji has
+// its own ways in (the enter key's long press, the toolbar) and is left
+// out of the switching.
 ActionKey {
     iconNormal: "language-chooser";
     iconShifted: "language-chooser";
     iconCapsLock: "language-chooser";
 
     property bool held: false;
+
+    readonly property var typingLanguages: {
+        var enabled = maliit_input_method.enabledLanguages || [];
+        var languages = [];
+        for (var i = 0; i < enabled.length; i++) {
+            if (enabled[i] !== "emoji" && languages.indexOf(enabled[i]) < 0)
+                languages.push(enabled[i]);
+        }
+        return languages;
+    }
+    readonly property string switchTarget: {
+        var active = maliit_input_method.activeLanguage;
+        var previous = maliit_input_method.previousLanguage;
+        if (previous && previous !== active && typingLanguages.indexOf(previous) >= 0)
+            return previous;
+        if (typingLanguages.length === 0)
+            return active;
+        // From emoji (not in the list) this is the first language.
+        return typingLanguages[(typingLanguages.indexOf(active) + 1) % typingLanguages.length];
+    }
+
+    label: typingLanguages.length === 2 ? Languages.switchLabel(typingLanguages, switchTarget) : ""
+    shifted: label
 
     padding: 0
 
@@ -46,10 +78,11 @@ ActionKey {
             return;
         }
 
-        if (maliit_input_method.previousLanguage && maliit_input_method.previousLanguage != maliit_input_method.activeLanguage) {
-            maliit_input_method.activeLanguage = maliit_input_method.previousLanguage
+        if (switchTarget !== maliit_input_method.activeLanguage) {
+            maliit_input_method.activeLanguage = switchTarget;
         } else {
-            canvas.languageMenuShown = true
+            // One language only: nothing to switch to.
+            canvas.languageMenuShown = true;
         }
     }
 

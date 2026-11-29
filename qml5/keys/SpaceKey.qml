@@ -57,7 +57,9 @@ ActionKey {
         font.weight: Font.Light
         font.pixelSize: parent.fontSize * 0.6
         opacity: UI.spaceOpacity
-        text: Languages.languageIdToName(maliit_input_method.activeLanguage)
+        // The active language in its own name, faintly (한국어, English);
+        // arrows while a slide moves the cursor.
+        text: spaceBar.sliding ? "‹   ›" : Languages.languageIdToNativeName(maliit_input_method.activeLanguage)
         horizontalAlignment: Text.AlignHCenter
         visible: !panel.hideKeyLabels
     }
@@ -82,11 +84,19 @@ ActionKey {
         while (x <= slideX - slideStep) {
             fullScreenItem.sendLeftKey();
             slideX -= slideStep;
+            stepFeedback();
         }
         while (x >= slideX + slideStep) {
             fullScreenItem.sendRightKey();
             slideX += slideStep;
+            stepFeedback();
         }
+    }
+
+    // A light tick for each character the cursor moves (vibration setting).
+    function stepFeedback() {
+        if (maliit_input_method.useHapticFeedback)
+            pressEffect.start();
     }
 
     MouseArea {

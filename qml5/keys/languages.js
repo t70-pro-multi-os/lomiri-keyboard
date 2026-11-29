@@ -70,3 +70,46 @@ function languageIdToName(languageId)
     // fallback
     return languageId.charAt(0).toUpperCase() + languageId.slice(1);
 }
+
+// A language's name in itself, for the space bar (as Android's keyboards
+// show it): "한국어", "English", "Deutsch". Languages not listed get their
+// name as languageIdToName() gives it.
+function languageIdToNativeName(languageId)
+{
+    var names = {
+        "az": "Azərbaycan", "be": "Беларуская", "bg": "Български", "bn": "বাংলা", "bs": "Bosanski",
+        "ca": "Català", "cs": "Čeština", "da": "Dansk", "de": "Deutsch", "el": "Ελληνικά",
+        "en": "English", "en@dv": "English (Dvorak)", "en-colemak": "English (Colemak)",
+        "eo": "Esperanto", "es": "Español", "fa": "فارسی", "fi": "Suomi", "fr": "Français",
+        "fr-ch": "Français (Suisse)", "gd": "Gàidhlig", "he": "עברית", "hr": "Hrvatski",
+        "hu": "Magyar", "is": "Íslenska", "it": "Italiano", "ja": "日本語", "ka": "ქართული",
+        "ko": "한국어", "lt": "Lietuvių", "lv": "Latviešu", "mk": "Македонски", "nb": "Norsk bokmål",
+        "nl": "Nederlands", "pl": "Polski", "pt": "Português", "ro": "Română", "ru": "Русский",
+        "sl": "Slovenščina", "sr": "Српски", "sv": "Svenska", "th": "ไทย", "tr": "Türkçe",
+        "uk": "Українська", "vi": "Tiếng Việt", "zh-hans": "中文 (拼音)", "zh-hant": "中文 (注音)"
+    };
+    if (names[languageId] !== undefined)
+        return names[languageId];
+    return languageIdToName(languageId);
+}
+
+// A language's short name for the language key: "한", "EN", "DE", ...
+function languageIdToShortName(languageId)
+{
+    var names = { "ko": "한", "ja": "あ", "zh-hans": "拼", "zh-hant": "注", "ru": "РУ", "uk": "УК",
+                  "be": "БЕ", "bg": "БГ", "mk": "МК", "sr": "СР", "el": "ΕΛ", "he": "עב", "ar": "ع",
+                  "fa": "فا", "th": "ไท", "ka": "ქა" };
+    if (names[languageId] !== undefined)
+        return names[languageId];
+    return languageId.slice(0, 2).toUpperCase();
+}
+
+// The language key's label with two languages: "한/영" for Korean and
+// English (the name Korean keyboards give that key), otherwise the short
+// name of the language a tap switches to.
+function switchLabel(languages, target)
+{
+    if (languages.length === 2 && languages.indexOf("ko") >= 0 && languages.indexOf("en") >= 0)
+        return "한/영";
+    return languageIdToShortName(target);
+}
