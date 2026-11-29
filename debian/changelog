@@ -1,3 +1,18 @@
+lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro2) unstable; urgency=medium
+
+  * Korean 2-set layout: Gboard's long-press symbols on every key.
+  * Split layout: each half up to the gap (no key left in it), keys sized
+    to fit beside it, the space bar split; letter layouts only.
+  * Space bar: slide to move the cursor (setting space-swipe-cursor).
+  * Backspace: slide left to select words, delete them on release
+    (setting backspace-swipe-delete).
+  * Number row above the letters, symbols on long press (setting
+    number-row).
+  * Toolbar in the suggestions strip: settings, paste, cursor pad, split,
+    hide (setting toolbar).
+
+ -- t70 build <build@localhost>  Sun, 29 Nov 2026 12:30:00 +0900
+
 lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro1) unstable; urgency=medium
 
   * T70 Pro build on the archive's commit (7a18f357): prediction databases
