@@ -31,7 +31,15 @@ ActionKey {
 
         if (maliit_input_method.useHapticFeedback)
             pressEffect.start();
+    }
 
+    // The page switches when the finger lifts: switched on the press, the
+    // key's page went away under the finger, and the key, still holding
+    // that touch, took no tap the next time its page came back (?123 then
+    // ABC then ?123 again did nothing).
+    onReleased: {
+        if (swipedOut)
+            return;
         if (panel.state == "CHARACTERS")
             panel.state = "SYMBOLS";
         else

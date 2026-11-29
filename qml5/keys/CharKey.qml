@@ -87,6 +87,8 @@ Item {
     property alias pressTimeout: pressTimer.interval
     // Where the finger is on the key while it is down.
     property alias touchX: keyMouseArea.mouseX
+    // The finger slid down out of the key (to swipe the keyboard away).
+    property alias swipedOut: keyMouseArea.swipedOut
     property int annotationXOffset: 0
     property int annotationYOffset: 0
 
