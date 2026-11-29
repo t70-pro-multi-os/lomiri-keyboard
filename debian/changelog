@@ -1,3 +1,12 @@
+lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro6) unstable; urgency=medium
+
+  * PC keys row: follows the keyboard height setting, as the letter rows
+    do; its labels grow with it.
+  * Japanese: the 記号 key opens the symbols pages; the kana pad is not
+    split.
+
+ -- t70 build <build@localhost>  Sun, 29 Nov 2026 22:00:00 +0900
+
 lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro5) unstable; urgency=medium
 
   * Every keyboard language: symbols pages with its currency, script
