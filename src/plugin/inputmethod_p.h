@@ -345,6 +345,8 @@ public:
                         q, SIGNAL(spaceSwipeCursorChanged(bool)));
         QObject::connect(&m_settings, SIGNAL(backspaceSwipeDeleteChanged(bool)),
                         q, SIGNAL(backspaceSwipeDeleteChanged(bool)));
+        QObject::connect(&m_settings, SIGNAL(numberRowChanged(bool)),
+                        q, SIGNAL(numberRowChanged(bool)));
     }
 
     void registerTheme()

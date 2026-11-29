@@ -106,7 +106,10 @@ Item {
                 }
             }
 
-            return fullScreenItem.height * multiplier * maliit_input_method.heightScale
+            // The digits row makes the keys' area taller, by less than a
+            // row so that the letter keys only get a little shorter.
+            var numberRowScale = keypad.numberRowEnabled ? 1.15 : 1.0
+            return fullScreenItem.height * multiplier * maliit_input_method.heightScale * numberRowScale
                    + wordRibbon.height + borderTop.height + commandKeys.height
         }
 

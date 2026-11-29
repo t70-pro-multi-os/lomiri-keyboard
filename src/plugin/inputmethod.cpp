@@ -708,6 +708,12 @@ bool InputMethod::backspaceSwipeDelete() const
     return d->m_settings.backspaceSwipeDelete();
 }
 
+bool InputMethod::numberRow() const
+{
+    Q_D(const InputMethod);
+    return d->m_settings.numberRow();
+}
+
 const QString InputMethod::theme() const
 {
     Q_D(const InputMethod);

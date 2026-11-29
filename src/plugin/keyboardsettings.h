@@ -67,6 +67,7 @@ public:
     bool splitKeyboard() const;
     bool spaceSwipeCursor() const;
     bool backspaceSwipeDelete() const;
+    bool numberRow() const;
 
 Q_SIGNALS:
     void activeLanguageChanged(QString);
@@ -91,6 +92,7 @@ Q_SIGNALS:
     void splitKeyboardChanged(bool);
     void spaceSwipeCursorChanged(bool);
     void backspaceSwipeDeleteChanged(bool);
+    void numberRowChanged(bool);
 
 private:
     Q_SLOT void settingUpdated(const QString &key);

@@ -38,7 +38,11 @@ Item {
     onWidthChanged: calculateKeyWidth()
     Connections {
         target: fullScreenItem
-        onSplitGapChanged: calculateKeyWidth()
+        function onSplitGapChanged() { calculateKeyWidth(); }
+    }
+    Connections {
+        target: panel
+        function onNumberRowShownChanged() { calculateKeyHeight(); }
     }
     onHeightChanged: calculateKeyHeight();
     onVisibleChanged:
@@ -141,6 +145,12 @@ Item {
         if (!keyPadRoot.visible || !keyPadRoot.parent) {
             return;
         }
-        panel.keyHeight = panel.height / numberOfRows();
+        panel.keyHeight = panel.height / (numberOfRows() + (hasNumberRow() ? 1 : 0));
+    }
+
+    // The character keys get the digits row above them (NumberRow in
+    // KeyboardContainer), which takes a row's height of the keys' area.
+    function hasNumberRow() {
+        return panel.numberRowShown && keyPadRoot.parent && keyPadRoot.parent.objectName === "characterKeyPadLoader";
     }
 }

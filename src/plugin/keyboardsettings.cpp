@@ -57,6 +57,7 @@ const QLatin1String HEIGHT_SCALE_KEY = QLatin1String("heightScale");
 const QLatin1String SPLIT_KEYBOARD_KEY = QLatin1String("splitKeyboard");
 const QLatin1String SPACE_SWIPE_CURSOR_KEY = QLatin1String("spaceSwipeCursor");
 const QLatin1String BACKSPACE_SWIPE_DELETE_KEY = QLatin1String("backspaceSwipeDelete");
+const QLatin1String NUMBER_ROW_KEY = QLatin1String("numberRow");
 
 /*!
  * \brief KeyboardSettings::KeyboardSettings class to load the settings, and
@@ -298,6 +299,14 @@ bool KeyboardSettings::backspaceSwipeDelete() const
 }
 
 /*!
+ * \brief KeyboardSettings::numberRow returns true if the digits row is shown above the letters
+ */
+bool KeyboardSettings::numberRow() const
+{
+    return m_settings->get(NUMBER_ROW_KEY).toBool();
+}
+
+/*!
  * \brief KeyboardSettings::settingUpdated slot to handle changes in the settings backend
  * A specialized signal is emitted for the affected setting
  * \param key
@@ -369,6 +378,9 @@ void KeyboardSettings::settingUpdated(const QString &key)
         return;
     } else if (key == BACKSPACE_SWIPE_DELETE_KEY) {
         Q_EMIT backspaceSwipeDeleteChanged(backspaceSwipeDelete());
+        return;
+    } else if (key == NUMBER_ROW_KEY) {
+        Q_EMIT numberRowChanged(numberRow());
         return;
     }
 

@@ -36,6 +36,19 @@ Item {
 
     property Item lastKeyPressed // Used for determining double click validity in PressArea
 
+    // The digits row above the letters (setting number-row): letter layouts
+    // of the languages written in Latin letters, and Korean.
+    readonly property var numberRowLanguages: ["az", "bs", "ca", "cs", "da", "de", "en", "en-colemak",
+        "en@dv", "eo", "es", "fi", "fr", "fr-ch", "gd", "hr", "hu", "is", "it", "ko", "lt", "lv", "nb",
+        "nl", "pl", "pt", "ro", "sl", "sv", "tr", "vi"]
+    // The layout has it (the keyboard is that much taller, the symbols
+    // pages too, so that its height stays when switching to them) ...
+    readonly property bool numberRowEnabled: maliit_input_method.numberRow
+        && (canvas.layoutId === "freetext" || canvas.layoutId === "email" || canvas.layoutId === "url")
+        && numberRowLanguages.indexOf(maliit_input_method.activeLanguage) >= 0
+    // ... and it is shown, above the letters.
+    readonly property bool numberRowShown: numberRowEnabled && state === "CHARACTERS"
+
     state: "CHARACTERS"
 
     function closeExtendedKeys()
@@ -52,10 +65,22 @@ Item {
         onVisibleChanged: internal.afterKeypadLoaded(symbolKeypadLoader)
     }
 
+    NumberRow {
+        id: numberRow
+        objectName: "numberRow"
+        anchors.top: parent.top
+        anchors.horizontalCenter: parent.horizontalCenter
+        height: panel.keyHeight
+        visible: panel.numberRowShown
+    }
+
     Loader {
         id: characterKeypadLoader
         objectName: "characterKeyPadLoader"
-        anchors.fill: parent
+        anchors.top: panel.numberRowShown ? numberRow.bottom : parent.top
+        anchors.bottom: parent.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
         asynchronous: false
         visible: panel.state === "CHARACTERS"
         source: internal.characterKeypadSource
