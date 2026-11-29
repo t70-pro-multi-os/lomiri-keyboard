@@ -171,6 +171,13 @@ Item {
             if (!keypad.visible) {
                 return;
             }
+            // The symbols pages use the shift state for their page: they
+            // always open on page 1, and a pending capital stays for the
+            // letters.
+            if (keypad === symbolKeypadLoader) {
+                panel.activeKeypadState = "NORMAL";
+                return;
+            }
             if (panel.delayedAutoCaps) {
                 panel.activeKeypadState = "SHIFTED";
                 panel.delayedAutoCaps = false;
