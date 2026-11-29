@@ -97,7 +97,7 @@ KeyPad {
                 leaves: layout.state == "kana" ? ["ら", "り", "る", "れ", "ろ"] : ["w", "x", "y", "z", "9"]
                 annotation: layout.state == "kana" ? "" : "9"
             }
-            ActionKey { label: "記号"; action: "symbol"; width: panel.keyWidth; }
+            SymbolShiftKey { label: "記号"; shifted: label; width: panel.keyWidth; }
         }
 
         Row {
