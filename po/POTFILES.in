@@ -34,7 +34,6 @@ plugins/bn-avro/qml5/Keyboard_bn-avro_email.qml
 plugins/bn-avro/qml5/Keyboard_bn-avro.qml
 plugins/bn-avro/qml5/Keyboard_bn-avro_url.qml
 plugins/bn-avro/qml5/Keyboard_bn-avro_url_search.qml
-plugins/bn-avro/qml5/Keyboard_symbols_bn.qml
 plugins/bn-avro/qml6/Keyboard_bn-avro_email.qml
 plugins/bn-avro/qml6/Keyboard_bn-avro.qml
 plugins/bn-avro/qml6/Keyboard_bn-avro_url.qml
@@ -44,7 +43,6 @@ plugins/bn-probhat/qml5/Keyboard_bn-probhat_email.qml
 plugins/bn-probhat/qml5/Keyboard_bn-probhat.qml
 plugins/bn-probhat/qml5/Keyboard_bn-probhat_url.qml
 plugins/bn-probhat/qml5/Keyboard_bn-probhat_url_search.qml
-plugins/bn-probhat/qml5/Keyboard_symbols_bn.qml
 plugins/bn-probhat/qml6/Keyboard_bn-probhat_email.qml
 plugins/bn-probhat/qml6/Keyboard_bn-probhat.qml
 plugins/bn-probhat/qml6/Keyboard_bn-probhat_url.qml
@@ -54,7 +52,6 @@ plugins/bn/qml5/Keyboard_bn_email.qml
 plugins/bn/qml5/Keyboard_bn.qml
 plugins/bn/qml5/Keyboard_bn_url.qml
 plugins/bn/qml5/Keyboard_bn_url_search.qml
-plugins/bn/qml5/Keyboard_symbols_bn.qml
 plugins/bn/qml6/Keyboard_bn_email.qml
 plugins/bn/qml6/Keyboard_bn.qml
 plugins/bn/qml6/Keyboard_bn_url.qml
@@ -170,7 +167,6 @@ plugins/fa/qml5/Keyboard_fa_email.qml
 plugins/fa/qml5/Keyboard_fa.qml
 plugins/fa/qml5/Keyboard_fa_url.qml
 plugins/fa/qml5/Keyboard_fa_url_search.qml
-plugins/fa/qml5/Keyboard_symbols_fa.qml
 plugins/fa/qml6/Keyboard_fa_email.qml
 plugins/fa/qml6/Keyboard_fa.qml
 plugins/fa/qml6/Keyboard_fa_url.qml
