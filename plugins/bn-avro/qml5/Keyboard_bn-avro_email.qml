@@ -22,7 +22,7 @@ KeyPad {
     anchors.fill: parent
 
     content: c1
-    symbols: Qt.resolvedUrl("Keyboard_symbols_bn.qml")
+    symbols: "languages/Keyboard_symbols.qml"
 
     Column {
         id: c1
@@ -48,15 +48,15 @@ KeyPad {
             anchors.horizontalCenter: parent.horizontalCenter;
             spacing: 0
 
-            CharKey { label: "a"; shifted: "A"; leftSide: true; }
-            CharKey { label: "s"; shifted: "S"; }
-            CharKey { label: "d"; shifted: "D"; }
-            CharKey { label: "f"; shifted: "F"; }
-            CharKey { label: "g"; shifted: "G"; }
-            CharKey { label: "h"; shifted: "H"; }
-            CharKey { label: "j"; shifted: "J"; }
-            CharKey { label: "k"; shifted: "K"; }
-            CharKey { label: "l"; shifted: "L"; rightSide: true; }
+            CharKey { label: "a"; shifted: "A"; extended: ["@"]; extendedShifted: ["@"]; leftSide: true; }
+            CharKey { label: "s"; shifted: "S"; extended: ["#"]; extendedShifted: ["#"]; }
+            CharKey { label: "d"; shifted: "D"; extended: ["₹"]; extendedShifted: ["₹"]; }
+            CharKey { label: "f"; shifted: "F"; extended: ["_"]; extendedShifted: ["_"]; }
+            CharKey { label: "g"; shifted: "G"; extended: ["&"]; extendedShifted: ["&"]; }
+            CharKey { label: "h"; shifted: "H"; extended: ["-"]; extendedShifted: ["-"]; }
+            CharKey { label: "j"; shifted: "J"; extended: ["+"]; extendedShifted: ["+"]; }
+            CharKey { label: "k"; shifted: "K"; extended: ["("]; extendedShifted: ["("]; }
+            CharKey { label: "l"; shifted: "L"; extended: [")"]; extendedShifted: [")"]; rightSide: true; }
         }
 
         Row {
@@ -64,13 +64,13 @@ KeyPad {
             spacing: 0
 
             ShiftKey {}
-            CharKey { label: "z"; shifted: "Z"; }
-            CharKey { label: "x"; shifted: "X"; }
-            CharKey { label: "c"; shifted: "C"; }
-            CharKey { label: "v"; shifted: "V"; }
-            CharKey { label: "b"; shifted: "B"; }
-            CharKey { label: "n"; shifted: "N"; }
-            CharKey { label: "m"; shifted: "M"; }
+            CharKey { label: "z"; shifted: "Z"; extended: ["*"]; extendedShifted: ["*"]; }
+            CharKey { label: "x"; shifted: "X"; extended: ["\""]; extendedShifted: ["\""]; }
+            CharKey { label: "c"; shifted: "C"; extended: ["'"]; extendedShifted: ["'"]; }
+            CharKey { label: "v"; shifted: "V"; extended: [":"]; extendedShifted: [":"]; }
+            CharKey { label: "b"; shifted: "B"; extended: [";"]; extendedShifted: [";"]; }
+            CharKey { label: "n"; shifted: "N"; extended: ["!"]; extendedShifted: ["!"]; }
+            CharKey { label: "m"; shifted: "M"; extended: ["?"]; extendedShifted: ["?"]; }
             BackspaceKey {}
         }
 

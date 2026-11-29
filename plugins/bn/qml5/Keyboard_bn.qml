@@ -24,7 +24,7 @@ KeyPad {
     anchors.fill: parent
 
     content: c1
-    symbols: Qt.resolvedUrl("Keyboard_symbols_bn.qml")
+    symbols: "languages/Keyboard_symbols.qml"
 
     Column {
         id: c1
@@ -51,15 +51,15 @@ KeyPad {
             anchors.horizontalCenter: parent.horizontalCenter;
             spacing: 0
 
-            CharKey { label: "ৃ"; extended: ["ঐ"]; shifted: "ঋ"; }
-            CharKey { label: "ু"; extended: ["ঊ"]; shifted: "ূ"; extendedShifted: ["ঊ"] }
-            CharKey { label: "ি"; extended: ["ই"]; shifted: "ী"; extendedShifted: ["ঈ"] }
-            CharKey { label: "ব"; extended: ["ভ"]; shifted: "ভ"; }
-            CharKey { label: "‍্"; shifted: "র্"; }
-            CharKey { label: "া"; extended: ["আ"]; shifted: "অ"; }
-            CharKey { label: "ক"; extended: ["খ"]; shifted: "খ"; }
-            CharKey { label: "ত"; extended: ["ৎ"]; shifted: "থ"; }
-            CharKey { label: "দ"; extended: ["ধ"]; shifted: "ধ"; }
+            CharKey { label: "ৃ"; extended: ["@", "ঐ"]; shifted: "ঋ"; extendedShifted: ["@"]; }
+            CharKey { label: "ু"; extended: ["#", "ঊ"]; shifted: "ূ"; extendedShifted: ["#", "ঊ"] }
+            CharKey { label: "ি"; extended: ["₹", "ই"]; shifted: "ী"; extendedShifted: ["₹", "ঈ"] }
+            CharKey { label: "ব"; extended: ["_", "ভ"]; shifted: "ভ"; extendedShifted: ["_"]; }
+            CharKey { label: "‍্"; shifted: "র্"; extended: ["&"]; extendedShifted: ["&"]; }
+            CharKey { label: "া"; extended: ["-", "আ"]; shifted: "অ"; extendedShifted: ["-"]; }
+            CharKey { label: "ক"; extended: ["+", "খ"]; shifted: "খ"; extendedShifted: ["+"]; }
+            CharKey { label: "ত"; extended: ["(", "ৎ"]; shifted: "থ"; extendedShifted: ["("]; }
+            CharKey { label: "দ"; extended: [")", "ধ"]; shifted: "ধ"; extendedShifted: [")"]; }
         }
 
         Row {
@@ -67,13 +67,13 @@ KeyPad {
             spacing: 0
 
             ShiftKey {}
-            CharKey { label: "ঁ"; extended: ["ঃ"]; shifted: "ঃ"; }
-            CharKey { label: "ো"; extended: ["ও"]; shifted: "ৌ"; extendedShifted: ["ঔ"] ; }
-            CharKey { label: "ে"; extended: ["এ"]; shifted: "ৈ"; extendedShifted: ["ঐ"];  }
-            CharKey { label: "র"; extended: ["ল"]; shifted: " ্র"; }
-            CharKey { label: "ন"; extended: ["ণ"]; shifted: "ণ"; }
-            CharKey { label: "স"; extended: ["ষ"]; shifted: "ষ"; }
-            CharKey { label: "ম"; extended: ["শ"]; shifted: "শ"; }
+            CharKey { label: "ঁ"; extended: ["*", "ঃ"]; shifted: "ঃ"; extendedShifted: ["*"]; }
+            CharKey { label: "ো"; extended: ["\"", "ও"]; shifted: "ৌ"; extendedShifted: ["\"", "ঔ"] ; }
+            CharKey { label: "ে"; extended: ["'", "এ"]; shifted: "ৈ"; extendedShifted: ["'", "ঐ"];  }
+            CharKey { label: "র"; extended: [":", "ল"]; shifted: " ্র"; extendedShifted: [":"]; }
+            CharKey { label: "ন"; extended: [";", "ণ"]; shifted: "ণ"; extendedShifted: [";"]; }
+            CharKey { label: "স"; extended: ["!", "ষ"]; shifted: "ষ"; extendedShifted: ["!"]; }
+            CharKey { label: "ম"; extended: ["?", "শ"]; shifted: "শ"; extendedShifted: ["?"]; }
             BackspaceKey {}
         }
 

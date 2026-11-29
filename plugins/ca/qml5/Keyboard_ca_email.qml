@@ -48,15 +48,15 @@ KeyPad {
             anchors.horizontalCenter: parent.horizontalCenter;
             spacing: 0
 
-            CharKey { label: "a"; shifted: "A"; extended: ["à","å","ã","â","á","ä","ª","æ"]; extendedShifted: ["À","Å","Ã","Â","Á","Ä","ª","Æ"]; leftSide: true; }
-            CharKey { label: "s"; shifted: "S"; extended: ["ß","$"]; extendedShifted: ["ẞ","$"] }
-            CharKey { label: "d"; shifted: "D"; }
-            CharKey { label: "f"; shifted: "F"; }
-            CharKey { label: "g"; shifted: "G"; extended: ["-"]; extendedShifted: ["-"] }
-            CharKey { label: "h"; shifted: "H"; }
-            CharKey { label: "j"; shifted: "J"; }
-            CharKey { label: "k"; shifted: "K"; }
-            CharKey { label: "l"; shifted: "L"; extended: ["l·l"]; extendedShifted: ["L·L"] }
+            CharKey { label: "a"; shifted: "A"; extended: ["@", "à", "å", "ã", "â", "á", "ä", "ª", "æ"]; extendedShifted: ["@", "À", "Å", "Ã", "Â", "Á", "Ä", "ª", "Æ"]; leftSide: true; }
+            CharKey { label: "s"; shifted: "S"; extended: ["#", "ß", "$"]; extendedShifted: ["#", "ẞ", "$"] }
+            CharKey { label: "d"; shifted: "D"; extended: ["€"]; extendedShifted: ["€"]; }
+            CharKey { label: "f"; shifted: "F"; extended: ["_"]; extendedShifted: ["_"]; }
+            CharKey { label: "g"; shifted: "G"; extended: ["&", "-"]; extendedShifted: ["&", "-"] }
+            CharKey { label: "h"; shifted: "H"; extended: ["-"]; extendedShifted: ["-"]; }
+            CharKey { label: "j"; shifted: "J"; extended: ["+"]; extendedShifted: ["+"]; }
+            CharKey { label: "k"; shifted: "K"; extended: ["("]; extendedShifted: ["("]; }
+            CharKey { label: "l"; shifted: "L"; extended: [")", "l·l"]; extendedShifted: [")", "L·L"] }
             CharKey { label: "-"; shifted: "-"; extended: ["_","ç"];  extendedShifted: ["_","Ç"]; rightSide: true; }
         }
 
@@ -65,13 +65,13 @@ KeyPad {
             spacing: 0
 
             ShiftKey {}
-            CharKey { label: "z"; shifted: "Z"; }
-            CharKey { label: "x"; shifted: "X"; }
-            CharKey { label: "c"; shifted: "C"; extended: ["ç"]; extendedShifted: ["Ç"] }
-            CharKey { label: "v"; shifted: "V"; }
-            CharKey { label: "b"; shifted: "B"; }
-            CharKey { label: "n"; shifted: "N"; extended: ["ny","ñ"]; extendedShifted: ["NY","Ñ"] }
-            CharKey { label: "m"; shifted: "M"; }
+            CharKey { label: "z"; shifted: "Z"; extended: ["*"]; extendedShifted: ["*"]; }
+            CharKey { label: "x"; shifted: "X"; extended: ["\""]; extendedShifted: ["\""]; }
+            CharKey { label: "c"; shifted: "C"; extended: ["'", "ç"]; extendedShifted: ["'", "Ç"] }
+            CharKey { label: "v"; shifted: "V"; extended: [":"]; extendedShifted: [":"]; }
+            CharKey { label: "b"; shifted: "B"; extended: [";"]; extendedShifted: [";"]; }
+            CharKey { label: "n"; shifted: "N"; extended: ["!", "ny", "ñ"]; extendedShifted: ["!", "NY", "Ñ"] }
+            CharKey { label: "m"; shifted: "M"; extended: ["?"]; extendedShifted: ["?"]; }
             BackspaceKey {}
         }
 

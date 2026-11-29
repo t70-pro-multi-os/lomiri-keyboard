@@ -46,14 +46,14 @@ KeyPad {
             anchors.horizontalCenter: parent.horizontalCenter;
             spacing: 0
 
-            CharKey { label: "ש"; shifted: "ש"; extended: ["₪"]; extendedShifted: ["₪"]; leftSide: true; }
-            CharKey { label: "ד"; shifted: "ד"; }
-            CharKey { label: "ג"; shifted: "ג"; }
-            CharKey { label: "כ"; shifted: "כ"; }
-            CharKey { label: "ע"; shifted: "ע"; }
-            CharKey { label: "י"; shifted: "י"; }
-            CharKey { label: "ח"; shifted: "ח"; }
-            CharKey { label: "ל"; shifted: "ל"; }
+            CharKey { label: "ש"; shifted: "ש"; extended: ["@", "₪"]; extendedShifted: ["@", "₪"]; leftSide: true; }
+            CharKey { label: "ד"; shifted: "ד"; extended: ["#"]; extendedShifted: ["#"]; }
+            CharKey { label: "ג"; shifted: "ג"; extended: ["₪"]; extendedShifted: ["₪"]; }
+            CharKey { label: "כ"; shifted: "כ"; extended: ["_"]; extendedShifted: ["_"]; }
+            CharKey { label: "ע"; shifted: "ע"; extended: ["&"]; extendedShifted: ["&"]; }
+            CharKey { label: "י"; shifted: "י"; extended: ["-"]; extendedShifted: ["-"]; }
+            CharKey { label: "ח"; shifted: "ח"; extended: ["+"]; extendedShifted: ["+"]; }
+            CharKey { label: "ל"; shifted: "ל"; extended: ["("]; extendedShifted: ["("]; }
             CharKey { label: "ך"; shifted: "ך"; extended: ["9"]; extendedShifted: ["9"] }
             CharKey { label: "ף"; shifted: "ף"; extended: ["0"]; extendedShifted: ["0"]; rightSide: true; }
         }
@@ -62,13 +62,13 @@ KeyPad {
             anchors.horizontalCenter: parent.horizontalCenter;
             spacing: 0
 
-            CharKey { label: "ז"; shifted: "ז"; }
-            CharKey { label: "ס"; shifted: "ס"; }
-            CharKey { label: "ב"; shifted: "ב"; }
-            CharKey { label: "ה"; shifted: "ה"; }
-            CharKey { label: "נ"; shifted: "נ"; }
-            CharKey { label: "מ"; shifted: "מ"; }
-            CharKey { label: "צ"; shifted: "צ"; }
+            CharKey { label: "ז"; shifted: "ז"; extended: ["*"]; extendedShifted: ["*"]; }
+            CharKey { label: "ס"; shifted: "ס"; extended: ["\""]; extendedShifted: ["\""]; }
+            CharKey { label: "ב"; shifted: "ב"; extended: ["'"]; extendedShifted: ["'"]; }
+            CharKey { label: "ה"; shifted: "ה"; extended: [":"]; extendedShifted: [":"]; }
+            CharKey { label: "נ"; shifted: "נ"; extended: [";"]; extendedShifted: [";"]; }
+            CharKey { label: "מ"; shifted: "מ"; extended: ["!"]; extendedShifted: ["!"]; }
+            CharKey { label: "צ"; shifted: "צ"; extended: ["?"]; extendedShifted: ["?"]; }
             CharKey { label: "ת"; shifted: "ת"; }
             CharKey { label: "ץ"; shifted: "ץ"; }
             BackspaceKey { padding: 0 }

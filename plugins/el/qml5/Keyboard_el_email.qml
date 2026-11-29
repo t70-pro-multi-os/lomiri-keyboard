@@ -32,31 +32,31 @@ KeyPad {
             anchors.horizontalCenter: parent.horizontalCenter;
             spacing: 0
 
-            CharKey { label: ";"; shifted: ":"; }
-            CharKey { label: "ς"; shifted: "Σ"; }
-            CharKey { label: "ε"; shifted: "Ε"; extended: ["έ","€"]; extendedShifted: ["Έ","€"] }
-            CharKey { label: "ρ"; shifted: "Ρ"; }
-            CharKey { label: "τ"; shifted: "Τ"; }
-            CharKey { label: "υ"; shifted: "Υ"; extended: ["ύ","ϋ","ΰ" ]; extendedShifted: ["Ύ","Ϋ"] }
-            CharKey { label: "θ"; shifted: "Θ"; }
-            CharKey { label: "ι"; shifted: "Ι"; extended: ["ί","ϊ","ΐ"]; extendedShifted: ["Ί","Ϊ"] }
-            CharKey { label: "ο"; shifted: "Ο"; extended: ["ό"]; extendedShifted: ["Ό"] }
-            CharKey { label: "π"; shifted: "Π"; }
+            CharKey { label: ";"; shifted: ":"; extended: ["1"]; extendedShifted: ["1"]; }
+            CharKey { label: "ς"; shifted: "Σ"; extended: ["2"]; extendedShifted: ["2"]; }
+            CharKey { label: "ε"; shifted: "Ε"; extended: ["3", "έ", "€"]; extendedShifted: ["3", "Έ", "€"] }
+            CharKey { label: "ρ"; shifted: "Ρ"; extended: ["4"]; extendedShifted: ["4"]; }
+            CharKey { label: "τ"; shifted: "Τ"; extended: ["5"]; extendedShifted: ["5"]; }
+            CharKey { label: "υ"; shifted: "Υ"; extended: ["6", "ύ", "ϋ", "ΰ"]; extendedShifted: ["6", "Ύ", "Ϋ"] }
+            CharKey { label: "θ"; shifted: "Θ"; extended: ["7"]; extendedShifted: ["7"]; }
+            CharKey { label: "ι"; shifted: "Ι"; extended: ["8", "ί", "ϊ", "ΐ"]; extendedShifted: ["8", "Ί", "Ϊ"] }
+            CharKey { label: "ο"; shifted: "Ο"; extended: ["9", "ό"]; extendedShifted: ["9", "Ό"] }
+            CharKey { label: "π"; shifted: "Π"; extended: ["0"]; extendedShifted: ["0"]; }
         }
 
         Row {
             anchors.horizontalCenter: parent.horizontalCenter;
             spacing: 0
 
-            CharKey { label: "α"; shifted: "Α"; extended: ["ά"]; extendedShifted: ["Ά"] }
-            CharKey { label: "σ"; shifted: "Σ"; extended: ["$"]; extendedShifted: ["$"] }
-            CharKey { label: "δ"; shifted: "Δ"; }
-            CharKey { label: "φ"; shifted: "Φ"; }
-            CharKey { label: "γ"; shifted: "Γ"; }
-            CharKey { label: "η"; shifted: "Η"; extended: ["ή"]; extendedShifted: ["Ή"] }
-            CharKey { label: "ξ"; shifted: "Ξ"; }
-            CharKey { label: "κ"; shifted: "Κ"; }
-            CharKey { label: "λ"; shifted: "Λ"; }
+            CharKey { label: "α"; shifted: "Α"; extended: ["@", "ά"]; extendedShifted: ["@", "Ά"] }
+            CharKey { label: "σ"; shifted: "Σ"; extended: ["#", "$"]; extendedShifted: ["#", "$"] }
+            CharKey { label: "δ"; shifted: "Δ"; extended: ["€"]; extendedShifted: ["€"]; }
+            CharKey { label: "φ"; shifted: "Φ"; extended: ["_"]; extendedShifted: ["_"]; }
+            CharKey { label: "γ"; shifted: "Γ"; extended: ["&"]; extendedShifted: ["&"]; }
+            CharKey { label: "η"; shifted: "Η"; extended: ["-", "ή"]; extendedShifted: ["-", "Ή"] }
+            CharKey { label: "ξ"; shifted: "Ξ"; extended: ["+"]; extendedShifted: ["+"]; }
+            CharKey { label: "κ"; shifted: "Κ"; extended: ["("]; extendedShifted: ["("]; }
+            CharKey { label: "λ"; shifted: "Λ"; extended: [")"]; extendedShifted: [")"]; }
         }
 
         Row {
@@ -64,13 +64,13 @@ KeyPad {
             spacing: 0
 
             ShiftKey {}
-            CharKey { label: "ζ"; shifted: "Ζ"; }
-            CharKey { label: "χ"; shifted: "Χ"; }
-            CharKey { label: "ψ"; shifted: "Ψ"; }
-            CharKey { label: "ω"; shifted: "Ω"; extended: ["ώ"]; extendedShifted: ["Ώ"] }
-            CharKey { label: "β"; shifted: "Β"; }
-            CharKey { label: "ν"; shifted: "Ν"; }
-            CharKey { label: "μ"; shifted: "Μ"; }
+            CharKey { label: "ζ"; shifted: "Ζ"; extended: ["*"]; extendedShifted: ["*"]; }
+            CharKey { label: "χ"; shifted: "Χ"; extended: ["\""]; extendedShifted: ["\""]; }
+            CharKey { label: "ψ"; shifted: "Ψ"; extended: ["'"]; extendedShifted: ["'"]; }
+            CharKey { label: "ω"; shifted: "Ω"; extended: [":", "ώ"]; extendedShifted: [":", "Ώ"] }
+            CharKey { label: "β"; shifted: "Β"; extended: [";"]; extendedShifted: [";"]; }
+            CharKey { label: "ν"; shifted: "Ν"; extended: ["!"]; extendedShifted: ["!"]; }
+            CharKey { label: "μ"; shifted: "Μ"; extended: ["?"]; extendedShifted: ["?"]; }
             BackspaceKey {}
         }
 

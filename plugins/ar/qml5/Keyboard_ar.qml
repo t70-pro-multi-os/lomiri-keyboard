@@ -49,15 +49,15 @@ KeyPad {
             anchors.horizontalCenter: parent.horizontalCenter;
             spacing: 0
 
-            CharKey { label: "ش"; leftSide: true; }
-            CharKey { label: "س"; }
-            CharKey { label: "ي"; }
-            CharKey { label: "ب"; }
-            CharKey { label: "ل"; }
-            CharKey { label: "ا"; shifted: "أ" }
-            CharKey { label: "ت"; }
-            CharKey { label: "ن"; }
-            CharKey { label: "م"; }
+            CharKey { label: "ش"; extended: ["@"]; extendedShifted: ["@"]; leftSide: true; }
+            CharKey { label: "س"; extended: ["#"]; extendedShifted: ["#"]; }
+            CharKey { label: "ي"; extended: ["$"]; extendedShifted: ["$"]; }
+            CharKey { label: "ب"; extended: ["_"]; extendedShifted: ["_"]; }
+            CharKey { label: "ل"; extended: ["&"]; extendedShifted: ["&"]; }
+            CharKey { label: "ا"; shifted: "أ" ; extended: ["-"]; extendedShifted: ["-"];}
+            CharKey { label: "ت"; extended: ["+"]; extendedShifted: ["+"]; }
+            CharKey { label: "ن"; extended: ["("]; extendedShifted: ["("]; }
+            CharKey { label: "م"; extended: [")"]; extendedShifted: [")"]; }
             CharKey { label: "ك"; }
             CharKey { label: "د"; rightSide: true; }
         }
@@ -67,13 +67,13 @@ KeyPad {
             spacing: 0
 
             ShiftKey { padding: 0 }
-            CharKey { label: "ئ"; }
-            CharKey { label: "ء"; }
-            CharKey { label: "ؤ"; }
-            CharKey { label: "ر"; }
-            CharKey { label: "ى"; shifted: "آ" }
-            CharKey { label: "ة"; }
-            CharKey { label: "و"; }
+            CharKey { label: "ئ"; extended: ["*"]; extendedShifted: ["*"]; }
+            CharKey { label: "ء"; extended: ["\""]; extendedShifted: ["\""]; }
+            CharKey { label: "ؤ"; extended: ["'"]; extendedShifted: ["'"]; }
+            CharKey { label: "ر"; extended: [":"]; extendedShifted: [":"]; }
+            CharKey { label: "ى"; shifted: "آ" ; extended: [";"]; extendedShifted: [";"];}
+            CharKey { label: "ة"; extended: ["!"]; extendedShifted: ["!"]; }
+            CharKey { label: "و"; extended: ["?"]; extendedShifted: ["?"]; }
             CharKey { label: "ز"; }
             CharKey { label: "ظ"; }
             BackspaceKey { padding: 0 }

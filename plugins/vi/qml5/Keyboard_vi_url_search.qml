@@ -52,15 +52,15 @@ KeyPad {
             anchors.horizontalCenter: parent.horizontalCenter;
             spacing: 0
 
-            ViCharKey { label: "a"; shifted: "A"; extended: ["à", "á", "ả", "ã", "ạ", "â", "ầ", "ấ", "ẩ", "ẫ", "ậ"]; extendedShifted: ["À", "Á", "Ả", "Ã", "Ạ", "Â", "Ầ", "Ấ", "Ẩ", "Ẫ", "Ậ"]; leftSide: true }
-            ViCharKey { label: "s"; shifted: "S"; extended: ["ß", "$"]; extendedShifted: ["$"] }
-            ViCharKey { label: "d"; shifted: "D"; extended: ["đ"]; extendedShifted: ["Đ"] }
-            ViCharKey { label: "f"; shifted: "F" }
-            ViCharKey { label: "g"; shifted: "G" }
-            ViCharKey { label: "h"; shifted: "H" }
-            ViCharKey { label: "j"; shifted: "J" }
-            ViCharKey { label: "k"; shifted: "K" }
-            ViCharKey { label: "l"; shifted: "L"; rightSide: true }
+            ViCharKey { label: "a"; shifted: "A"; extended: ["@", "à", "á", "ả", "ã", "ạ", "â", "ầ", "ấ", "ẩ", "ẫ", "ậ"]; extendedShifted: ["@", "À", "Á", "Ả", "Ã", "Ạ", "Â", "Ầ", "Ấ", "Ẩ", "Ẫ", "Ậ"]; leftSide: true }
+            ViCharKey { label: "s"; shifted: "S"; extended: ["#", "ß", "$"]; extendedShifted: ["#", "$"] }
+            ViCharKey { label: "d"; shifted: "D"; extended: ["₫", "đ"]; extendedShifted: ["₫", "Đ"] }
+            ViCharKey { label: "f"; shifted: "F" ; extended: ["_"]; extendedShifted: ["_"];}
+            ViCharKey { label: "g"; shifted: "G" ; extended: ["&"]; extendedShifted: ["&"];}
+            ViCharKey { label: "h"; shifted: "H" ; extended: ["-"]; extendedShifted: ["-"];}
+            ViCharKey { label: "j"; shifted: "J" ; extended: ["+"]; extendedShifted: ["+"];}
+            ViCharKey { label: "k"; shifted: "K" ; extended: ["("]; extendedShifted: ["("];}
+            ViCharKey { label: "l"; shifted: "L"; extended: [")"]; extendedShifted: [")"]; rightSide: true }
         }
 
         Row {
@@ -68,13 +68,13 @@ KeyPad {
             spacing: 0
 
             ShiftKey {}
-            ViCharKey { label: "z"; shifted: "Z"; }
-            ViCharKey { label: "x"; shifted: "X"; }
-            ViCharKey { label: "c"; shifted: "C"; extended: ["ç"]; extendedShifted: ["Ç"] }
-            ViCharKey { label: "v"; shifted: "V"; }
-            ViCharKey { label: "b"; shifted: "B"; }
-            ViCharKey { label: "n"; shifted: "N"; extended: ["ñ"]; extendedShifted: ["Ñ"] }
-            ViCharKey { label: "m"; shifted: "M"; }
+            ViCharKey { label: "z"; shifted: "Z"; extended: ["*"]; extendedShifted: ["*"]; }
+            ViCharKey { label: "x"; shifted: "X"; extended: ["\""]; extendedShifted: ["\""]; }
+            ViCharKey { label: "c"; shifted: "C"; extended: ["'", "ç"]; extendedShifted: ["'", "Ç"] }
+            ViCharKey { label: "v"; shifted: "V"; extended: [":"]; extendedShifted: [":"]; }
+            ViCharKey { label: "b"; shifted: "B"; extended: [";"]; extendedShifted: [";"]; }
+            ViCharKey { label: "n"; shifted: "N"; extended: ["!", "ñ"]; extendedShifted: ["!", "Ñ"] }
+            ViCharKey { label: "m"; shifted: "M"; extended: ["?"]; extendedShifted: ["?"]; }
             ViBackspaceKey {}
         }
 

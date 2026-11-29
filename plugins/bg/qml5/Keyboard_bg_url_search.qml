@@ -51,15 +51,15 @@ KeyPad {
             anchors.horizontalCenter: parent.horizontalCenter;
             spacing: 0
 
-            CharKey { label: "а"; shifted: "А"; leftSide: true; }
-            CharKey { label: "с"; shifted: "С"; }
-            CharKey { label: "д"; shifted: "Д"; }
-            CharKey { label: "ф"; shifted: "Ф"; }
-            CharKey { label: "г"; shifted: "Г"; }
-            CharKey { label: "х"; shifted: "Х"; }
-            CharKey { label: "й"; shifted: "Й"; }
-            CharKey { label: "к"; shifted: "К"; }
-            CharKey { label: "л"; shifted: "Л"; }
+            CharKey { label: "а"; shifted: "А"; extended: ["@"]; extendedShifted: ["@"]; leftSide: true; }
+            CharKey { label: "с"; shifted: "С"; extended: ["#"]; extendedShifted: ["#"]; }
+            CharKey { label: "д"; shifted: "Д"; extended: ["лв"]; extendedShifted: ["лв"]; }
+            CharKey { label: "ф"; shifted: "Ф"; extended: ["_"]; extendedShifted: ["_"]; }
+            CharKey { label: "г"; shifted: "Г"; extended: ["&"]; extendedShifted: ["&"]; }
+            CharKey { label: "х"; shifted: "Х"; extended: ["-"]; extendedShifted: ["-"]; }
+            CharKey { label: "й"; shifted: "Й"; extended: ["+"]; extendedShifted: ["+"]; }
+            CharKey { label: "к"; shifted: "К"; extended: ["("]; extendedShifted: ["("]; }
+            CharKey { label: "л"; shifted: "Л"; extended: [")"]; extendedShifted: [")"]; }
             CharKey { label: "ь"; shifted: "ь"; extended: ["ѝ"]; extendedShifted: ["Ѝ"]; rightSide: true; }
         }
 
@@ -68,13 +68,13 @@ KeyPad {
             spacing: 0
 
             ShiftKey {}
-            CharKey { label: "з"; shifted: "З"; }
-            CharKey { label: "ж"; shifted: "Ж"; }
-            CharKey { label: "ц"; shifted: "Ц"; }
-            CharKey { label: "в"; shifted: "В"; }
-            CharKey { label: "б"; shifted: "Б"; }
-            CharKey { label: "н"; shifted: "Н"; }
-            CharKey { label: "м"; shifted: "М"; }
+            CharKey { label: "з"; shifted: "З"; extended: ["*"]; extendedShifted: ["*"]; }
+            CharKey { label: "ж"; shifted: "Ж"; extended: ["\""]; extendedShifted: ["\""]; }
+            CharKey { label: "ц"; shifted: "Ц"; extended: ["'"]; extendedShifted: ["'"]; }
+            CharKey { label: "в"; shifted: "В"; extended: [":"]; extendedShifted: [":"]; }
+            CharKey { label: "б"; shifted: "Б"; extended: [";"]; extendedShifted: [";"]; }
+            CharKey { label: "н"; shifted: "Н"; extended: ["!"]; extendedShifted: ["!"]; }
+            CharKey { label: "м"; shifted: "М"; extended: ["?"]; extendedShifted: ["?"]; }
             CharKey { label: "ю"; shifted: "Ю"; }
             BackspaceKey {}
         }
