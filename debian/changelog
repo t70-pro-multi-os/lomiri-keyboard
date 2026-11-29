@@ -1,3 +1,12 @@
+lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro4) unstable; urgency=medium
+
+  * Tablet arrangement as Android's keyboard has it on tablets (backspace
+    and enter at the row ends, Shift at both ends, ?123 and hide at the
+    right of the bottom row), for Latin letters and Korean, symbols
+    pages too (setting tablet-layout).
+
+ -- t70 build <build@localhost>  Sun, 29 Nov 2026 16:00:00 +0900
+
 lomiri-keyboard (1.2.0+0~20261114081418.164+ubports26.04.1~1.gbp7a18f3+t70pro3) unstable; urgency=medium
 
   * Symbol key: switch the page on release (after ?123, ABC, the next
