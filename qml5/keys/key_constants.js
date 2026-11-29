@@ -71,6 +71,9 @@ var phoneRowMarginPortrait = 7; // dp
 var urlLayoutLeftSpacerSize = 5; // gu
 var emailLayoutUrlKeyPadding = 1.5; // gu
 
+/* long-press entry that opens the emoji layout (ReturnKey, ExtendedKeysSelector) */
+var emojiSwitchKey = "\uD83D\uDE00"; // U+1F600
+
 /* language menu */
 var languageMenuListViewPadding = 2.22; // gu
 

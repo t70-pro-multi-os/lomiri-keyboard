@@ -18,11 +18,12 @@ import QtQuick 2.4
 import "keys/"
 
 // The toolbar in the word suggestions strip when there are no suggestions,
-// as Android's keyboards have it (setting toolbar): keyboard settings,
-// paste, the cursor and selection pad, the split layout (tablet, landscape)
-// and hiding the keyboard. Each button does what the keyboard already does
-// elsewhere: the language menu's Settings, the cursor pad's Paste, holding
-// the space bar, the split-keyboard setting, swiping the keyboard down.
+// as Android's keyboards have it (setting toolbar): emoji, keyboard
+// settings, paste, the cursor and selection pad, the split layout (tablet,
+// landscape) and hiding the keyboard. Each button does what the keyboard
+// already does elsewhere: the emoji layout (a language plugin), the
+// language menu's Settings, the cursor pad's Paste, holding the space bar,
+// the split-keyboard setting, swiping the keyboard down.
 Item {
     id: toolbar
     objectName: "keyboardToolbar"
@@ -39,6 +40,13 @@ Item {
         anchors.leftMargin: units.gu(1)
         height: parent.height
 
+        ToolbarButton {
+            objectName: "toolbarEmoji"
+            height: parent.height
+            iconName: "ayatana-indicator-keyboard-emoji"
+            visible: fullScreenItem.emojiInstalled
+            onClicked: fullScreenItem.showEmoji()
+        }
         ToolbarButton {
             objectName: "toolbarSettings"
             height: parent.height

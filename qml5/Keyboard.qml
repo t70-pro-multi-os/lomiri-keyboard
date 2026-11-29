@@ -610,6 +610,20 @@ Item {
         return character.toUpperCase();
     }
 
+    // lomiri-keyboard's emoji layout (its "emoji" language plugin):
+    // installed, and enabled in the languages.
+    readonly property bool emojiInstalled: maliit_input_method.languageIsSupported("emoji")
+    readonly property bool emojiEnabled: emojiInstalled
+                                         && (maliit_input_method.enabledLanguages || []).indexOf("emoji") >= 0
+    // To the emoji layout; its ABC key (a LanguageKey) comes back.
+    function showEmoji() {
+        if (!emojiInstalled || maliit_input_method.activeLanguage === "emoji")
+            return;
+        commitPreedit();
+        canvas.languageMenuShown = false;
+        maliit_input_method.activeLanguage = "emoji";
+    }
+
     function exitSwipeMode() {
         fullScreenItem.cursorSwipe = false
         fullScreenItem.timerSwipe.stop()

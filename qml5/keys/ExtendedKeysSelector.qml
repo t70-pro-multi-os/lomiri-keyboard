@@ -143,6 +143,15 @@ KeyPopover {
 
                 function commit(skipAutoCaps) {
                     key.highlight = false;
+                    // The emoji entry (the enter key's long press) opens the
+                    // emoji layout instead of typing.
+                    if (modelData === UI.emojiSwitchKey) {
+                        // Before closing: that removes this key, and the
+                        // names it looks up with it.
+                        fullScreenItem.showEmoji();
+                        popover.closePopover();
+                        return;
+                    }
                     event_handler.onKeyPressed(modelData);
                     event_handler.onKeyReleased(modelData);
                     if (panel.autoCapsTriggered) {

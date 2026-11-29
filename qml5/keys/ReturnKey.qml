@@ -33,5 +33,13 @@ ActionKey {
 
     action: "return"
     switchBackFromSymbols: true
+
+    // A long press offers the emoji layout, as Android's keyboards do, when
+    // lomiri-keyboard's emoji layout is installed and enabled in the
+    // languages; the emoji shows in the key's corner. (Otherwise the
+    // toolbar has an emoji button.)
+    extended: fullScreenItem.emojiEnabled && maliit_input_method.activeLanguage !== "emoji"
+              ? [UI.emojiSwitchKey] : undefined
+    extendedShifted: extended
     // TODO: input_method.actionKeyOverride.highlighted
 }
